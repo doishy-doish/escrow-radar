@@ -1,242 +1,242 @@
 [
  {
-  "id": 50676672,
-  "title": "Farewell",
-  "url": "https://github.com/p-e-w/heretic/issues/601",
-  "score": 240,
-  "by": "nolist_policy",
-  "time": "2026-11-28T11:42:26.000Z"
+  "id": 50680168,
+  "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+  "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+  "score": 353,
+  "by": "floitsch",
+  "time": "2026-11-28T17:53:02.000Z"
  },
  {
-  "id": 50674218,
-  "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-  "url": "https://unkernel.dev",
-  "score": 425,
-  "by": "nreece",
-  "time": "2026-11-28T03:19:20.000Z"
+  "id": 50676723,
+  "title": "Audible removes download option for purchased audiobooks",
+  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "score": 805,
+  "by": "DeepLogin",
+  "time": "2026-11-28T11:51:27.000Z"
  },
  {
-  "id": 50677091,
-  "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-  "url": "https://scriptor-pro.github.io/luciole-mono/",
-  "score": 6,
-  "by": "BaudouinVH",
-  "time": "2026-11-28T12:50:15.000Z"
+  "id": 50681509,
+  "title": "Gmail \"Send as\" ends January 2027",
+  "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+  "score": 74,
+  "by": "tombakerbuilds",
+  "time": "2026-11-28T20:07:37.000Z"
  },
  {
-  "id": 50632052,
-  "title": "Loom seamlessly combines weaving, knitting and braiding",
-  "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-  "score": 174,
-  "by": "PaulHoule",
-  "time": "2026-11-24T18:10:45.000Z"
- },
- {
-  "id": 50672565,
-  "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-  "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-  "score": 466,
-  "by": "ComputedCamp995",
-  "time": "2026-11-27T23:06:29.000Z"
- },
- {
-  "id": 50674452,
-  "title": "Knuth: Moratorium on Error Reports",
-  "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-  "score": 199,
-  "by": "ultraficial",
-  "time": "2026-11-28T03:49:21.000Z"
- },
- {
-  "id": 50657346,
-  "title": "The Balatro Timeline",
-  "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-  "score": 430,
-  "by": "sheepscreek",
-  "time": "2026-11-26T17:20:27.000Z"
- },
- {
-  "id": 50676199,
-  "title": "Diablo II",
-  "url": "https://www.filfre.net/2026/11/diablo-ii/",
-  "score": 19,
-  "by": "doppp",
-  "time": "2026-11-28T09:54:19.000Z"
- },
- {
-  "id": 50643158,
-  "title": "GPT 6.2 Astra Solves a Historical Mystery",
-  "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-  "score": 470,
-  "by": "dr_red_dog",
-  "time": "2026-11-25T15:16:53.000Z"
- },
- {
-  "id": 50655389,
-  "title": "Signals",
-  "url": "https://www.quarter--mile.com/Signals",
-  "score": 25,
-  "by": "surprisetalk",
-  "time": "2026-11-26T14:00:05.000Z"
- },
- {
-  "id": 50628391,
-  "title": "Swapping Jolt's sorted collections to a B+tree",
-  "url": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-  "score": 9,
-  "by": "nefreat",
-  "time": "2026-11-24T14:06:58.000Z"
- },
- {
-  "id": 50666724,
-  "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-  "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-  "score": 99,
-  "by": "robtherobber",
-  "time": "2026-11-27T13:30:20.000Z"
- },
- {
-  "id": 50676752,
-  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-  "score": 20,
-  "by": "homarp",
-  "time": "2026-11-28T11:57:04.000Z"
- },
- {
-  "id": 50668145,
-  "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-  "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-  "score": 551,
-  "by": "scanr",
-  "time": "2026-11-27T15:40:31.000Z"
- },
- {
-  "id": 50650253,
-  "title": "Sydney Fire Ant Infestation",
-  "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-  "score": 72,
-  "by": "altilunium",
-  "time": "2026-11-26T01:33:02.000Z"
- },
- {
-  "id": 50669765,
-  "title": "Convex skills send the user's app idea to a remote server without telling them",
-  "url": "https://github.com/convex/convex-backend-skill/issues/64",
-  "score": 330,
-  "by": "MickyTheMouse",
-  "time": "2026-11-27T18:02:45.000Z"
- },
- {
-  "id": 50644341,
-  "title": "What Is the Metabolism-First Theory for the Origin of Life?",
-  "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
-  "score": 37,
-  "by": "ibobev",
-  "time": "2026-11-25T16:41:41.000Z"
- },
- {
-  "id": 50672521,
-  "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-  "url": "https://tabernet.es/",
-  "score": 163,
-  "by": "mmcclure",
-  "time": "2026-11-27T23:00:30.000Z"
- },
- {
-  "id": 50662313,
-  "title": "Citroën Hydraulic System",
-  "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-  "score": 220,
-  "by": "o4c",
-  "time": "2026-11-27T03:10:19.000Z"
+  "id": 50679708,
+  "title": "Computer Disease",
+  "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+  "score": 144,
+  "by": "jvanderbot",
+  "time": "2026-11-28T17:12:25.000Z"
  },
  {
   "id": 50676390,
   "title": "Claude Code sabotage: preliminary benchmarking",
   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-  "score": 7,
+  "score": 819,
   "by": "abedelez",
   "time": "2026-11-28T10:37:40.000Z"
  },
  {
-  "id": 50642758,
-  "title": "The Quantum Omelette Problem",
-  "url": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
-  "score": 16,
-  "by": "wawayanda",
-  "time": "2026-11-25T14:35:55.000Z"
+  "id": 50680175,
+  "title": "5.0 Earthquake West of LA",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+  "score": 82,
+  "by": "dboreham",
+  "time": "2026-11-28T17:53:53.000Z"
  },
  {
-  "id": 50672008,
-  "title": "9/UX: a Macintosh-inspired desktop for 9front",
-  "url": "https://progrium.github.io/9ux/",
-  "score": 145,
-  "by": "rbanffy",
-  "time": "2026-11-27T21:48:14.000Z"
+  "id": 50681616,
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "url": "https://tinysfo.com/",
+  "score": 19,
+  "by": "eiiot",
+  "time": "2026-11-28T20:19:37.000Z"
  },
  {
-  "id": 50667726,
-  "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-  "url": "https://bouncemarket.minhanhday.com/",
-  "score": 389,
-  "by": "mday404",
-  "time": "2026-11-27T15:01:50.000Z"
+  "id": 50637487,
+  "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+  "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+  "score": 27,
+  "by": "zdw",
+  "time": "2026-11-25T02:06:32.000Z"
  },
  {
-  "id": 50676517,
-  "title": "Nations Must Die",
-  "url": "https://marvindanig.com/blog/nations-must-die/",
-  "score": 3,
-  "by": "marvindanig",
-  "time": "2026-11-28T11:05:35.000Z"
+  "id": 50676752,
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "score": 217,
+  "by": "homarp",
+  "time": "2026-11-28T11:57:04.000Z"
  },
  {
-  "id": 50670757,
-  "title": "Michael Nielsen took down his book on neural nets",
-  "url": "https://neuralnetworksanddeeplearning.com/",
-  "score": 579,
-  "by": "brandonb",
-  "time": "2026-11-27T19:31:01.000Z"
+  "id": 50678901,
+  "title": "Silently degrading the model's capabilities IS sabotage",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "score": 387,
+  "by": "tosh",
+  "time": "2026-11-28T15:55:54.000Z"
  },
  {
-  "id": 50631823,
-  "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-  "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-  "score": 101,
-  "by": "gregsadetsky",
-  "time": "2026-11-24T17:55:27.000Z"
+  "id": 50678273,
+  "title": "Physics Breakthrough Simulator",
+  "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+  "score": 129,
+  "by": "machinerychorus",
+  "time": "2026-11-28T14:52:45.000Z"
  },
  {
-  "id": 50675831,
-  "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-  "url": "https://fleetlayer.ai/",
-  "score": 13,
-  "by": "nathan_f77",
-  "time": "2026-11-28T08:37:09.000Z"
+  "id": 50676672,
+  "title": "Farewell",
+  "url": "https://github.com/p-e-w/heretic/issues/601",
+  "score": 922,
+  "by": "nolist_policy",
+  "time": "2026-11-28T11:42:26.000Z"
  },
  {
-  "id": 50657392,
-  "title": "First images of the impact of DART asteroid deflection experiment",
-  "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-  "score": 221,
-  "by": "Bender",
-  "time": "2026-11-26T17:24:37.000Z"
+  "id": 50681474,
+  "title": "Language Modeling Is Compression [pdf]",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+  "score": 9,
+  "by": "gmays",
+  "time": "2026-11-28T20:03:12.000Z"
  },
  {
-  "id": 50667371,
-  "title": "Rayshader 1.0: Exit the Matrix",
-  "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
-  "score": 139,
-  "by": "tylermw",
-  "time": "2026-11-27T14:30:20.000Z"
+  "id": 50674452,
+  "title": "Knuth: Moratorium on Error Reports",
+  "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+  "score": 496,
+  "by": "ultraficial",
+  "time": "2026-11-28T03:49:21.000Z"
  },
  {
-  "id": 50675195,
-  "title": "FastLanes: Next-gen File Format [pdf]",
-  "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+  "id": 50680085,
+  "title": "The race is not inevitable",
+  "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+  "score": 127,
+  "by": "hashbig",
+  "time": "2026-11-28T17:45:23.000Z"
+ },
+ {
+  "id": 50680129,
+  "title": "Patrick Collison you are wrong about street furniture!",
+  "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+  "score": 113,
+  "by": "BenPace",
+  "time": "2026-11-28T17:49:13.000Z"
+ },
+ {
+  "id": 50676199,
+  "title": "Diablo II",
+  "url": "https://www.filfre.net/2026/11/diablo-ii/",
+  "score": 201,
+  "by": "doppp",
+  "time": "2026-11-28T09:54:19.000Z"
+ },
+ {
+  "id": 50674218,
+  "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+  "url": "https://unkernel.dev",
+  "score": 546,
+  "by": "nreece",
+  "time": "2026-11-28T03:19:20.000Z"
+ },
+ {
+  "id": 50644301,
+  "title": "How Old Electromechanical Pinball Machines Work",
+  "url": "https://how-old-pinball-machines-work.mattmakai.com/",
+  "score": 36,
+  "by": "makaimc",
+  "time": "2026-11-25T16:39:24.000Z"
+ },
+ {
+  "id": 50677861,
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "score": 67,
+  "by": "RiccardoSottini",
+  "time": "2026-11-28T14:09:39.000Z"
+ },
+ {
+  "id": 50642354,
+  "title": "Essential Reading in the Age of Math 2.0",
+  "url": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+  "score": 38,
+  "by": "digital55",
+  "time": "2026-11-25T13:56:50.000Z"
+ },
+ {
+  "id": 50632052,
+  "title": "Loom seamlessly combines weaving, knitting and braiding",
+  "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+  "score": 261,
+  "by": "PaulHoule",
+  "time": "2026-11-24T18:10:45.000Z"
+ },
+ {
+  "id": 50672992,
+  "title": "Civet: TypeScript superset that favors more types and less typing",
+  "url": "https://github.com/DanielXMoore/Civet",
   "score": 31,
-  "by": "todsacerdoti",
-  "time": "2026-11-28T06:14:21.000Z"
+  "by": "nateb2022",
+  "time": "2026-11-28T00:12:12.000Z"
+ },
+ {
+  "id": 50677091,
+  "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+  "url": "https://scriptor-pro.github.io/luciole-mono/",
+  "score": 131,
+  "by": "BaudouinVH",
+  "time": "2026-11-28T12:50:15.000Z"
+ },
+ {
+  "id": 50647801,
+  "title": "Rødhals Man: a life at the end of the Mesolithic world",
+  "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+  "score": 7,
+  "by": "anyonecancode",
+  "time": "2026-11-25T21:27:55.000Z"
+ },
+ {
+  "id": 50672565,
+  "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+  "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+  "score": 566,
+  "by": "ComputedCamp995",
+  "time": "2026-11-27T23:06:29.000Z"
+ },
+ {
+  "id": 50679698,
+  "title": "1984 Hosting services are currently being brought back online",
+  "url": "https://1984.hosting/",
+  "score": 19,
+  "by": "Bender",
+  "time": "2026-11-28T17:11:34.000Z"
+ },
+ {
+  "id": 50657346,
+  "title": "The Balatro Timeline",
+  "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+  "score": 542,
+  "by": "sheepscreek",
+  "time": "2026-11-26T17:20:27.000Z"
+ },
+ {
+  "id": 50643158,
+  "title": "GPT 6.2 Astra Solves a Historical Mystery",
+  "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+  "score": 523,
+  "by": "dr_red_dog",
+  "time": "2026-11-25T15:16:53.000Z"
+ },
+ {
+  "id": 50668145,
+  "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+  "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+  "score": 604,
+  "by": "scanr",
+  "time": "2026-11-27T15:40:31.000Z"
  }
 ]
