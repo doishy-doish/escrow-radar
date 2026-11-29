@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T01:56:45.237Z",
+ "ts": "2026-11-29T09:47:17.054Z",
  "count": 0,
  "alerts": [],
  "demoted": [
@@ -18,6 +18,10 @@
   {
    "id": "paraloom-core#1683",
    "stale_reason": "stale_target:src/privacy/pool.rs:118d"
+  },
+  {
+   "id": "paraloom-core#1724",
+   "stale_reason": "repo_mismatch:lib/paraloom/swapOutputs.ts"
   },
   {
    "id": "paraloom-core#1723",

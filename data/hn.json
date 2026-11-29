@@ -1,242 +1,242 @@
 [
  {
-  "id": 50682659,
-  "title": "PocketBase has moved off GitHub",
-  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-  "score": 171,
-  "by": "p2detar",
-  "time": "2026-11-28T22:12:15.000Z"
+  "id": 50684400,
+  "title": "Attention Kmart shoppers – music played over the store PA",
+  "url": "https://www.attentionshoppers.net/",
+  "score": 287,
+  "by": "ChrisArchitect",
+  "time": "2026-11-29T02:24:23.000Z"
  },
  {
-  "id": 50676723,
-  "title": "Audible removes download option for purchased audiobooks",
-  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-  "score": 1100,
-  "by": "DeepLogin",
-  "time": "2026-11-28T11:51:27.000Z"
+  "id": 50685643,
+  "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+  "url": "https://arxiv.org/abs/2609.37693",
+  "score": 58,
+  "by": "peter_d_sherman",
+  "time": "2026-11-29T06:58:25.000Z"
+ },
+ {
+  "id": 50683972,
+  "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+  "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+  "score": 110,
+  "by": "xadz",
+  "time": "2026-11-29T01:14:32.000Z"
+ },
+ {
+  "id": 50641990,
+  "title": "Optimizing Rustc's next trait solver",
+  "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+  "score": 116,
+  "by": "g0xA52A2A",
+  "time": "2026-11-25T13:23:58.000Z"
+ },
+ {
+  "id": 50629853,
+  "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+  "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+  "score": 36,
+  "by": "speckx",
+  "time": "2026-11-24T15:43:52.000Z"
  },
  {
   "id": 50681616,
   "title": "Show HN: I made a tiny live replica of SFO",
   "url": "https://tinysfo.com/",
-  "score": 298,
+  "score": 467,
   "by": "eiiot",
   "time": "2026-11-28T20:19:37.000Z"
  },
  {
-  "id": 50682381,
-  "title": "The importance of understanding what the fuck is going on",
-  "url": "https://blog.jsbarretto.com/post/understanding",
-  "score": 80,
-  "by": "notfried",
-  "time": "2026-11-28T21:41:36.000Z"
+  "id": 50685334,
+  "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+  "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+  "score": 50,
+  "by": "xenophonf",
+  "time": "2026-11-29T05:43:28.000Z"
  },
  {
-  "id": 50676390,
-  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-  "score": 917,
-  "by": "abedelez",
-  "time": "2026-11-28T10:37:40.000Z"
- },
- {
-  "id": 50679708,
-  "title": "Computer Disease (2020)",
-  "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-  "score": 201,
-  "by": "jvanderbot",
-  "time": "2026-11-28T17:12:25.000Z"
- },
- {
-  "id": 50682897,
-  "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-  "url": "https://github.com/Zabaca/peat",
-  "score": 36,
-  "by": "uptownhr",
-  "time": "2026-11-28T22:39:20.000Z"
- },
- {
-  "id": 50678901,
-  "title": "Silently degrading the model's capabilities is sabotage",
-  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-  "score": 643,
-  "by": "tosh",
-  "time": "2026-11-28T15:55:54.000Z"
+  "id": 50682659,
+  "title": "PocketBase has moved off GitHub",
+  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+  "score": 313,
+  "by": "p2detar",
+  "time": "2026-11-28T22:12:15.000Z"
  },
  {
   "id": 50681509,
   "title": "Gmail \"Send as\" ends January 2027",
   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-  "score": 273,
+  "score": 427,
   "by": "tombakerbuilds",
   "time": "2026-11-28T20:07:37.000Z"
+ },
+ {
+  "id": 50682381,
+  "title": "The importance of understanding what the fuck is going on",
+  "url": "https://blog.jsbarretto.com/post/understanding",
+  "score": 381,
+  "by": "notfried",
+  "time": "2026-11-28T21:41:36.000Z"
+ },
+ {
+  "id": 50646798,
+  "title": "Guitar Hero, but for Hand Bells",
+  "url": "https://dingdonghero.com",
+  "score": 35,
+  "by": "devbytes",
+  "time": "2026-11-25T20:05:04.000Z"
+ },
+ {
+  "id": 50685105,
+  "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+  "url": "https://github.com/petabyt/clanker-rkqemu",
+  "score": 29,
+  "by": "petabyt",
+  "time": "2026-11-29T04:52:21.000Z"
+ },
+ {
+  "id": 50636799,
+  "title": "The Rise of Low Precision Floating Point",
+  "url": "https://arxiv.org/abs/2611.00301",
+  "score": 38,
+  "by": "matt_d",
+  "time": "2026-11-25T00:17:54.000Z"
+ },
+ {
+  "id": 50678901,
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "score": 834,
+  "by": "tosh",
+  "time": "2026-11-28T15:55:54.000Z"
+ },
+ {
+  "id": 50679708,
+  "title": "Computer Disease (2020)",
+  "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+  "score": 238,
+  "by": "jvanderbot",
+  "time": "2026-11-28T17:12:25.000Z"
+ },
+ {
+  "id": 50676723,
+  "title": "Audible removes download option for purchased audiobooks",
+  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "score": 1326,
+  "by": "DeepLogin",
+  "time": "2026-11-28T11:51:27.000Z"
+ },
+ {
+  "id": 50656350,
+  "title": "People who refuse to let their gadgets die",
+  "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+  "score": 70,
+  "by": "FinnLobsien",
+  "time": "2026-11-26T15:34:06.000Z"
+ },
+ {
+  "id": 50684792,
+  "title": "Hacker Laws",
+  "url": "https://github.com/dwmkerr/hacker-laws",
+  "score": 41,
+  "by": "Olshansky",
+  "time": "2026-11-29T03:42:13.000Z"
+ },
+ {
+  "id": 50645860,
+  "title": "Decoding the Sound of Golf Club Tags",
+  "url": "https://ossgolf.com/posts/osstaglab/",
+  "score": 3,
+  "by": "hdz",
+  "time": "2026-11-25T18:46:54.000Z"
  },
  {
   "id": 50683565,
   "title": "Lua as a Query Language",
   "url": "https://remy.wang/blog/lua-ql.html",
-  "score": 14,
+  "score": 73,
   "by": "remywang",
   "time": "2026-11-29T00:09:06.000Z"
  },
  {
-  "id": 50659844,
-  "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-  "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-  "score": 19,
-  "by": "dverlaeckt80",
-  "time": "2026-11-26T21:08:12.000Z"
- },
- {
-  "id": 50680175,
-  "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-  "score": 157,
-  "by": "dboreham",
-  "time": "2026-11-28T17:53:53.000Z"
- },
- {
-  "id": 50682132,
-  "title": "Show HN: Archive95, an independent archive of the early web",
-  "url": "https://archive95.net/",
-  "score": 53,
-  "by": "WumboSpasm",
-  "time": "2026-11-28T21:17:51.000Z"
- },
- {
-  "id": 50657937,
-  "title": "Nightmare mode: simulating disk failures",
-  "url": "https://antithesis.com/blog/2026/nightmare-mode/",
-  "score": 26,
-  "by": "dverlaeckt80",
-  "time": "2026-11-26T18:13:10.000Z"
- },
- {
-  "id": 50642567,
-  "title": "Tilapia are multi-jawed monsters",
-  "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-  "score": 46,
-  "by": "surprisetalk",
-  "time": "2026-11-25T14:20:08.000Z"
+  "id": 50651289,
+  "title": "Doug Lea's Malloc",
+  "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+  "score": 35,
+  "by": "grep_it",
+  "time": "2026-11-26T04:07:44.000Z"
  },
  {
   "id": 50658063,
   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
   "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-  "score": 57,
+  "score": 107,
   "by": "rgoomar",
   "time": "2026-11-26T18:25:21.000Z"
  },
  {
-  "id": 50682432,
-  "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-  "url": "https://trost.co/venndetta/",
-  "score": 32,
-  "by": "matthewtoast",
-  "time": "2026-11-28T21:47:13.000Z"
+  "id": 50644839,
+  "title": "The Engineering of Smartphone Cameras",
+  "url": "https://www.pencilofrays.com/smartphone-lens/",
+  "score": 45,
+  "by": "nbernard",
+  "time": "2026-11-25T17:20:14.000Z"
+ },
+ {
+  "id": 50683945,
+  "title": "Cryptography Incident Review Group",
+  "url": "https://cirg.org/",
+  "score": 68,
+  "by": "heavensteeth",
+  "time": "2026-11-29T01:10:45.000Z"
+ },
+ {
+  "id": 50682132,
+  "title": "Show HN: Archive95, an independent archive of the early web",
+  "url": "https://archive95.net/",
+  "score": 112,
+  "by": "WumboSpasm",
+  "time": "2026-11-28T21:17:51.000Z"
+ },
+ {
+  "id": 50642567,
+  "title": "Tilapia are multi-jawed monsters",
+  "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+  "score": 89,
+  "by": "surprisetalk",
+  "time": "2026-11-25T14:20:08.000Z"
+ },
+ {
+  "id": 50659844,
+  "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+  "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+  "score": 55,
+  "by": "dverlaeckt80",
+  "time": "2026-11-26T21:08:12.000Z"
  },
  {
   "id": 50637487,
   "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
   "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-  "score": 77,
+  "score": 112,
   "by": "zdw",
   "time": "2026-11-25T02:06:32.000Z"
  },
  {
-  "id": 50676752,
-  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-  "score": 262,
-  "by": "homarp",
-  "time": "2026-11-28T11:57:04.000Z"
+  "id": 50680175,
+  "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+  "score": 196,
+  "by": "dboreham",
+  "time": "2026-11-28T17:53:53.000Z"
  },
  {
-  "id": 50681878,
-  "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-  "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-  "score": 42,
-  "by": "simonebrunozzi",
-  "time": "2026-11-28T20:47:38.000Z"
- },
- {
-  "id": 50681474,
-  "title": "Language Modeling Is Compression [pdf]",
-  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-  "score": 66,
-  "by": "gmays",
-  "time": "2026-11-28T20:03:12.000Z"
- },
- {
-  "id": 50654369,
-  "title": "A World of Maps, Folded Flat",
-  "url": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
-  "score": 4,
-  "by": "subaelyo",
-  "time": "2026-11-26T12:01:59.000Z"
- },
- {
-  "id": 50683882,
-  "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-  "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-  "score": 25,
-  "by": "vismit2000",
-  "time": "2026-11-29T00:57:07.000Z"
- },
- {
-  "id": 50676672,
-  "title": "Farewell",
-  "url": "https://github.com/p-e-w/heretic/issues/601",
-  "score": 1025,
-  "by": "nolist_policy",
-  "time": "2026-11-28T11:42:26.000Z"
- },
- {
-  "id": 50678273,
-  "title": "Physics Breakthrough Simulator",
-  "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-  "score": 162,
-  "by": "machinerychorus",
-  "time": "2026-11-28T14:52:45.000Z"
- },
- {
-  "id": 50676199,
-  "title": "Diablo II",
-  "url": "https://www.filfre.net/2026/11/diablo-ii/",
-  "score": 253,
-  "by": "doppp",
-  "time": "2026-11-28T09:54:19.000Z"
- },
- {
-  "id": 50680411,
-  "title": "Show HN: Pippin – Message your agents from any device",
-  "url": "https://pippin.chat",
-  "score": 21,
-  "by": "cwbuilds",
-  "time": "2026-11-28T18:17:58.000Z"
- },
- {
-  "id": 50647801,
-  "title": "Rødhals Man: a life at the end of the Mesolithic world",
-  "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
-  "score": 30,
-  "by": "anyonecancode",
-  "time": "2026-11-25T21:27:55.000Z"
- },
- {
-  "id": 50677861,
-  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-  "url": "https://github.com/RiccardoSottini/AffrescoUI",
-  "score": 104,
-  "by": "RiccardoSottini",
-  "time": "2026-11-28T14:09:39.000Z"
- },
- {
-  "id": 50644301,
-  "title": "How Old Electromechanical Pinball Machines Work",
-  "url": "https://how-old-pinball-machines-work.mattmakai.com/",
-  "score": 63,
-  "by": "makaimc",
-  "time": "2026-11-25T16:39:24.000Z"
+  "id": 50685907,
+  "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+  "url": "https://twitter.com/nixonist/status/2126542374914650114",
+  "score": 16,
+  "by": "MrBuddyCasino",
+  "time": "2026-11-29T08:00:29.000Z"
  }
 ]
