@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T09:47:18.583Z",
+ "checked_at": "2026-11-29T18:21:15.423Z",
  "codehawks": {
   "ok": true,
   "count": 45,
@@ -647,7 +647,7 @@
     "n": 147,
     "price": 1,
     "status": "open",
-    "avail": "43/100",
+    "avail": "32/100",
     "posted": "2026-11-10"
    }
   ]

@@ -1,242 +1,242 @@
 [
  {
-  "id": 50684400,
-  "title": "Attention Kmart shoppers – music played over the store PA",
-  "url": "https://www.attentionshoppers.net/",
-  "score": 287,
-  "by": "ChrisArchitect",
-  "time": "2026-11-29T02:24:23.000Z"
+  "id": 50689903,
+  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+  "url": "https://arxiv.org/abs/2611.27425",
+  "score": 83,
+  "by": "hvp1621",
+  "time": "2026-11-29T17:12:02.000Z"
+ },
+ {
+  "id": 50689816,
+  "title": "If you want failover to work well, use it often",
+  "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+  "score": 52,
+  "by": "madflojo",
+  "time": "2026-11-29T17:02:54.000Z"
+ },
+ {
+  "id": 50686688,
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "score": 482,
+  "by": "bloopernova",
+  "time": "2026-11-29T10:46:31.000Z"
+ },
+ {
+  "id": 50690267,
+  "title": "Microplastics in Household Dust",
+  "url": "https://idw-online.de/en/news881452",
+  "score": 20,
+  "by": "randycupertino",
+  "time": "2026-11-29T17:48:42.000Z"
+ },
+ {
+  "id": 50690043,
+  "title": "Nearly 2B credentials exposed in a publicly accessible database",
+  "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+  "score": 19,
+  "by": "basilgohar",
+  "time": "2026-11-29T17:26:09.000Z"
+ },
+ {
+  "id": 50687448,
+  "title": "Borland's DOS compilers, rebuilt from their own binaries",
+  "url": "https://github.com/abedegno/borland-reborn",
+  "score": 136,
+  "by": "frostbyte7",
+  "time": "2026-11-29T12:51:39.000Z"
+ },
+ {
+  "id": 50689469,
+  "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+  "url": "https://bbenchoff.com/pages/Salesforce.html",
+  "score": 23,
+  "by": "wanderingjew",
+  "time": "2026-11-29T16:32:52.000Z"
+ },
+ {
+  "id": 50678242,
+  "title": "An exhaustive review of design tool hover areas",
+  "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+  "score": 99,
+  "by": "bpierre",
+  "time": "2026-11-28T14:49:00.000Z"
+ },
+ {
+  "id": 50687538,
+  "title": "Your family should have a shared two-factor authentication code",
+  "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+  "score": 207,
+  "by": "robin_reala",
+  "time": "2026-11-29T13:02:00.000Z"
+ },
+ {
+  "id": 50689389,
+  "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+  "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+  "score": 76,
+  "by": "DeepLogin",
+  "time": "2026-11-29T16:24:27.000Z"
+ },
+ {
+  "id": 50665337,
+  "title": "The Math Behind Counter-Strike Surfing",
+  "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+  "score": 132,
+  "by": "v3gas",
+  "time": "2026-11-27T10:47:20.000Z"
+ },
+ {
+  "id": 50680841,
+  "title": "\"This message has been on the screen for almost two hours now.\"",
+  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+  "score": 87,
+  "by": "firloop",
+  "time": "2026-11-28T18:57:47.000Z"
+ },
+ {
+  "id": 50678153,
+  "title": "Disk Utility needs loving care and attention",
+  "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+  "score": 129,
+  "by": "zdw",
+  "time": "2026-11-28T14:37:45.000Z"
  },
  {
   "id": 50685643,
   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
   "url": "https://arxiv.org/abs/2609.37693",
-  "score": 58,
+  "score": 190,
   "by": "peter_d_sherman",
   "time": "2026-11-29T06:58:25.000Z"
  },
  {
-  "id": 50683972,
-  "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-  "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-  "score": 110,
-  "by": "xadz",
-  "time": "2026-11-29T01:14:32.000Z"
+  "id": 50689977,
+  "title": "Building an Unpopular World",
+  "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+  "score": 16,
+  "by": "Luc",
+  "time": "2026-11-29T17:19:13.000Z"
  },
  {
-  "id": 50641990,
-  "title": "Optimizing Rustc's next trait solver",
-  "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-  "score": 116,
-  "by": "g0xA52A2A",
-  "time": "2026-11-25T13:23:58.000Z"
+  "id": 50689523,
+  "title": "Spectral imaging through time – Elad Orbach",
+  "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+  "score": 9,
+  "by": "rbanffy",
+  "time": "2026-11-29T16:37:15.000Z"
  },
  {
-  "id": 50629853,
-  "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-  "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-  "score": 36,
-  "by": "speckx",
-  "time": "2026-11-24T15:43:52.000Z"
+  "id": 50689083,
+  "title": "A portable SCTP userland stack",
+  "url": "https://github.com/sctplab/usrsctp",
+  "score": 16,
+  "by": "mococa",
+  "time": "2026-11-29T15:51:41.000Z"
+ },
+ {
+  "id": 50684400,
+  "title": "Attention Kmart shoppers – music played over the store PA",
+  "url": "https://www.attentionshoppers.net/",
+  "score": 441,
+  "by": "ChrisArchitect",
+  "time": "2026-11-29T02:24:23.000Z"
+ },
+ {
+  "id": 50686078,
+  "title": "Get a Cable Modem Go to Jail (1999)",
+  "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+  "score": 140,
+  "by": "romania1",
+  "time": "2026-11-29T08:37:49.000Z"
+ },
+ {
+  "id": 50651729,
+  "title": "Study explains why radiation-triggered failures occur in electronics",
+  "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+  "score": 13,
+  "by": "giuliomagnifico",
+  "time": "2026-11-26T05:14:09.000Z"
  },
  {
   "id": 50681616,
   "title": "Show HN: I made a tiny live replica of SFO",
   "url": "https://tinysfo.com/",
-  "score": 467,
+  "score": 543,
   "by": "eiiot",
   "time": "2026-11-28T20:19:37.000Z"
  },
  {
-  "id": 50685334,
-  "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-  "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-  "score": 50,
-  "by": "xenophonf",
-  "time": "2026-11-29T05:43:28.000Z"
+  "id": 50652028,
+  "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+  "url": "https://akkartik.name/post/straumli",
+  "score": 101,
+  "by": "akkartik",
+  "time": "2026-11-26T06:08:18.000Z"
  },
  {
-  "id": 50682659,
-  "title": "PocketBase has moved off GitHub",
-  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-  "score": 313,
-  "by": "p2detar",
-  "time": "2026-11-28T22:12:15.000Z"
+  "id": 50687017,
+  "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+  "url": "https://danilafe.com/blog/verifiable_language/",
+  "score": 61,
+  "by": "mpweiher",
+  "time": "2026-11-29T11:37:24.000Z"
  },
  {
-  "id": 50681509,
-  "title": "Gmail \"Send as\" ends January 2027",
-  "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-  "score": 427,
-  "by": "tombakerbuilds",
-  "time": "2026-11-28T20:07:37.000Z"
+  "id": 50669961,
+  "title": "An open-source version of z-biotics",
+  "url": "https://www.oliviali.me/freebiotics",
+  "score": 9,
+  "by": "nharada",
+  "time": "2026-11-27T18:17:17.000Z"
  },
  {
-  "id": 50682381,
-  "title": "The importance of understanding what the fuck is going on",
-  "url": "https://blog.jsbarretto.com/post/understanding",
-  "score": 381,
-  "by": "notfried",
-  "time": "2026-11-28T21:41:36.000Z"
+  "id": 50688934,
+  "title": "Perplexity and Cloudflare decision models carry China bias",
+  "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+  "score": 79,
+  "by": "mishana4life",
+  "time": "2026-11-29T15:38:02.000Z"
  },
  {
-  "id": 50646798,
-  "title": "Guitar Hero, but for Hand Bells",
-  "url": "https://dingdonghero.com",
-  "score": 35,
-  "by": "devbytes",
-  "time": "2026-11-25T20:05:04.000Z"
+  "id": 50683972,
+  "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+  "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+  "score": 225,
+  "by": "xadz",
+  "time": "2026-11-29T01:14:32.000Z"
  },
  {
-  "id": 50685105,
-  "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-  "url": "https://github.com/petabyt/clanker-rkqemu",
-  "score": 29,
-  "by": "petabyt",
-  "time": "2026-11-29T04:52:21.000Z"
+  "id": 50688360,
+  "title": "I Like Working on Hard Problems",
+  "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+  "score": 13,
+  "by": "HipstaJules",
+  "time": "2026-11-29T14:43:03.000Z"
  },
  {
-  "id": 50636799,
-  "title": "The Rise of Low Precision Floating Point",
-  "url": "https://arxiv.org/abs/2611.00301",
-  "score": 38,
-  "by": "matt_d",
-  "time": "2026-11-25T00:17:54.000Z"
+  "id": 50667154,
+  "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+  "url": "https://github.com/BobClawblaw/torqwave",
+  "score": 31,
+  "by": "hjm",
+  "time": "2026-11-27T14:10:37.000Z"
  },
  {
-  "id": 50678901,
-  "title": "Silently degrading the model's capabilities is sabotage",
-  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-  "score": 834,
-  "by": "tosh",
-  "time": "2026-11-28T15:55:54.000Z"
+  "id": 50629853,
+  "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+  "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+  "score": 142,
+  "by": "speckx",
+  "time": "2026-11-24T15:43:52.000Z"
  },
  {
-  "id": 50679708,
-  "title": "Computer Disease (2020)",
-  "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-  "score": 238,
-  "by": "jvanderbot",
-  "time": "2026-11-28T17:12:25.000Z"
- },
- {
-  "id": 50676723,
-  "title": "Audible removes download option for purchased audiobooks",
-  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-  "score": 1326,
-  "by": "DeepLogin",
-  "time": "2026-11-28T11:51:27.000Z"
- },
- {
-  "id": 50656350,
-  "title": "People who refuse to let their gadgets die",
-  "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-  "score": 70,
-  "by": "FinnLobsien",
-  "time": "2026-11-26T15:34:06.000Z"
- },
- {
-  "id": 50684792,
-  "title": "Hacker Laws",
-  "url": "https://github.com/dwmkerr/hacker-laws",
-  "score": 41,
-  "by": "Olshansky",
-  "time": "2026-11-29T03:42:13.000Z"
- },
- {
-  "id": 50645860,
-  "title": "Decoding the Sound of Golf Club Tags",
-  "url": "https://ossgolf.com/posts/osstaglab/",
-  "score": 3,
-  "by": "hdz",
-  "time": "2026-11-25T18:46:54.000Z"
- },
- {
-  "id": 50683565,
-  "title": "Lua as a Query Language",
-  "url": "https://remy.wang/blog/lua-ql.html",
-  "score": 73,
-  "by": "remywang",
-  "time": "2026-11-29T00:09:06.000Z"
- },
- {
-  "id": 50651289,
-  "title": "Doug Lea's Malloc",
-  "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
-  "score": 35,
-  "by": "grep_it",
-  "time": "2026-11-26T04:07:44.000Z"
- },
- {
-  "id": 50658063,
-  "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-  "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-  "score": 107,
-  "by": "rgoomar",
-  "time": "2026-11-26T18:25:21.000Z"
- },
- {
-  "id": 50644839,
-  "title": "The Engineering of Smartphone Cameras",
-  "url": "https://www.pencilofrays.com/smartphone-lens/",
-  "score": 45,
-  "by": "nbernard",
-  "time": "2026-11-25T17:20:14.000Z"
- },
- {
-  "id": 50683945,
-  "title": "Cryptography Incident Review Group",
-  "url": "https://cirg.org/",
-  "score": 68,
-  "by": "heavensteeth",
-  "time": "2026-11-29T01:10:45.000Z"
- },
- {
-  "id": 50682132,
-  "title": "Show HN: Archive95, an independent archive of the early web",
-  "url": "https://archive95.net/",
-  "score": 112,
-  "by": "WumboSpasm",
-  "time": "2026-11-28T21:17:51.000Z"
- },
- {
-  "id": 50642567,
-  "title": "Tilapia are multi-jawed monsters",
-  "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-  "score": 89,
-  "by": "surprisetalk",
-  "time": "2026-11-25T14:20:08.000Z"
- },
- {
-  "id": 50659844,
-  "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-  "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-  "score": 55,
-  "by": "dverlaeckt80",
-  "time": "2026-11-26T21:08:12.000Z"
- },
- {
-  "id": 50637487,
-  "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-  "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-  "score": 112,
-  "by": "zdw",
-  "time": "2026-11-25T02:06:32.000Z"
- },
- {
-  "id": 50680175,
-  "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+  "id": 50641990,
+  "title": "Optimizing Rustc's next trait solver",
+  "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
   "score": 196,
-  "by": "dboreham",
-  "time": "2026-11-28T17:53:53.000Z"
- },
- {
-  "id": 50685907,
-  "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-  "url": "https://twitter.com/nixonist/status/2126542374914650114",
-  "score": 16,
-  "by": "MrBuddyCasino",
-  "time": "2026-11-29T08:00:29.000Z"
+  "by": "g0xA52A2A",
+  "time": "2026-11-25T13:23:58.000Z"
  }
 ]
