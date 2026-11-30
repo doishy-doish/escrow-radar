@@ -1,242 +1,242 @@
 [
  {
+  "id": 50705876,
+  "title": "Behringer shuts down its German development center after 37 Years",
+  "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+  "score": 107,
+  "by": "mobilio",
+  "time": "2026-11-30T20:35:08.000Z"
+ },
+ {
+  "id": 50701252,
+  "title": "Cryptanalytic result from Anthropic: paper title leaked",
+  "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+  "score": 385,
+  "by": "aklein",
+  "time": "2026-11-30T15:41:36.000Z"
+ },
+ {
+  "id": 50705136,
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "url": "https://www.crowdgpt.net/",
+  "score": 88,
+  "by": "Vxtzq",
+  "time": "2026-11-30T19:48:01.000Z"
+ },
+ {
+  "id": 50698903,
+  "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "score": 712,
+  "by": "rreyes1979",
+  "time": "2026-11-30T12:24:47.000Z"
+ },
+ {
+  "id": 50704958,
+  "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+  "url": "https://scottaaronson.blog/?p=10405",
+  "score": 67,
+  "by": "adamkurkiewicz",
+  "time": "2026-11-30T19:38:04.000Z"
+ },
+ {
+  "id": 50704184,
+  "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+  "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+  "score": 85,
+  "by": "mfrw",
+  "time": "2026-11-30T18:56:37.000Z"
+ },
+ {
+  "id": 50699217,
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "url": "https://weights-as-code.pages.dev/",
+  "score": 438,
+  "by": "umjunsik132",
+  "time": "2026-11-30T13:00:19.000Z"
+ },
+ {
+  "id": 50703563,
+  "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+  "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+  "score": 141,
+  "by": "ersinesen",
+  "time": "2026-11-30T18:11:45.000Z"
+ },
+ {
+  "id": 50699609,
+  "title": "We Must Pace the Frontier, Part 2",
+  "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "score": 246,
+  "by": "denysvitali",
+  "time": "2026-11-30T13:35:52.000Z"
+ },
+ {
+  "id": 50701430,
+  "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+  "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+  "score": 119,
+  "by": "lumpa",
+  "time": "2026-11-30T15:52:05.000Z"
+ },
+ {
+  "id": 50703799,
+  "title": "A 5090 has more transistors than existed on the planet in 1972",
+  "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+  "score": 238,
+  "by": "piyh",
+  "time": "2026-11-30T18:28:15.000Z"
+ },
+ {
+  "id": 50704595,
+  "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+  "url": "https://devicedaw.github.io/",
+  "score": 34,
+  "by": "devicedaw",
+  "time": "2026-11-30T19:18:14.000Z"
+ },
+ {
+  "id": 50704546,
+  "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+  "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+  "score": 228,
+  "by": "theanonymousone",
+  "time": "2026-11-30T19:15:22.000Z"
+ },
+ {
+  "id": 50678290,
+  "title": "iOS on iPod Nano",
+  "url": "https://github.com/nfzerox/iOSOniPodNano",
+  "score": 106,
+  "by": "msephton",
+  "time": "2026-11-28T14:54:24.000Z"
+ },
+ {
+  "id": 50698834,
+  "title": "Roc version 0.1.0, eight years in the making",
+  "url": "https://rtfeldman.com/roc-0.1.0",
+  "score": 401,
+  "by": "DrDeadCrash",
+  "time": "2026-11-30T12:15:41.000Z"
+ },
+ {
+  "id": 50702171,
+  "title": "A Visual Guide to Agent Harnesses",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "score": 103,
+  "by": "mariuz",
+  "time": "2026-11-30T16:45:17.000Z"
+ },
+ {
+  "id": 50703504,
+  "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+  "url": "https://github.com/maam00/fujikit",
+  "score": 44,
+  "by": "maam00",
+  "time": "2026-11-30T18:08:05.000Z"
+ },
+ {
+  "id": 50699391,
+  "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+  "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+  "score": 266,
+  "by": "josefinaspidlen",
+  "time": "2026-11-30T13:15:32.000Z"
+ },
+ {
+  "id": 50702913,
+  "title": "How we got RCE in ARTEX",
+  "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+  "score": 65,
+  "by": "security_aaudit",
+  "time": "2026-11-30T17:30:06.000Z"
+ },
+ {
+  "id": 50696035,
+  "title": "TrenTorch: Learn machine learning by building it",
+  "url": "https://trentorch.com/",
+  "score": 6,
+  "by": "auraham",
+  "time": "2026-11-30T05:25:11.000Z"
+ },
+ {
+  "id": 50699057,
+  "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+  "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+  "score": 175,
+  "by": "Eamarvac",
+  "time": "2026-11-30T12:41:57.000Z"
+ },
+ {
+  "id": 50679486,
+  "title": "How to Crochet Hyperbolic Space",
+  "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
+  "score": 16,
+  "by": "rectalogic",
+  "time": "2026-11-28T16:49:41.000Z"
+ },
+ {
+  "id": 50703573,
+  "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+  "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+  "score": 145,
+  "by": "haunter",
+  "time": "2026-11-30T18:13:02.000Z"
+ },
+ {
+  "id": 50699112,
+  "title": "Show HN: Web app to practice piano from a MIDI file",
+  "url": "https://piano.alexitc.com",
+  "score": 32,
+  "by": "AlexITC",
+  "time": "2026-11-30T12:49:23.000Z"
+ },
+ {
+  "id": 50700773,
+  "title": "The TV Mahjong Game: Straight and to the Point",
+  "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+  "score": 55,
+  "by": "nicole_express",
+  "time": "2026-11-30T15:06:39.000Z"
+ },
+ {
+  "id": 50703208,
+  "title": "Compare AI models side by side in a spreadsheet format",
+  "url": "https://gentable.ai/",
+  "score": 37,
+  "by": "tmslnz",
+  "time": "2026-11-30T17:47:14.000Z"
+ },
+ {
+  "id": 50701050,
+  "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+  "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+  "score": 219,
+  "by": "CGMthrowaway",
+  "time": "2026-11-30T15:30:16.000Z"
+ },
+ {
   "id": 50695539,
   "title": "Sudoku's Hidden Rule",
   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-  "score": 192,
+  "score": 445,
   "by": "multifasciatus",
   "time": "2026-11-30T03:49:48.000Z"
  },
  {
-  "id": 50676130,
-  "title": "The state of Rust allocators in 2026: stabilised",
-  "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-  "score": 72,
-  "by": "fanf2",
-  "time": "2026-11-28T09:42:09.000Z"
+  "id": 50698780,
+  "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+  "url": "https://github.com/0xSufi/fieldforge",
+  "score": 84,
+  "by": "binyu",
+  "time": "2026-11-30T12:05:44.000Z"
  },
  {
-  "id": 50693649,
-  "title": "Claude and I found a dwarf planet candidate",
-  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-  "score": 340,
-  "by": "nhatcher",
-  "time": "2026-11-29T23:39:37.000Z"
- },
- {
-  "id": 50693569,
-  "title": "Post-quantum encryption adoption",
-  "url": "https://radar.cloudflare.com/post-quantum",
-  "score": 248,
-  "by": "mfiguiere",
-  "time": "2026-11-29T23:31:48.000Z"
- },
- {
-  "id": 50689816,
-  "title": "If you want failover to work well, use it often",
-  "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-  "score": 399,
-  "by": "madflojo",
-  "time": "2026-11-29T17:02:54.000Z"
- },
- {
-  "id": 50693617,
-  "title": "Self-hosted software development factory",
-  "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-  "score": 169,
-  "by": "ingve",
-  "time": "2026-11-29T23:36:19.000Z"
- },
- {
-  "id": 50693701,
-  "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-  "url": "https://health.clevelandclinic.org/ozempic-babies",
-  "score": 195,
-  "by": "illidan1000",
-  "time": "2026-11-29T23:42:42.000Z"
- },
- {
-  "id": 50693623,
-  "title": "Cyanobacterium can adapt to simulated Martian conditions",
-  "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-  "score": 92,
-  "by": "hackthemack",
-  "time": "2026-11-29T23:36:54.000Z"
- },
- {
-  "id": 50673375,
-  "title": "Historic Great Lakes Bulker Departs for Boneyard",
-  "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-  "score": 18,
-  "by": "hermitdev",
-  "time": "2026-11-28T01:08:30.000Z"
- },
- {
-  "id": 50690043,
-  "title": "Nearly 2B credentials exposed in a publicly accessible database",
-  "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-  "score": 241,
-  "by": "basilgohar",
-  "time": "2026-11-29T17:26:09.000Z"
- },
- {
-  "id": 50689903,
-  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-  "url": "https://arxiv.org/abs/2611.27425",
-  "score": 228,
-  "by": "hvp1621",
-  "time": "2026-11-29T17:12:02.000Z"
- },
- {
-  "id": 50693315,
-  "title": "Banned from Google?",
-  "url": "https://bannedfromgoogle.com/",
-  "score": 534,
-  "by": "ondas",
-  "time": "2026-11-29T23:02:27.000Z"
- },
- {
-  "id": 50694650,
-  "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-  "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-  "score": 74,
-  "by": "umerf",
-  "time": "2026-11-30T01:40:11.000Z"
- },
- {
-  "id": 50675526,
-  "title": "So, how fast is numerical computation in Lean?",
-  "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
-  "score": 10,
-  "by": "matt_d",
-  "time": "2026-11-28T07:28:36.000Z"
- },
- {
-  "id": 50673082,
-  "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
-  "url": "https://hyperties.org/machine/games/zork/",
-  "score": 43,
-  "by": "DonHopkins",
-  "time": "2026-11-28T00:25:06.000Z"
- },
- {
-  "id": 50676907,
-  "title": "Why MySQL OR is slower than IN",
-  "url": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
-  "score": 18,
-  "by": "millspore",
-  "time": "2026-11-28T12:21:31.000Z"
- },
- {
-  "id": 50695689,
-  "title": "Emulator for Symbolics XL-1200 Lisp machine",
-  "url": "https://unya.github.io/xl1200-emu/",
-  "score": 27,
-  "by": "p_l",
-  "time": "2026-11-30T04:17:15.000Z"
- },
- {
-  "id": 50691466,
-  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-  "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-  "score": 423,
-  "by": "bifftastic",
-  "time": "2026-11-29T19:54:02.000Z"
- },
- {
-  "id": 50669096,
-  "title": "How to Brew Solar Powered Coffee",
-  "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
-  "score": 63,
-  "by": "Sir_Twist",
-  "time": "2026-11-27T17:07:31.000Z"
- },
- {
-  "id": 50690685,
-  "title": "Why I can't sell you a €1 email inbox",
-  "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-  "score": 816,
-  "by": "amaccuish",
-  "time": "2026-11-29T18:35:02.000Z"
- },
- {
-  "id": 50671342,
-  "title": "So, I rewrote my game in C3",
-  "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-  "score": 117,
-  "by": "lerno",
-  "time": "2026-11-27T20:29:30.000Z"
- },
- {
-  "id": 50635246,
-  "title": "New York Ban AI Chatbot Toys for 5 Years",
-  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-  "score": 139,
-  "by": "DeepLogin",
-  "time": "2026-11-24T21:49:50.000Z"
- },
- {
-  "id": 50617489,
-  "title": "Mass Destruction of Weapons",
-  "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
-  "score": 71,
-  "by": "Sniffnoy",
-  "time": "2026-11-23T19:17:04.000Z"
- },
- {
-  "id": 50690404,
-  "title": "Underrated reasons to be thankful VI",
-  "url": "https://dynomight.net/thanks-6/",
-  "score": 182,
-  "by": "Curiositry",
-  "time": "2026-11-29T18:03:47.000Z"
- },
- {
-  "id": 50694304,
-  "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-  "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-  "score": 173,
-  "by": "extasetoi12",
-  "time": "2026-11-30T00:53:27.000Z"
- },
- {
-  "id": 50680841,
-  "title": "\"This message has been on the screen for almost two hours now.\"",
-  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-  "score": 271,
-  "by": "firloop",
-  "time": "2026-11-28T18:57:47.000Z"
- },
- {
-  "id": 50690267,
-  "title": "Microplastics in household dust",
-  "url": "https://idw-online.de/en/news881452",
-  "score": 186,
-  "by": "randycupertino",
-  "time": "2026-11-29T17:48:42.000Z"
- },
- {
-  "id": 50665337,
-  "title": "The Math Behind Counter-Strike Surfing",
-  "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-  "score": 370,
-  "by": "v3gas",
-  "time": "2026-11-27T10:47:20.000Z"
- },
- {
-  "id": 50687448,
-  "title": "Borland's DOS compilers, rebuilt from their own binaries",
-  "url": "https://github.com/abedegno/borland-reborn",
-  "score": 233,
-  "by": "frostbyte7",
-  "time": "2026-11-29T12:51:39.000Z"
- },
- {
-  "id": 50694426,
-  "title": "Looped Models are Fast Multi-Token Predictors",
-  "url": "https://arxiv.org/abs/2611.33896",
-  "score": 94,
-  "by": "ComputedCamp995",
-  "time": "2026-11-30T01:08:47.000Z"
+  "id": 50681071,
+  "title": "Polykatamari – Roll up the world, one vertex at a time",
+  "url": "https://polykatamari.bisks.net/",
+  "score": 22,
+  "by": "bookofjoe",
+  "time": "2026-11-28T19:18:02.000Z"
  }
 ]
