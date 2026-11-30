@@ -39,12 +39,21 @@ async function frBoard() {
   const r = await fetch('https://gofrantic.com/v1/board', { headers: { 'User-Agent': UA } });
   if (!r.ok) throw new Error('fr ' + r.status);
   const j = await r.json();
-  const list = ((j && j.board && j.board.open_bounties) || []).map((b) => ({
-    n: b.number, price: b.price_usd, status: b.work_status,
+  const board = j && j.board ? j.board : {};
+  const list = ((board && board.open_bounties) || []).map((b) => ({
+    n: b.number,
+    price: b.price_usd,
+    status: b.work_status,
     avail: b.claim_slots ? (b.claim_slots.available + '/' + b.claim_slots.capacity) : '?',
     posted: (b.posted_at || '').slice(0, 10),
   }));
-  return { ok: true, day: j.board.day, open: j.board.bounties_open, funded: j.board.funded_usd, bounties: list };
+  return {
+    ok: true,
+    day: board.day,
+    open: board.bounties_open,
+    funded: board.funded_usd,
+    bounties: list,
+  };
 }
 
 async function gh(path, method, body) {
@@ -120,3 +129,4 @@ if (prev) {
 
 writeFileSync(STATE, JSON.stringify(next, null, 1) + '\n');
 console.log('wrote', STATE);
+export { frBoard };
