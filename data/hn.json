@@ -1,73 +1,217 @@
 [
  {
-  "id": 50689903,
-  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-  "url": "https://arxiv.org/abs/2611.27425",
-  "score": 83,
-  "by": "hvp1621",
-  "time": "2026-11-29T17:12:02.000Z"
+  "id": 50692564,
+  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+  "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+  "score": 267,
+  "by": "nettlin",
+  "time": "2026-11-29T21:46:02.000Z"
+ },
+ {
+  "id": 50693315,
+  "title": "Banned from Google?",
+  "url": "https://bannedfromgoogle.com/",
+  "score": 139,
+  "by": "ondas",
+  "time": "2026-11-29T23:02:27.000Z"
+ },
+ {
+  "id": 50690685,
+  "title": "Why I can't sell you a €1 email inbox",
+  "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+  "score": 626,
+  "by": "amaccuish",
+  "time": "2026-11-29T18:35:02.000Z"
+ },
+ {
+  "id": 50693326,
+  "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+  "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+  "score": 62,
+  "by": "simonebrunozzi",
+  "time": "2026-11-29T23:03:10.000Z"
+ },
+ {
+  "id": 50693623,
+  "title": "Cyanobacterium can adapt to simulated Martian conditions",
+  "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+  "score": 24,
+  "by": "hackthemack",
+  "time": "2026-11-29T23:36:54.000Z"
+ },
+ {
+  "id": 50693649,
+  "title": "Claude and I Found a Dwarf Planet Candidate",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "score": 26,
+  "by": "nhatcher",
+  "time": "2026-11-29T23:39:37.000Z"
  },
  {
   "id": 50689816,
   "title": "If you want failover to work well, use it often",
   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-  "score": 52,
+  "score": 270,
   "by": "madflojo",
   "time": "2026-11-29T17:02:54.000Z"
  },
  {
-  "id": 50686688,
-  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-  "score": 482,
-  "by": "bloopernova",
-  "time": "2026-11-29T10:46:31.000Z"
+  "id": 50693617,
+  "title": "Self-hosted software development factory",
+  "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+  "score": 15,
+  "by": "ingve",
+  "time": "2026-11-29T23:36:19.000Z"
  },
  {
-  "id": 50690267,
-  "title": "Microplastics in Household Dust",
-  "url": "https://idw-online.de/en/news881452",
-  "score": 20,
-  "by": "randycupertino",
-  "time": "2026-11-29T17:48:42.000Z"
+  "id": 50693569,
+  "title": "Post-Quantum Encryption Adoption",
+  "url": "https://radar.cloudflare.com/post-quantum",
+  "score": 11,
+  "by": "mfiguiere",
+  "time": "2026-11-29T23:31:48.000Z"
+ },
+ {
+  "id": 50689903,
+  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+  "url": "https://arxiv.org/abs/2611.27425",
+  "score": 183,
+  "by": "hvp1621",
+  "time": "2026-11-29T17:12:02.000Z"
  },
  {
   "id": 50690043,
   "title": "Nearly 2B credentials exposed in a publicly accessible database",
   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-  "score": 19,
+  "score": 178,
   "by": "basilgohar",
   "time": "2026-11-29T17:26:09.000Z"
+ },
+ {
+  "id": 50671342,
+  "title": "So, I rewrote my game in C3",
+  "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+  "score": 14,
+  "by": "lerno",
+  "time": "2026-11-27T20:29:30.000Z"
+ },
+ {
+  "id": 50693574,
+  "title": "Increased Capacity Amplifies Direction",
+  "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+  "score": 13,
+  "by": "OakNinja",
+  "time": "2026-11-29T23:32:07.000Z"
+ },
+ {
+  "id": 50686688,
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "score": 585,
+  "by": "bloopernova",
+  "time": "2026-11-29T10:46:31.000Z"
+ },
+ {
+  "id": 50693390,
+  "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+  "url": "https://github.com/oxydizer/rediwm",
+  "score": 12,
+  "by": "oxydizer",
+  "time": "2026-11-29T23:12:16.000Z"
+ },
+ {
+  "id": 50690267,
+  "title": "Microplastics in household dust",
+  "url": "https://idw-online.de/en/news881452",
+  "score": 127,
+  "by": "randycupertino",
+  "time": "2026-11-29T17:48:42.000Z"
+ },
+ {
+  "id": 50692592,
+  "title": "The End of Robot Learning and the Last Research Agenda",
+  "url": "https://vedder.io/misc/end_of_robot_learning.html",
+  "score": 30,
+  "by": "gmays",
+  "time": "2026-11-29T21:48:10.000Z"
+ },
+ {
+  "id": 50690404,
+  "title": "Underrated reasons to be thankful VI",
+  "url": "https://dynomight.net/thanks-6/",
+  "score": 119,
+  "by": "Curiositry",
+  "time": "2026-11-29T18:03:47.000Z"
  },
  {
   "id": 50687448,
   "title": "Borland's DOS compilers, rebuilt from their own binaries",
   "url": "https://github.com/abedegno/borland-reborn",
-  "score": 136,
+  "score": 191,
   "by": "frostbyte7",
   "time": "2026-11-29T12:51:39.000Z"
  },
  {
-  "id": 50689469,
-  "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-  "url": "https://bbenchoff.com/pages/Salesforce.html",
-  "score": 23,
-  "by": "wanderingjew",
-  "time": "2026-11-29T16:32:52.000Z"
+  "id": 50670180,
+  "title": "A Completely Useless Instruction?",
+  "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+  "score": 35,
+  "by": "ingve",
+  "time": "2026-11-27T18:36:01.000Z"
+ },
+ {
+  "id": 50690625,
+  "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+  "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+  "score": 197,
+  "by": "ryanedennis",
+  "time": "2026-11-29T18:28:11.000Z"
+ },
+ {
+  "id": 50680841,
+  "title": "\"This message has been on the screen for almost two hours now.\"",
+  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+  "score": 209,
+  "by": "firloop",
+  "time": "2026-11-28T18:57:47.000Z"
+ },
+ {
+  "id": 50665337,
+  "title": "The Math Behind Counter-Strike Surfing",
+  "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+  "score": 274,
+  "by": "v3gas",
+  "time": "2026-11-27T10:47:20.000Z"
+ },
+ {
+  "id": 50693631,
+  "title": "Porting Old Llamasoft Games to iOS",
+  "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+  "score": 5,
+  "by": "ingve",
+  "time": "2026-11-29T23:37:49.000Z"
  },
  {
   "id": 50678242,
   "title": "An exhaustive review of design tool hover areas",
   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-  "score": 99,
+  "score": 173,
   "by": "bpierre",
   "time": "2026-11-28T14:49:00.000Z"
+ },
+ {
+  "id": 50666051,
+  "title": "Marmot, an Alternative Go Compiler",
+  "url": "https://marmot.gaurav.zip/",
+  "score": 91,
+  "by": "andreynering",
+  "time": "2026-11-27T12:18:04.000Z"
  },
  {
   "id": 50687538,
   "title": "Your family should have a shared two-factor authentication code",
   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-  "score": 207,
+  "score": 340,
   "by": "robin_reala",
   "time": "2026-11-29T13:02:00.000Z"
  },
@@ -75,168 +219,24 @@
   "id": 50689389,
   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-  "score": 76,
+  "score": 295,
   "by": "DeepLogin",
   "time": "2026-11-29T16:24:27.000Z"
- },
- {
-  "id": 50665337,
-  "title": "The Math Behind Counter-Strike Surfing",
-  "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-  "score": 132,
-  "by": "v3gas",
-  "time": "2026-11-27T10:47:20.000Z"
- },
- {
-  "id": 50680841,
-  "title": "\"This message has been on the screen for almost two hours now.\"",
-  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-  "score": 87,
-  "by": "firloop",
-  "time": "2026-11-28T18:57:47.000Z"
- },
- {
-  "id": 50678153,
-  "title": "Disk Utility needs loving care and attention",
-  "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-  "score": 129,
-  "by": "zdw",
-  "time": "2026-11-28T14:37:45.000Z"
- },
- {
-  "id": 50685643,
-  "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-  "url": "https://arxiv.org/abs/2609.37693",
-  "score": 190,
-  "by": "peter_d_sherman",
-  "time": "2026-11-29T06:58:25.000Z"
- },
- {
-  "id": 50689977,
-  "title": "Building an Unpopular World",
-  "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
-  "score": 16,
-  "by": "Luc",
-  "time": "2026-11-29T17:19:13.000Z"
- },
- {
-  "id": 50689523,
-  "title": "Spectral imaging through time – Elad Orbach",
-  "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-  "score": 9,
-  "by": "rbanffy",
-  "time": "2026-11-29T16:37:15.000Z"
- },
- {
-  "id": 50689083,
-  "title": "A portable SCTP userland stack",
-  "url": "https://github.com/sctplab/usrsctp",
-  "score": 16,
-  "by": "mococa",
-  "time": "2026-11-29T15:51:41.000Z"
- },
- {
-  "id": 50684400,
-  "title": "Attention Kmart shoppers – music played over the store PA",
-  "url": "https://www.attentionshoppers.net/",
-  "score": 441,
-  "by": "ChrisArchitect",
-  "time": "2026-11-29T02:24:23.000Z"
- },
- {
-  "id": 50686078,
-  "title": "Get a Cable Modem Go to Jail (1999)",
-  "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-  "score": 140,
-  "by": "romania1",
-  "time": "2026-11-29T08:37:49.000Z"
  },
  {
   "id": 50651729,
   "title": "Study explains why radiation-triggered failures occur in electronics",
   "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-  "score": 13,
+  "score": 50,
   "by": "giuliomagnifico",
   "time": "2026-11-26T05:14:09.000Z"
  },
  {
-  "id": 50681616,
-  "title": "Show HN: I made a tiny live replica of SFO",
-  "url": "https://tinysfo.com/",
-  "score": 543,
-  "by": "eiiot",
-  "time": "2026-11-28T20:19:37.000Z"
- },
- {
-  "id": 50652028,
-  "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-  "url": "https://akkartik.name/post/straumli",
-  "score": 101,
-  "by": "akkartik",
-  "time": "2026-11-26T06:08:18.000Z"
- },
- {
   "id": 50687017,
-  "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+  "title": "So you want to build a mainstream formally verifiable language",
   "url": "https://danilafe.com/blog/verifiable_language/",
-  "score": 61,
+  "score": 95,
   "by": "mpweiher",
   "time": "2026-11-29T11:37:24.000Z"
- },
- {
-  "id": 50669961,
-  "title": "An open-source version of z-biotics",
-  "url": "https://www.oliviali.me/freebiotics",
-  "score": 9,
-  "by": "nharada",
-  "time": "2026-11-27T18:17:17.000Z"
- },
- {
-  "id": 50688934,
-  "title": "Perplexity and Cloudflare decision models carry China bias",
-  "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-  "score": 79,
-  "by": "mishana4life",
-  "time": "2026-11-29T15:38:02.000Z"
- },
- {
-  "id": 50683972,
-  "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-  "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-  "score": 225,
-  "by": "xadz",
-  "time": "2026-11-29T01:14:32.000Z"
- },
- {
-  "id": 50688360,
-  "title": "I Like Working on Hard Problems",
-  "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
-  "score": 13,
-  "by": "HipstaJules",
-  "time": "2026-11-29T14:43:03.000Z"
- },
- {
-  "id": 50667154,
-  "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
-  "url": "https://github.com/BobClawblaw/torqwave",
-  "score": 31,
-  "by": "hjm",
-  "time": "2026-11-27T14:10:37.000Z"
- },
- {
-  "id": 50629853,
-  "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-  "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-  "score": 142,
-  "by": "speckx",
-  "time": "2026-11-24T15:43:52.000Z"
- },
- {
-  "id": 50641990,
-  "title": "Optimizing Rustc's next trait solver",
-  "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-  "score": 196,
-  "by": "g0xA52A2A",
-  "time": "2026-11-25T13:23:58.000Z"
  }
 ]
