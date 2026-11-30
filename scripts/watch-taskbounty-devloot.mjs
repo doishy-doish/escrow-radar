@@ -49,7 +49,7 @@ async function dlOpen() {
   const j = JSON.parse(await call.text());
   const d = JSON.parse((j && j.result && j.result.content && j.result.content[0] && j.result.content[0].text) || '{}');
   const bounties = (d.bounties || []).map((b) => ({
-    id: b.id, issue: b.issueUrl, amount: b.amount,
+    id: b.id, issue: b.issueUrl || b.issue || '', amount: b.amount,
     status: b.status, difficulty: b.difficulty,
   }));
   return { ok: true, total: d.total || 0, bounties };
