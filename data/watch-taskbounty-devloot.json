@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T10:15:22.345Z",
+ "checked_at": "2026-12-02T08:01:42.664Z",
  "taskbounty": {
   "ok": true,
   "count": 0,
@@ -7,7 +7,7 @@
  },
  "devloot": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "bounties": [
    {
     "id": 32,
@@ -18,12 +18,6 @@
    {
     "id": 31,
     "issue": "https://github.com/devloot-xyz/LootTown/issues/3",
-    "amount": 5,
-    "status": "OPEN"
-   },
-   {
-    "id": 30,
-    "issue": "https://github.com/devloot-xyz/LootTown/issues/2",
     "amount": 5,
     "status": "OPEN"
    },
