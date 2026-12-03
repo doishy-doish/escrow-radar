@@ -1,15 +1,6 @@
 {
- "ts": "2026-12-02T08:01:42.615Z",
+ "ts": "2026-12-03T10:06:59.894Z",
  "count": 0,
  "alerts": [],
- "demoted": [
-  {
-   "id": "paraloom-core#1724",
-   "stale_reason": "repo_mismatch:lib/paraloom/swapOutputs.ts"
-  },
-  {
-   "id": "paraloom-core#1723",
-   "stale_reason": "repo_mismatch:src/background/index.ts"
-  }
- ]
+ "demoted": []
 }
