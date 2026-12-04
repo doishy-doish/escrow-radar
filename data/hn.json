@@ -1,49 +1,209 @@
 [
  {
-  "id": 50759568,
-  "title": "Got PQC?",
-  "url": "https://www.gotpqc.com",
-  "score": 127,
-  "by": "owenthejumper",
-  "time": "2026-12-04T11:50:20.000Z"
+  "id": 50762585,
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "score": 654,
+  "by": "cbeuw",
+  "time": "2026-12-04T16:00:11.000Z"
  },
  {
-  "id": 50758376,
-  "title": "How I almost found the eMudhra d=4 Private Key",
-  "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-  "score": 259,
-  "by": "hannob",
-  "time": "2026-12-04T09:15:31.000Z"
+  "id": 50764475,
+  "title": "Claude still falls for old jailbreak exploits",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "score": 234,
+  "by": "speckx",
+  "time": "2026-12-04T18:03:19.000Z"
  },
  {
-  "id": 50760520,
-  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-  "score": 256,
-  "by": "sheep1165",
-  "time": "2026-12-04T13:35:38.000Z"
+  "id": 50764235,
+  "title": "Into which trinitarian heresy hath ye fallen?",
+  "url": "https://blesswrong.com",
+  "score": 266,
+  "by": "rachelshu",
+  "time": "2026-12-04T17:48:54.000Z"
  },
  {
-  "id": 50746915,
-  "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-  "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-  "score": 29,
-  "by": "dverlaeckt80",
-  "time": "2026-12-03T15:11:15.000Z"
+  "id": 50764364,
+  "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+  "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+  "score": 172,
+  "by": "gnabgib",
+  "time": "2026-12-04T17:56:12.000Z"
+ },
+ {
+  "id": 50762368,
+  "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "url": "https://cleanyour.tv",
+  "score": 328,
+  "by": "kls0e",
+  "time": "2026-12-04T15:44:29.000Z"
+ },
+ {
+  "id": 50764602,
+  "title": "Our next chapter: Thunderbird Technologies Corporation",
+  "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+  "score": 128,
+  "by": "abraham",
+  "time": "2026-12-04T18:12:51.000Z"
+ },
+ {
+  "id": 50765700,
+  "title": "Measuring model capabilities for pacing the frontier",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "score": 89,
+  "by": "georgehill",
+  "time": "2026-12-04T19:32:35.000Z"
+ },
+ {
+  "id": 50767100,
+  "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+  "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+  "score": 133,
+  "by": "arto",
+  "time": "2026-12-04T21:25:29.000Z"
+ },
+ {
+  "id": 50764457,
+  "title": "Open Source Volumetric Capture",
+  "url": "https://ritmps.github.io/chumps/",
+  "score": 81,
+  "by": "bongoherbert",
+  "time": "2026-12-04T18:01:59.000Z"
+ },
+ {
+  "id": 50765708,
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "url": "https://github.com/needlestack/lest-c64",
+  "score": 80,
+  "by": "cyril-crutches",
+  "time": "2026-12-04T19:33:25.000Z"
+ },
+ {
+  "id": 50757517,
+  "title": "Intellectual Debt After Generative AI",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "score": 429,
+  "by": "theanonymousone",
+  "time": "2026-12-04T07:24:44.000Z"
+ },
+ {
+  "id": 50763308,
+  "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+  "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+  "score": 152,
+  "by": "futurecat",
+  "time": "2026-12-04T16:47:29.000Z"
+ },
+ {
+  "id": 50763084,
+  "title": "The spectrum between coding and vibe coding",
+  "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+  "score": 106,
+  "by": "dimonomid",
+  "time": "2026-12-04T16:33:53.000Z"
  },
  {
   "id": 50758542,
   "title": "An OS with no threads: The Actor Model",
   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-  "score": 191,
+  "score": 275,
   "by": "ingve",
   "time": "2026-12-04T09:34:13.000Z"
+ },
+ {
+  "id": 50759568,
+  "title": "Got PQC?",
+  "url": "https://www.gotpqc.com",
+  "score": 287,
+  "by": "owenthejumper",
+  "time": "2026-12-04T11:50:20.000Z"
+ },
+ {
+  "id": 50761885,
+  "title": "Wax: A User-Friendly Syntax for WebAssembly",
+  "url": "https://tarides.com/blog/2026-11-26-wax/",
+  "score": 155,
+  "by": "theanonymousone",
+  "time": "2026-12-04T15:12:21.000Z"
+ },
+ {
+  "id": 50762625,
+  "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+  "url": "https://github.com/weavon/weavon",
+  "score": 188,
+  "by": "deyvium",
+  "time": "2026-12-04T16:03:19.000Z"
+ },
+ {
+  "id": 50767154,
+  "title": "Post-Quantum GitHub SSH",
+  "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+  "score": 12,
+  "by": "embeng4096",
+  "time": "2026-12-04T21:29:43.000Z"
+ },
+ {
+  "id": 50764816,
+  "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+  "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+  "score": 99,
+  "by": "LubosD",
+  "time": "2026-12-04T18:28:08.000Z"
+ },
+ {
+  "id": 50758376,
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "score": 338,
+  "by": "hannob",
+  "time": "2026-12-04T09:15:31.000Z"
+ },
+ {
+  "id": 50763626,
+  "title": "Icewind Dale",
+  "url": "https://www.filfre.net/2026/12/icewind-dale/",
+  "score": 153,
+  "by": "doppp",
+  "time": "2026-12-04T17:08:25.000Z"
+ },
+ {
+  "id": 50765576,
+  "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+  "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+  "score": 22,
+  "by": "doener",
+  "time": "2026-12-04T19:23:31.000Z"
+ },
+ {
+  "id": 50766754,
+  "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+  "url": "https://offlaneai.com/",
+  "score": 12,
+  "by": "MykhailoSailor",
+  "time": "2026-12-04T20:58:12.000Z"
+ },
+ {
+  "id": 50763966,
+  "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+  "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+  "score": 53,
+  "by": "bpierre",
+  "time": "2026-12-04T17:31:39.000Z"
+ },
+ {
+  "id": 50762554,
+  "title": "HN Jobs Trends",
+  "url": "https://hnjobs.mathieularose.com/",
+  "score": 270,
+  "by": "rzk",
+  "time": "2026-12-04T15:57:57.000Z"
  },
  {
   "id": 50756729,
   "title": "Keeping HTTPS Connections Safe in Chrome",
   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "score": 404,
+  "score": 497,
   "by": "arwt",
   "time": "2026-12-04T05:16:56.000Z"
  },
@@ -51,192 +211,32 @@
   "id": 50759957,
   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-  "score": 202,
+  "score": 607,
   "by": "DeepLogin",
   "time": "2026-12-04T12:37:52.000Z"
+ },
+ {
+  "id": 50766453,
+  "title": "Minimax M4 Benchmarks on Artificial Analysis",
+  "url": "https://artificialanalysis.ai/models/minimax-m4",
+  "score": 16,
+  "by": "waximabbax",
+  "time": "2026-12-04T20:35:27.000Z"
  },
  {
   "id": 50757548,
   "title": "Avoiding embarrassment is getting expensive",
   "url": "https://tornikeo.com/avoiding-embarrassment/",
-  "score": 289,
+  "score": 423,
   "by": "tornikeo",
   "time": "2026-12-04T07:29:18.000Z"
  },
  {
-  "id": 50761388,
-  "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-  "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-  "score": 106,
-  "by": "afavour",
-  "time": "2026-12-04T14:37:23.000Z"
- },
- {
-  "id": 50760716,
-  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-  "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-  "score": 67,
-  "by": "jcolot",
-  "time": "2026-12-04T13:52:04.000Z"
- },
- {
-  "id": 50748168,
-  "title": "How far behind are open-weight models?",
-  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-  "score": 751,
-  "by": "ModelForge",
-  "time": "2026-12-03T16:22:57.000Z"
- },
- {
-  "id": 50749139,
-  "title": "Rex is now available to everyone",
-  "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-  "score": 986,
-  "by": "kylebarron",
-  "time": "2026-12-03T17:20:53.000Z"
- },
- {
-  "id": 50751970,
-  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-  "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-  "score": 373,
-  "by": "bobbitybobob",
-  "time": "2026-12-03T20:30:54.000Z"
- },
- {
-  "id": 50756380,
-  "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-  "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-  "score": 131,
-  "by": "FiderHi",
-  "time": "2026-12-04T04:17:06.000Z"
- },
- {
-  "id": 50744609,
-  "title": "Cloudflare will be fully post-quantum in 2027",
-  "url": "https://blog.cloudflare.com/project-quantum-leap/",
-  "score": 890,
-  "by": "jupenur",
-  "time": "2026-12-03T12:26:38.000Z"
- },
- {
-  "id": 50754860,
-  "title": "I quit big tech to build with AI",
-  "url": "https://drawsolve.com/blog/building-with-ai",
-  "score": 750,
-  "by": "James_Stryker_D",
-  "time": "2026-12-04T00:55:48.000Z"
- },
- {
-  "id": 50756452,
-  "title": "Plain Text Accounting",
-  "url": "https://plaintextaccounting.org/",
-  "score": 112,
-  "by": "saikatsg",
-  "time": "2026-12-04T04:29:23.000Z"
- },
- {
-  "id": 50757517,
-  "title": "Intellectual Debt After Generative AI",
-  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-  "score": 300,
-  "by": "theanonymousone",
-  "time": "2026-12-04T07:24:44.000Z"
- },
- {
-  "id": 50750276,
-  "title": "Post-quantum key exchange in Tailscale v1.106",
-  "url": "https://tailscale.com/blog/pqc-key-exchange",
-  "score": 480,
-  "by": "tatersolid",
-  "time": "2026-12-03T18:29:02.000Z"
- },
- {
-  "id": 50760374,
-  "title": "Why Aren't We Working Less?",
-  "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-  "score": 204,
-  "by": "tdermendjiev",
-  "time": "2026-12-04T13:21:58.000Z"
- },
- {
-  "id": 50747624,
-  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-  "score": 540,
-  "by": "cmrdporcupine",
-  "time": "2026-12-03T15:52:34.000Z"
- },
- {
-  "id": 50755448,
-  "title": "Qwen4-35B-A3B",
-  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-  "score": 863,
-  "by": "Philpax",
-  "time": "2026-12-04T02:12:12.000Z"
- },
- {
-  "id": 50748433,
-  "title": "Laravel for COBOL",
-  "url": "https://github.com/pihedy/laravel-cobol",
-  "score": 465,
-  "by": "choult",
-  "time": "2026-12-03T16:37:44.000Z"
- },
- {
-  "id": 50755297,
-  "title": "Am I a developer or just a good Googler? (2013)",
-  "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-  "score": 142,
-  "by": "bariumbitmap",
-  "time": "2026-12-04T01:49:01.000Z"
- },
- {
-  "id": 50757204,
-  "title": "Future of Software Is Open Source",
-  "url": "https://bexx.io/post/future-of-software-is-open-source/",
-  "score": 178,
-  "by": "bexxmodd",
-  "time": "2026-12-04T06:34:56.000Z"
- },
- {
-  "id": 50749376,
-  "title": "Prelude 9B open European model",
-  "url": "https://openeurollm.eu/blog/prelude-announcement",
-  "score": 938,
-  "by": "magru",
-  "time": "2026-12-03T17:32:51.000Z"
- },
- {
-  "id": 50736311,
-  "title": "Launching S3 Wormhole",
-  "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-  "score": 238,
-  "by": "lewww",
-  "time": "2026-12-02T21:15:08.000Z"
- },
- {
-  "id": 50736151,
-  "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-  "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-  "score": 263,
-  "by": "thehoff",
-  "time": "2026-12-02T21:04:24.000Z"
- },
- {
-  "id": 50751763,
-  "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-  "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-  "score": 179,
-  "by": "olaird25",
-  "time": "2026-12-03T20:15:19.000Z"
- },
- {
-  "id": 50747426,
-  "title": "Fingerprinting Chess Players by Their Move Timings",
-  "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-  "score": 156,
-  "by": "healeycodes",
-  "time": "2026-12-03T15:40:53.000Z"
+  "id": 50765469,
+  "title": "Show HN: Plastic disk force chain simulator",
+  "url": "https://forcechains.jkool.dev/",
+  "score": 16,
+  "by": "qtk8",
+  "time": "2026-12-04T19:15:57.000Z"
  }
 ]
