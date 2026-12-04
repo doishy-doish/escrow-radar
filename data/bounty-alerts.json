@@ -1,6 +1,27 @@
 {
- "ts": "2026-12-03T10:06:59.894Z",
+ "ts": "2026-12-04T07:09:03.283Z",
  "count": 0,
  "alerts": [],
- "demoted": []
+ "demoted": [
+  {
+   "id": "paraloom-core#1769",
+   "stale_reason": "repo_mismatch:src/background/index.ts"
+  },
+  {
+   "id": "paraloom-core#1768",
+   "stale_reason": "repo_mismatch:src/background/index.ts"
+  },
+  {
+   "id": "paraloom-core#1766",
+   "stale_reason": "repo_mismatch:lib/paraloom/swapOutputs.ts"
+  },
+  {
+   "id": "paraloom-core#1765",
+   "stale_reason": "repo_mismatch:lib/paraloom/transactFlow.ts"
+  },
+  {
+   "id": "paraloom-core#1767",
+   "stale_reason": "repo_mismatch:lib/paraloom/scan.ts"
+  }
+ ]
 }
