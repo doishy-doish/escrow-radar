@@ -1,8 +1,16 @@
 {
- "ts": "2026-12-05T03:54:27.120Z",
+ "ts": "2026-12-05T12:47:10.009Z",
  "count": 0,
  "alerts": [],
  "demoted": [
+  {
+   "id": "paraloom-core#1786",
+   "stale_reason": "stale_target:src/privacy/poseidon_circom.rs:114d"
+  },
+  {
+   "id": "paraloom-core#1782",
+   "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"
+  },
   {
    "id": "paraloom-core#1769",
    "stale_reason": "repo_mismatch:src/background/index.ts"
@@ -12,16 +20,12 @@
    "stale_reason": "repo_mismatch:src/background/index.ts"
   },
   {
-   "id": "paraloom-core#1766",
-   "stale_reason": "repo_mismatch:lib/paraloom/swapOutputs.ts"
-  },
-  {
    "id": "paraloom-core#1781",
    "stale_reason": "repo_mismatch:src/popup/ConnectApprove.tsx"
   },
   {
-   "id": "paraloom-core#1765",
-   "stale_reason": "repo_mismatch:lib/paraloom/transactFlow.ts"
+   "id": "paraloom-core#1784",
+   "stale_reason": "repo_mismatch:lib/paraloom/privateSwap.ts"
   },
   {
    "id": "paraloom-core#1780",
@@ -30,6 +34,10 @@
   {
    "id": "paraloom-core#1775",
    "stale_reason": "repo_mismatch:src/background/index.ts"
+  },
+  {
+   "id": "paraloom-core#1785",
+   "stale_reason": "stale_target:src/consensus/transact.rs:111d"
   },
   {
    "id": "paraloom-core#1779",
@@ -42,6 +50,10 @@
   {
    "id": "paraloom-core#1767",
    "stale_reason": "repo_mismatch:lib/paraloom/scan.ts"
+  },
+  {
+   "id": "paraloom-core#1783",
+   "stale_reason": "repo_mismatch:src/popup/Unlock.tsx"
   }
  ]
 }
