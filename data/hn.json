@@ -1,105 +1,145 @@
 [
  {
+  "id": 50768834,
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "score": 288,
+  "by": "maplet",
+  "time": "2026-12-05T00:32:42.000Z"
+ },
+ {
+  "id": 50769342,
+  "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "score": 96,
+  "by": "xhevahir",
+  "time": "2026-12-05T01:56:13.000Z"
+ },
+ {
+  "id": 50769076,
+  "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+  "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+  "score": 94,
+  "by": "acossta",
+  "time": "2026-12-05T01:08:51.000Z"
+ },
+ {
+  "id": 50767789,
+  "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+  "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+  "score": 166,
+  "by": "lumpa",
+  "time": "2026-12-04T22:28:51.000Z"
+ },
+ {
   "id": 50762585,
   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
   "url": "https://an.dywa.ng/ecc.html",
-  "score": 654,
+  "score": 807,
   "by": "cbeuw",
   "time": "2026-12-04T16:00:11.000Z"
+ },
+ {
+  "id": 50769304,
+  "title": "Tinybrowser: A browser running directly in the browser",
+  "url": "https://tinybrowser.ericc.ch/",
+  "score": 43,
+  "by": "auraham",
+  "time": "2026-12-05T01:48:41.000Z"
+ },
+ {
+  "id": 50767519,
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "score": 107,
+  "by": "shinryuu",
+  "time": "2026-12-04T22:01:24.000Z"
  },
  {
   "id": 50764475,
   "title": "Claude still falls for old jailbreak exploits",
   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-  "score": 234,
+  "score": 324,
   "by": "speckx",
   "time": "2026-12-04T18:03:19.000Z"
- },
- {
-  "id": 50764235,
-  "title": "Into which trinitarian heresy hath ye fallen?",
-  "url": "https://blesswrong.com",
-  "score": 266,
-  "by": "rachelshu",
-  "time": "2026-12-04T17:48:54.000Z"
- },
- {
-  "id": 50764364,
-  "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-  "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-  "score": 172,
-  "by": "gnabgib",
-  "time": "2026-12-04T17:56:12.000Z"
  },
  {
   "id": 50762368,
   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
   "url": "https://cleanyour.tv",
-  "score": 328,
+  "score": 440,
   "by": "kls0e",
   "time": "2026-12-04T15:44:29.000Z"
+ },
+ {
+  "id": 50764235,
+  "title": "Into which trinitarian heresy hath ye fallen?",
+  "url": "https://blesswrong.com",
+  "score": 401,
+  "by": "rachelshu",
+  "time": "2026-12-04T17:48:54.000Z"
+ },
+ {
+  "id": 50739109,
+  "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+  "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+  "score": 16,
+  "by": "dbreunig",
+  "time": "2026-12-03T00:58:03.000Z"
+ },
+ {
+  "id": 50764364,
+  "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+  "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+  "score": 223,
+  "by": "gnabgib",
+  "time": "2026-12-04T17:56:12.000Z"
  },
  {
   "id": 50764602,
   "title": "Our next chapter: Thunderbird Technologies Corporation",
   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-  "score": 128,
+  "score": 192,
   "by": "abraham",
   "time": "2026-12-04T18:12:51.000Z"
- },
- {
-  "id": 50765700,
-  "title": "Measuring model capabilities for pacing the frontier",
-  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-  "score": 89,
-  "by": "georgehill",
-  "time": "2026-12-04T19:32:35.000Z"
- },
- {
-  "id": 50767100,
-  "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-  "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-  "score": 133,
-  "by": "arto",
-  "time": "2026-12-04T21:25:29.000Z"
- },
- {
-  "id": 50764457,
-  "title": "Open Source Volumetric Capture",
-  "url": "https://ritmps.github.io/chumps/",
-  "score": 81,
-  "by": "bongoherbert",
-  "time": "2026-12-04T18:01:59.000Z"
- },
- {
-  "id": 50765708,
-  "title": "C64 3D first person game written in assembly by an LLM",
-  "url": "https://github.com/needlestack/lest-c64",
-  "score": 80,
-  "by": "cyril-crutches",
-  "time": "2026-12-04T19:33:25.000Z"
  },
  {
   "id": 50757517,
   "title": "Intellectual Debt After Generative AI",
   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-  "score": 429,
+  "score": 511,
   "by": "theanonymousone",
   "time": "2026-12-04T07:24:44.000Z"
  },
  {
-  "id": 50763308,
-  "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-  "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-  "score": 152,
-  "by": "futurecat",
-  "time": "2026-12-04T16:47:29.000Z"
+  "id": 50765700,
+  "title": "Measuring model capabilities for pacing the frontier",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "score": 154,
+  "by": "georgehill",
+  "time": "2026-12-04T19:32:35.000Z"
+ },
+ {
+  "id": 50764457,
+  "title": "Open Source Volumetric Capture",
+  "url": "https://ritmps.github.io/chumps/",
+  "score": 134,
+  "by": "bongoherbert",
+  "time": "2026-12-04T18:01:59.000Z"
+ },
+ {
+  "id": 50767100,
+  "title": "I just heard from a reliable source that ECC P-256 was broken",
+  "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+  "score": 328,
+  "by": "arto",
+  "time": "2026-12-04T21:25:29.000Z"
  },
  {
   "id": 50763084,
   "title": "The spectrum between coding and vibe coding",
   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-  "score": 106,
+  "score": 160,
   "by": "dimonomid",
   "time": "2026-12-04T16:33:53.000Z"
  },
@@ -107,7 +147,7 @@
   "id": 50758542,
   "title": "An OS with no threads: The Actor Model",
   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-  "score": 275,
+  "score": 306,
   "by": "ingve",
   "time": "2026-12-04T09:34:13.000Z"
  },
@@ -115,111 +155,71 @@
   "id": 50759568,
   "title": "Got PQC?",
   "url": "https://www.gotpqc.com",
-  "score": 287,
+  "score": 316,
   "by": "owenthejumper",
   "time": "2026-12-04T11:50:20.000Z"
  },
  {
-  "id": 50761885,
-  "title": "Wax: A User-Friendly Syntax for WebAssembly",
-  "url": "https://tarides.com/blog/2026-11-26-wax/",
-  "score": 155,
-  "by": "theanonymousone",
-  "time": "2026-12-04T15:12:21.000Z"
+  "id": 50765213,
+  "title": "Rust (game) is being rewritten in C#",
+  "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+  "score": 95,
+  "by": "flykespice",
+  "time": "2026-12-04T18:57:46.000Z"
  },
  {
   "id": 50762625,
   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
   "url": "https://github.com/weavon/weavon",
-  "score": 188,
+  "score": 240,
   "by": "deyvium",
   "time": "2026-12-04T16:03:19.000Z"
  },
  {
-  "id": 50767154,
-  "title": "Post-Quantum GitHub SSH",
-  "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-  "score": 12,
-  "by": "embeng4096",
-  "time": "2026-12-04T21:29:43.000Z"
+  "id": 50765708,
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "url": "https://github.com/needlestack/lest-c64",
+  "score": 110,
+  "by": "cyril-crutches",
+  "time": "2026-12-04T19:33:25.000Z"
+ },
+ {
+  "id": 50761885,
+  "title": "Wax: A User-Friendly Syntax for WebAssembly",
+  "url": "https://tarides.com/blog/2026-11-26-wax/",
+  "score": 187,
+  "by": "theanonymousone",
+  "time": "2026-12-04T15:12:21.000Z"
  },
  {
   "id": 50764816,
   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-  "score": 99,
+  "score": 127,
   "by": "LubosD",
   "time": "2026-12-04T18:28:08.000Z"
+ },
+ {
+  "id": 50767641,
+  "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+  "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+  "score": 143,
+  "by": "recsv-heredoc",
+  "time": "2026-12-04T22:12:40.000Z"
  },
  {
   "id": 50758376,
   "title": "How I almost found the eMudhra d=4 Private Key",
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-  "score": 338,
+  "score": 353,
   "by": "hannob",
   "time": "2026-12-04T09:15:31.000Z"
- },
- {
-  "id": 50763626,
-  "title": "Icewind Dale",
-  "url": "https://www.filfre.net/2026/12/icewind-dale/",
-  "score": 153,
-  "by": "doppp",
-  "time": "2026-12-04T17:08:25.000Z"
- },
- {
-  "id": 50765576,
-  "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-  "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-  "score": 22,
-  "by": "doener",
-  "time": "2026-12-04T19:23:31.000Z"
- },
- {
-  "id": 50766754,
-  "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-  "url": "https://offlaneai.com/",
-  "score": 12,
-  "by": "MykhailoSailor",
-  "time": "2026-12-04T20:58:12.000Z"
- },
- {
-  "id": 50763966,
-  "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-  "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-  "score": 53,
-  "by": "bpierre",
-  "time": "2026-12-04T17:31:39.000Z"
- },
- {
-  "id": 50762554,
-  "title": "HN Jobs Trends",
-  "url": "https://hnjobs.mathieularose.com/",
-  "score": 270,
-  "by": "rzk",
-  "time": "2026-12-04T15:57:57.000Z"
- },
- {
-  "id": 50756729,
-  "title": "Keeping HTTPS Connections Safe in Chrome",
-  "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "score": 497,
-  "by": "arwt",
-  "time": "2026-12-04T05:16:56.000Z"
- },
- {
-  "id": 50759957,
-  "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-  "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-  "score": 607,
-  "by": "DeepLogin",
-  "time": "2026-12-04T12:37:52.000Z"
  },
  {
   "id": 50766453,
   "title": "Minimax M4 Benchmarks on Artificial Analysis",
   "url": "https://artificialanalysis.ai/models/minimax-m4",
-  "score": 16,
+  "score": 49,
   "by": "waximabbax",
   "time": "2026-12-04T20:35:27.000Z"
  },
@@ -227,16 +227,16 @@
   "id": 50757548,
   "title": "Avoiding embarrassment is getting expensive",
   "url": "https://tornikeo.com/avoiding-embarrassment/",
-  "score": 423,
+  "score": 458,
   "by": "tornikeo",
   "time": "2026-12-04T07:29:18.000Z"
  },
  {
-  "id": 50765469,
-  "title": "Show HN: Plastic disk force chain simulator",
-  "url": "https://forcechains.jkool.dev/",
-  "score": 16,
-  "by": "qtk8",
-  "time": "2026-12-04T19:15:57.000Z"
+  "id": 50763308,
+  "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+  "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+  "score": 193,
+  "by": "futurecat",
+  "time": "2026-12-04T16:47:29.000Z"
  }
 ]

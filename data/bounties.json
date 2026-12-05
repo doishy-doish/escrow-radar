@@ -1,5 +1,160 @@
 [
  {
+  "id": "paraloom-core#1781",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1781,
+  "title": "[BOUNTY] Low: ConnectApprove understates the permissions a connected site receives",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1781",
+  "severity": "Low",
+  "reward_usdc": 50,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 7797,
+  "opened_at": "2026-12-05T01:43:37Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": true,
+  "has_stack_trace": false,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "src/popup/ConnectApprove.tsx",
+   "src/background/index.ts"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Connect screen tells the user a site \"will be able to see your shielded address\" — the only permission it mentions. In fact, once an origin is approved, it can also read the shielded SOL balance, shielded SPL balances per mint, and the transparent public address, all without any further prompt. For a wallet whose core selling point is privacy, the approval screen materially understates what is being granted. ## Affected component - `paraloom-wallet`: `src/popup/ConnectApprove.tsx`, `src/background/index.ts` - `HEAD 1e79eec` ## Root cause 1.",
+  "ts": "2026-12-05T03:53:40.176Z",
+  "stale_context": true,
+  "stale_reason": "repo_mismatch:src/popup/ConnectApprove.tsx"
+ },
+ {
+  "id": "paraloom-core#1780",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1780,
+  "title": "[BOUNTY] Low: SwapApprove misstates where funds end up when reshield is omitted on a token-input swap",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1780",
+  "severity": "Low",
+  "reward_usdc": 50,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 7870,
+  "opened_at": "2026-12-05T01:42:24Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": true,
+  "has_stack_trace": false,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "src/popup/SwapApprove.tsx",
+   "src/background/index.ts",
+   "src/contents/inpage.ts"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the SwapApprove screen tells the user the swap result \"stays at that address (it is not re-shielded)\" whenever `params.reshield` is falsy — including when the dapp simply omitted the optional field. But the background's token-input path defaults `reshield` to `true`, so the funds are actually re-shielded back into the pool. The approval screen and the execution disagree about where the money ends up. ## Affected component - `paraloom-wallet`: `src/popup/SwapApprove.tsx`, `src/background/index.ts`, `src/contents/inpage.ts` - `HEAD 1e79eec` ## Ro",
+  "ts": "2026-12-05T03:53:42.021Z",
+  "stale_context": true,
+  "stale_reason": "repo_mismatch:src/popup/SwapApprove.tsx"
+ },
+ {
+  "id": "paraloom-core#1779",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1779,
+  "title": "[BOUNTY] Medium: Concurrent double reshield creates a phantom note — SPL asset spends brick permanently",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1779",
+  "severity": "Medium",
+  "reward_usdc": 150,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 7930,
+  "opened_at": "2026-12-05T01:41:24Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": true,
+  "has_stack_trace": false,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "lib/paraloom/reshieldRecovery.ts",
+   "lib/paraloom/bridge.ts",
+   "lib/paraloom/notes.ts",
+   "src/background/index.ts",
+   "lib/paraloom/transactFlow.ts"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `recoverReshields` has no in-flight guard and runs in two separate JS contexts (popup and MV3 service worker). Two overlapping Case B runs can read the same fresh-address ATA balance before either deposit lands, then both call `depositSpl` for the full amount. The second transaction fails on-chain (ATA already swept) — but its note was already persisted, because `depositSpl` fires `onSubmitted` immediately after `sendRawTransaction`, before confirmation. The result is a phantom SPL note (commitment never landed on-chain) that `dropPhantomNotes`",
+  "ts": "2026-12-05T03:53:43.860Z",
+  "stale_context": true,
+  "stale_reason": "repo_mismatch:lib/paraloom/reshieldRecovery.ts"
+ },
+ {
+  "id": "paraloom-core#1778",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1778,
+  "title": "[BOUNTY] Medium: Reconciler resumes a stranded token-input swap as a dust SOL swap — input token stranded, row marked DONE",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1778",
+  "severity": "Medium",
+  "reward_usdc": 150,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 8017,
+  "opened_at": "2026-12-05T01:39:57Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": true,
+  "has_stack_trace": false,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "lib/paraloom/swapReconcile.ts",
+   "lib/paraloom/swapReconcileClassify.ts",
+   "lib/paraloom/privateSwap.ts",
+   "lib/paraloom/swapOutputs.ts",
+   "lib/paraloom/reshieldRecovery.ts"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), a stranded **token-input** private swap (e.g. USDC → JUP) whose swap leg failed after the withdraw settled is mis-classified by the reconciler as a resumable SOL-input strand. It swaps the leftover gas SOL (≈0.00096 SOL) to the output mint, marks the row DONE, and leaves the actual input token (e.g. 100 USDC) stranded at the fresh address with no in-wallet recovery path — while the wallet reports the swap as successful. ## Affected component - `paraloom-wallet`: `lib/paraloom/swapReconcile.ts`, `lib/paraloom/swapReconcileClassify.ts`, `lib/para",
+  "ts": "2026-12-05T03:53:45.671Z",
+  "stale_context": true,
+  "stale_reason": "repo_mismatch:lib/paraloom/swapReconcile.ts"
+ },
+ {
   "id": "paraloom-core#1775",
   "venue": "paraloom",
   "repo": "paraloom-core",
@@ -10,7 +165,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 12918,
+  "age_seconds_since_open": 31204,
   "opened_at": "2026-12-04T19:13:30Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -33,7 +188,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "# Low: approval ids restart at 1 on every MV3 worker, so a stale approval window approves a different request (paraloom-wallet) **Scope:** `paraloom-wallet`, `main` @ `1e79eec`. **Suggested severity:** Low (consent-binding flaw; exploitation needs the user to act on an older approval window). ## Root cause - `src/background/index.ts:93` `let connectionIdCounter = 0`, `:122` `let swapIdCounter = 0` — module memory, reset to 0 whenever Chrome spins up a new service worker. - `:498` `const id = ++connectionIdCounter`; the pending connection is persisted as `pendingConn: { id, origin }` in `chrome",
-  "ts": "2026-12-04T22:49:00.700Z",
+  "ts": "2026-12-05T03:53:48.468Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/background/index.ts"
  },
@@ -48,7 +203,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 12927,
+  "age_seconds_since_open": 31213,
   "opened_at": "2026-12-04T19:13:21Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -74,7 +229,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "# Low: `deposit_note` / `deposit_note_spl` publish the full note opening, so the private-swap re-shield links the \"fresh unlinkable\" address back to the user's shielded identity **Scope:** `programs/paraloom/` (on-chain program), `main` @ `9e8c8e6`. Wallet call sites cited for impact only. **Suggested severity:** Low (bug-bounty.md: \"information leakage that weakens privacy\"). No funds at risk: spending still requires the private key (`signature = Poseidon(privkey, commitment, idx)`). ## Root cause `deposit_note(amount, pubkey: [u8;32], blinding: [u8;32])` (`programs/paraloom/src/lib.rs` ~L203",
-  "ts": "2026-12-04T22:49:03.624Z"
+  "ts": "2026-12-05T03:53:51.317Z"
  },
  {
   "id": "paraloom-core#1770",
@@ -87,7 +242,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 104771,
+  "age_seconds_since_open": 123057,
   "opened_at": "2026-12-03T17:42:37Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -113,7 +268,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary The node's settlement path confirms transactions and reads spent-nullifier state at `confirmed` commitment, while the deposit listener in the same codebase deliberately uses `finalized` — with an explicit comment explaining that a `confirmed` slot \"is not rooted\" and can be orphaned by a fork-choice switch. If a settlement transaction lands in a `confirmed` slot that is later orphaned, the node records the nullifiers as spent off-chain and answers `AlreadySettled` forever, while on-chain the nullifier PDAs are gone. The withdrawal is stuck until the node's in-memory spent set clears",
-  "ts": "2026-12-04T22:49:06.453Z"
+  "ts": "2026-12-05T03:53:54.128Z"
  },
  {
   "id": "paraloom-core#1769",
@@ -126,7 +281,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 105140,
+  "age_seconds_since_open": 123426,
   "opened_at": "2026-12-03T17:36:28Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -147,7 +302,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `maybeAutoLock()` is invoked fire-and-forget at the top level and from the 1-minute alarm, and no `onMessage` handler awaits it before serving a request. When the MV3 service worker respawns because a message arrived, the handler can win the race against the lock check and `loadSession()` succeeds even though the idle time already exceeds the auto-lock threshold. ## Affected component - `paraloom-wallet`: `src/background/index.ts` (`maybeAutoLock`, top-level invocation, `onMessage` handlers) - `HEAD 1e79eec` ## Root cause - `maybeAutoLock()` (`",
-  "ts": "2026-12-04T22:49:08.260Z",
+  "ts": "2026-12-05T03:53:55.891Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/background/index.ts"
  },
@@ -162,7 +317,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 105192,
+  "age_seconds_since_open": 123478,
   "opened_at": "2026-12-03T17:35:36Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -183,7 +338,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), an already-approved origin can call `window.paraloom.connect()` as often as it likes; when the wallet is unlocked the call returns success silently and refreshes the last-activity timestamp. The auto-lock timer therefore never fires while the tab stays open, so the seed and secrets remain in `chrome.storage.session` indefinitely. ## Affected component - `paraloom-wallet`: `src/background/index.ts` (`handleConnect`, `maybeAutoLock`) - `HEAD 1e79eec` ## Root cause - `handleConnect` (`:466-468`): `if (alreadyApproved && !locked) return succeed()` ",
-  "ts": "2026-12-04T22:49:10.114Z",
+  "ts": "2026-12-05T03:53:57.723Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/background/index.ts"
  },
@@ -198,7 +353,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 105239,
+  "age_seconds_since_open": 123525,
   "opened_at": "2026-12-03T17:34:49Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -223,7 +378,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `scanForNotes` (`lib/paraloom/scan.ts`) accepts a delivered note when decryption succeeds and the recomputed commitment matches `output_commitment` — with no check that the leaf exists on-chain. The node records a note in the `/transact/scan` feed as soon as the proof verifies, *before* on-chain settlement. An attacker who owns an input note of value V can therefore prove a payment of V to a victim, get it recorded in the feed, and never settle it — the victim's wallet then shows +V of phantom balance, and every spend attempt bricks at `ensureL",
-  "ts": "2026-12-04T22:49:13.068Z",
+  "ts": "2026-12-05T03:54:00.549Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/scan.ts"
  },
@@ -238,7 +393,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 105289,
+  "age_seconds_since_open": 123575,
   "opened_at": "2026-12-03T17:33:59Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -261,7 +416,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Activity screen offers a Dismiss button on pending swap rows and tells the user \"Your funds are safe in your shielded balance. Dismissing only clears this row.\" That claim is an assertion, not a fact: the reconciler deliberately leaves rows \"unresolved\" exactly when it *cannot* positively account for the funds, and the dismissed row is the only place the fresh-address secret key is stored. Dismissing an unresolved row permanently deletes the only key that can recover the funds sitting at the fresh address. ## Affected component - `paraloom-",
-  "ts": "2026-12-04T22:49:15.999Z",
+  "ts": "2026-12-05T03:54:03.550Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/swapOutputs.ts"
  },
@@ -276,7 +431,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 105342,
+  "age_seconds_since_open": 123628,
   "opened_at": "2026-12-03T17:33:06Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -299,7 +454,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `spendV3` (`lib/paraloom/transactFlow.ts`) persists the change note **only inside `if (settled)`**. When the transact settles on-chain but the wallet's settlement confirmation fails (false negative — quorum/RPC lag, polling timeout), the change blinding is discarded, the change note is never stored, and the consumed inputs stay marked `spent: false`. The wallet has no nullifier-based reconciliation, so the inputs look spendable forever while every re-spend fails at ingress, and the change is recoverable only through the node's in-memory scan fe",
-  "ts": "2026-12-04T22:49:17.874Z",
+  "ts": "2026-12-05T03:54:05.448Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/transactFlow.ts"
  },
@@ -314,7 +469,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 169803,
+  "age_seconds_since_open": 188089,
   "opened_at": "2026-12-02T23:38:45Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -336,7 +491,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Suggested severity:** Low (conditional liveness / fund-freeze for a not-yet-enabled asset class; the team rates final severity). **Affected component:** `src/bridge/solana/cosign_message.rs` — `build_settlement_message`, `SettlementParams::TransactSpl` arm (repo `main` @ `9e8c8e6d403a4793b841ac1c569eefd11d60c9ad`, verified 2026-12-03). **Dedup check:** Not in `SECURITY.md`, `docs/security-log.md`, or `docs/bug-bounty.md` as of the audited commit. The security log covers the SPL settlement landing (#779) and a Token-2022 *stake*-mint burn issue in `slash_validator`; neither mentions the co-si",
-  "ts": "2026-12-04T22:49:19.720Z"
+  "ts": "2026-12-05T03:54:07.207Z"
  },
  {
   "id": "paraloom-core#1752",
@@ -349,7 +504,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 388149,
+  "age_seconds_since_open": 406435,
   "opened_at": "2026-11-30T10:59:39Z",
   "competing_prs": 2,
   "competing_pr_urls": [
@@ -380,7 +535,7 @@
    "raw_snippet": "Hello maintainers! 👋 We have implemented and verified the fix for this issue in Pull Request #1753 (https://github.com/"
   },
   "excerpt": "## Summary `build_settlement_message` (`src/bridge/solana/cosign_message.rs`, TransactSpl arm) hard-codes the classic SPL Token program id in two places: the settling validator's fee ATA derivation and the `token_program` account of the built `transact_spl` instruction. `SettlementParams::TransactSpl` carries no token-program field, so no caller can correct it. For any asset mint owned by Token-2022 — a configuration the on-chain program supports by design — every co-signer deterministically builds the same settlement instruction, and it deterministically fails at execution. Deposits for the s",
-  "ts": "2026-12-04T22:49:21.832Z"
+  "ts": "2026-12-05T03:54:09.178Z"
  },
  {
   "id": "paraloom-core#1750",
@@ -393,7 +548,7 @@
   "severity": null,
   "reward_usdc": 3000,
   "reward_source": "explicit",
-  "age_seconds_since_open": 584584,
+  "age_seconds_since_open": 602870,
   "opened_at": "2026-11-28T04:25:44Z",
   "competing_prs": 2,
   "competing_pr_urls": [
@@ -423,174 +578,7 @@
    "raw_snippet": "Hello maintainers! We have prepared a complete fix for this issue in PR: https://github.com/paraloom-labs/paraloom-core/"
   },
   "excerpt": "**Program:** Paraloom Bug Bounty, Stage 1 (devnet, pre-mainnet) **Severity claimed:** Low **Channel:** Medium/Low findings go by public GitHub issue (per docs/bug-bounty.md); email to security@paraloom.network also accepted **Payout address (USDC on Solana):** ChVjA8PvK2AQEWzhECV6JpuMdygbVznMcLrf7GXHQELs **Payout address (USDC on Ethereum, alternative):** 0x82FAf85Ab66559Fef8e8CF4689fDf19FCFBb0CAb **Source audited:** github.com/paraloom-labs/paraloom-core, main @ 9e8c8e6 (2026-11-25 snapshot; live HEAD unverified — see note below) **Affected component:** `src/node/mod.rs` (Discovery handler) +",
-  "ts": "2026-12-04T22:49:23.870Z"
- },
- {
-  "id": "paraloom-core#1746",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1746,
-  "title": "[Medium] Valid self-transacts evict roots from the 64-root history, bypassing the deposit floor entirely",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1746",
-  "severity": "Medium",
-  "reward_usdc": 0.01,
-  "reward_source": "explicit",
-  "age_seconds_since_open": 648803,
-  "opened_at": "2026-11-27T10:35:25Z",
-  "competing_prs": 1,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1759"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": true,
-  "has_stack_trace": false,
-  "has_fix_hint": false,
-  "failing_assertion": null,
-  "target_files": [
-   "programs/paraloom/src/lib.rs",
-   "programs/paraloom/src/merkle_tree.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": true,
-  "claim_evidence": {
-   "type": "pr_reference",
-   "author": "dextermos-dev",
-   "target_ref": "paraloom-labs#1759",
-   "raw_snippet": "Hello maintainers! We have prepared a complete fix for this issue in PR: https://github.com/paraloom-labs/paraloom-core/"
-  },
-  "excerpt": "# [Medium] Valid self-transacts evict roots from the 64-root history, bypassing the deposit floor entirely ## Summary `transact` / `transact_spl` (`programs/paraloom/src/lib.rs:415-416`, `:619-620`) each append TWO output commitments to the single shared Merkle tree. An attacker with one funded note can chain ~32 valid self-transacts to append 64 leaves and evict a victim's root, so the victim's spend fails with `UnknownMerkleRoot` — at ~160,000 lamports in transaction fees and zero per-transact fee. No deposit is involved at any point, so the deposit floor (fix PR #1740 for #1661) cannot miti",
-  "ts": "2026-12-04T22:49:25.940Z"
- },
- {
-  "id": "paraloom-core#1745",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1745,
-  "title": "[Medium] SPL dust deposits evict roots from the 64-root history, bypassing the #1661 deposit floor",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1745",
-  "severity": "Medium",
-  "reward_usdc": 150,
-  "reward_source": "severity_table",
-  "age_seconds_since_open": 648837,
-  "opened_at": "2026-11-27T10:34:51Z",
-  "competing_prs": 1,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1757"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": true,
-  "has_stack_trace": true,
-  "has_fix_hint": true,
-  "failing_assertion": null,
-  "target_files": [
-   "programs/paraloom/src/lib.rs",
-   "programs/paraloom/src/merkle_tree.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": true,
-  "claim_evidence": {
-   "type": "pr_reference",
-   "author": "dextermos-dev",
-   "target_ref": "paraloom-labs#1757",
-   "raw_snippet": "Hello maintainers! We have prepared a complete fix for this issue in PR: https://github.com/paraloom-labs/paraloom-core/"
-  },
-  "excerpt": "# [Medium] SPL dust deposits evict roots from the 64-root history, bypassing the #1661 deposit floor ## Summary `deposit_note_spl` (`programs/paraloom/src/lib.rs:1307-1363`) accepts any `amount > 0` (guard at :1314) and appends one leaf to the single shared Merkle tree. An attacker can submit 64 SPL deposits of 1 token unit each — e.g. 1 unit of a 6-decimal token (≈ $0.000001), recoverable afterwards via their own notes — for ~320,000 lamports in transaction fees, cycling the 64-slot root history and evicting a victim's root, so the victim's spend fails with `UnknownMerkleRoot`. Fix PR #1740 f",
-  "ts": "2026-12-04T22:49:28.029Z"
- },
- {
-  "id": "paraloom-core#1744",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1744,
-  "title": "Deposit decoder is blind to address-lookup-table (v0) transactions — deposits silently dropped",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1744",
-  "severity": null,
-  "reward_usdc": 150,
-  "reward_source": "explicit",
-  "age_seconds_since_open": 675320,
-  "opened_at": "2026-11-27T03:13:28Z",
-  "competing_prs": 1,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1754"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": false,
-  "has_stack_trace": false,
-  "has_fix_hint": true,
-  "failing_assertion": null,
-  "target_files": [
-   "src/bridge/solana/decoder.rs",
-   "src/bridge/solana/listener.rs",
-   "src/bridge/solana/rpc.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": true,
-  "claim_evidence": {
-   "type": "pr_reference",
-   "author": "dextermos-dev",
-   "target_ref": "#1754",
-   "raw_snippet": "Hello maintainers! 👋 We have prepared and verified the fix for this issue in Pull Request #1754 (https://github.com/par"
-  },
-  "excerpt": "## Summary `extract_deposit_events` (`src/bridge/solana/decoder.rs`) resolves every compiled-instruction account index against the transaction message's **static** `account_keys` only. It never merges `meta.loaded_addresses`, and neither the decoder nor the listener checks `address_table_lookups`. For a versioned (v0) transaction that loads any account the decoder reads — the invoked program, the depositor, or (for `deposit_note_spl`) the mint — through an address lookup table, the index falls outside the static list, `decode_compiled_deposit` returns `None`, and the deposit instruction is **s",
-  "ts": "2026-12-04T22:49:30.078Z"
- },
- {
-  "id": "paraloom-core#1724",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1724,
-  "title": "[BOUNTY] Low: Swap fresh-address secret keys and note blindings stored in plaintext `chrome.storage.local`, outside the encrypted vault and readable while the wallet is locked",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1724",
-  "severity": "Low",
-  "reward_usdc": 50,
-  "reward_source": "severity_table",
-  "age_seconds_since_open": 771707,
-  "opened_at": "2026-11-26T00:27:01Z",
-  "competing_prs": 1,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-wallet/pull/316"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": false,
-  "has_stack_trace": false,
-  "has_fix_hint": true,
-  "failing_assertion": null,
-  "target_files": [
-   "lib/paraloom/swapOutputs.ts",
-   "lib/paraloom/notes.ts",
-   "lib/crypto/keyManagement.ts",
-   "lib/storage/secure.ts",
-   "lib/storage/session.ts"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": false,
-  "claim_evidence": null,
-  "excerpt": "## Target Information - Component: `paraloom-wallet` @ `1e79eec` (`lib/paraloom/swapOutputs.ts`, `lib/paraloom/notes.ts`) - Severity: Low - Settlement wallet (Base / EVM, for USDC): 0x45d26ECc2fB262DCfe6751bdFd5D3D30BC640Ab1 ## Summary The wallet's main keys are protected by a scrypt + NaCl secretbox vault, and locking the wallet wipes the decrypted session. Two equally sensitive secrets bypass that model entirely and are written in plaintext to `chrome.storage.local`, where they persist indefinitely and remain readable while the wallet is locked: (1) `freshSecretKeyHex` — the full secret key ",
-  "ts": "2026-12-04T22:49:32.215Z"
+  "ts": "2026-12-05T03:54:11.229Z"
  },
  {
   "id": "scaffold-studio-frontend#45",
@@ -603,7 +591,7 @@
   "severity": null,
   "reward_usdc": 70,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5014907,
+  "age_seconds_since_open": 5033193,
   "opened_at": "2026-10-07T21:47:01Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -624,7 +612,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `next.config.ts` sets `eslint: { ignoreDuringBuilds: true }`. Combined with a workflow that never runs `next build`, this means lint errors introduced in a PR are invisible on both paths, and the only remaining lint signal is the mutating `biome lint --write --unsafe` step covered by issue 31. **Proposed Change** Turn `ignoreDuringBuilds` off so `next build` fails on lint errors, and let CI run the build (issue 46) or a dedicated lint job report them. **Acceptance Criteria** - `eslint.ignoreDuringBuilds` is removed or set to `false`. - A deliberately introduced lint error is assert",
-  "ts": "2026-12-04T22:49:43.736Z"
+  "ts": "2026-12-05T03:54:19.559Z"
  },
  {
   "id": "scaffold-studio-frontend#44",
@@ -637,7 +625,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5014912,
+  "age_seconds_since_open": 5033198,
   "opened_at": "2026-10-07T21:46:56Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -663,7 +651,7 @@
    "raw_snippet": "Hi @cythecode, I noticed issue #44 is still open, along with PR #104. I'm a TypeScript developer interested in completin"
   },
   "excerpt": "**Context** `playwright.config.ts` sets `retries: 0` unconditionally. Playwright's own convention is to retry on CI and not locally, because web-server startup, animation timing and network flake are the dominant failure modes for an end-to-end suite that talks to a blockchain RPC and an LLM provider. Without retries, every transient failure blocks a PR. **Proposed Change** Set `retries: process.env.CI ? 2 : 0` and keep `workers: 1` on CI. **Acceptance Criteria** - `retries` resolves to 2 when `process.env.CI` is set and 0 otherwise. - A deliberately flaky spec is asserted to pass on retry and",
-  "ts": "2026-12-04T22:49:45.846Z"
+  "ts": "2026-12-05T03:54:21.715Z"
  },
  {
   "id": "scaffold-studio-frontend#43",
@@ -676,7 +664,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5014918,
+  "age_seconds_since_open": 5033204,
   "opened_at": "2026-10-07T21:46:50Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -700,6 +688,6 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `playwright.config.ts` starts the app with `webServer.command` running the dev server, but `.github/workflows/playwright.yml` sets no environment. `lib/db/index.ts` reads `DATABASE_URL` and `lib/ai/providers.ts` constructs OpenAI models, so the server either crashes on boot or fails on the first request, which turns every end-to-end run into an environment failure rather than a test result. **Proposed Change** Add the required variables to the job's `env:` (with a disposable Postgres service container for `DATABASE_URL`) and reserve the OpenAI key for the secrets-gated path. **Acce",
-  "ts": "2026-12-04T22:49:47.824Z"
+  "ts": "2026-12-05T03:54:23.893Z"
  }
 ]
