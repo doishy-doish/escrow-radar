@@ -10,10 +10,12 @@
   "severity": null,
   "reward_usdc": 50,
   "reward_source": "explicit",
-  "age_seconds_since_open": 180,
+  "age_seconds_since_open": 29624,
   "opened_at": "2026-12-05T12:43:06Z",
-  "competing_prs": 0,
-  "competing_pr_urls": [],
+  "competing_prs": 1,
+  "competing_pr_urls": [
+   "https://github.com/paraloom-labs/paraloom-core/pull/1787"
+  ],
   "ci_status": "failing",
   "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
   "repro_source": ".github/workflows/bridge-e2e.yml",
@@ -31,10 +33,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "Hello Paraloom Security Team, I found three low-severity consistency issues in the pinned core source: a field-serialization doc comment that contradicts the implementation, two hash families sharing a Poseidon width without distinct domain tags, and a bridge-state accounting field that is never written. 1. Severity Low — CVSS N/A (logic/documentation consistency issues, no standard vectors) — Tier Low (up to $50 USDC) per the published program table. Three findings reported together. 2. Affected Component paraloom-labs/paraloom-core @ commit 468ffaa (main, pinned scope) - src/privacy field se",
-  "ts": "2026-12-05T12:46:17.322Z",
-  "days_since_target_touch": 114,
-  "stale_context": true,
-  "stale_reason": "stale_target:src/privacy/poseidon_circom.rs:114d"
+  "ts": "2026-12-05T20:57:02.001Z"
  },
  {
   "id": "paraloom-core#1785",
@@ -47,7 +46,7 @@
   "severity": null,
   "reward_usdc": 150,
   "reward_source": "explicit",
-  "age_seconds_since_open": 759,
+  "age_seconds_since_open": 30203,
   "opened_at": "2026-12-05T12:33:27Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -72,7 +71,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "Hello Paraloom Security Team, I found that two transact verification requests sharing a request_id merge into a single consensus tally, so an approval can be emitted for a payload that was never voted on, and a duplicate submission wipes the collected votes of the in-flight round. 1. Severity Medium — CVSS 5.3 (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N) for F-U9-1 (consensus-integrity); Medium — CVSS 4.3 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L) for F-U9-2 (settlement liveness) — Tier Medium (up to $150 USDC) per the published program table. 2. Affected Component paraloom-labs/paraloom",
-  "ts": "2026-12-05T12:46:19.112Z",
+  "ts": "2026-12-05T20:57:03.999Z",
   "days_since_target_touch": 111,
   "stale_context": true,
   "stale_reason": "stale_target:src/consensus/transact.rs:111d"
@@ -88,7 +87,7 @@
   "severity": null,
   "reward_usdc": 150,
   "reward_source": "explicit",
-  "age_seconds_since_open": 994,
+  "age_seconds_since_open": 30438,
   "opened_at": "2026-12-05T12:29:32Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -111,7 +110,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "Hello Paraloom Security Team, I found that the browser wallet's private-swap flow signs a fully router-controlled transaction with zero client-side validation and silently drops the dapp-approved slippage parameter, while the swap approval screen understates what is spent and misstates the reshield behavior. 1. Severity Medium — CVSS 6.5 (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N) for F1; Medium — CVSS 5.4 (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L) for F2 — Tier Medium (up to $150 USDC) per the published program table. Both findings are reported together; the compromised-router arm of F",
-  "ts": "2026-12-05T12:46:20.955Z",
+  "ts": "2026-12-05T20:57:05.971Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/privateSwap.ts"
  },
@@ -126,7 +125,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 12034,
+  "age_seconds_since_open": 41478,
   "opened_at": "2026-12-05T09:25:32Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -151,7 +150,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Unlock screen's brute-force protection — 5 attempts, then a 30-second lockout — is stored only in React component state. Closing and reopening the popup resets the counter to zero, so password guesses through the popup are effectively unlimited. ## Affected component - `paraloom-wallet`: `src/popup/Unlock.tsx` (`MAX_ATTEMPTS`, `LOCKOUT_SECONDS`, `attempts`, `lockedUntil`, `handleUnlock`), `HEAD 1e79eec` ## Root cause 1. `MAX_ATTEMPTS = 5` and `LOCKOUT_SECONDS = 30` (`Unlock.tsx:19-20`), but `attempts` and `lockedUntil` are plain `useState` ",
-  "ts": "2026-12-05T12:46:23.699Z",
+  "ts": "2026-12-05T20:57:08.820Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/Unlock.tsx"
  },
@@ -166,7 +165,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 12078,
+  "age_seconds_since_open": 41522,
   "opened_at": "2026-12-05T09:24:48Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -187,7 +186,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the create-wallet seed verification quiz (step 2 of `src/popup/Onboarding.tsx`) can be passed without knowing — or having written down — any word of the seed phrase. The decoys are drawn from the seed's own 12 words while the other 9 words are shown on screen, so most decoys can be eliminated by sight; and a wrong answer resets progress but never reshuffles the options, so plain trial-and-error deterministically passes all three questions in at most 9 wrong guesses. ## Affected component - `paraloom-wallet`: `src/popup/Onboarding.tsx` (`pickDec",
-  "ts": "2026-12-05T12:46:26.528Z",
+  "ts": "2026-12-05T20:57:11.664Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"
  },
@@ -202,7 +201,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 39749,
+  "age_seconds_since_open": 69193,
   "opened_at": "2026-12-05T01:43:37Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -224,7 +223,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Connect screen tells the user a site \"will be able to see your shielded address\" — the only permission it mentions. In fact, once an origin is approved, it can also read the shielded SOL balance, shielded SPL balances per mint, and the transparent public address, all without any further prompt. For a wallet whose core selling point is privacy, the approval screen materially understates what is being granted. ## Affected component - `paraloom-wallet`: `src/popup/ConnectApprove.tsx`, `src/background/index.ts` - `HEAD 1e79eec` ## Root cause 1.",
-  "ts": "2026-12-05T12:46:28.296Z",
+  "ts": "2026-12-05T20:57:13.452Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/ConnectApprove.tsx"
  },
@@ -239,7 +238,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 39822,
+  "age_seconds_since_open": 69266,
   "opened_at": "2026-12-05T01:42:24Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -262,7 +261,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the SwapApprove screen tells the user the swap result \"stays at that address (it is not re-shielded)\" whenever `params.reshield` is falsy — including when the dapp simply omitted the optional field. But the background's token-input path defaults `reshield` to `true`, so the funds are actually re-shielded back into the pool. The approval screen and the execution disagree about where the money ends up. ## Affected component - `paraloom-wallet`: `src/popup/SwapApprove.tsx`, `src/background/index.ts`, `src/contents/inpage.ts` - `HEAD 1e79eec` ## Ro",
-  "ts": "2026-12-05T12:46:30.135Z",
+  "ts": "2026-12-05T20:57:15.290Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/SwapApprove.tsx"
  },
@@ -277,7 +276,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 39882,
+  "age_seconds_since_open": 69326,
   "opened_at": "2026-12-05T01:41:24Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -302,7 +301,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `recoverReshields` has no in-flight guard and runs in two separate JS contexts (popup and MV3 service worker). Two overlapping Case B runs can read the same fresh-address ATA balance before either deposit lands, then both call `depositSpl` for the full amount. The second transaction fails on-chain (ATA already swept) — but its note was already persisted, because `depositSpl` fires `onSubmitted` immediately after `sendRawTransaction`, before confirmation. The result is a phantom SPL note (commitment never landed on-chain) that `dropPhantomNotes`",
-  "ts": "2026-12-05T12:46:31.978Z",
+  "ts": "2026-12-05T20:57:17.116Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/reshieldRecovery.ts"
  },
@@ -317,7 +316,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 39969,
+  "age_seconds_since_open": 69413,
   "opened_at": "2026-12-05T01:39:57Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -342,7 +341,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), a stranded **token-input** private swap (e.g. USDC → JUP) whose swap leg failed after the withdraw settled is mis-classified by the reconciler as a resumable SOL-input strand. It swaps the leftover gas SOL (≈0.00096 SOL) to the output mint, marks the row DONE, and leaves the actual input token (e.g. 100 USDC) stranded at the fresh address with no in-wallet recovery path — while the wallet reports the swap as successful. ## Affected component - `paraloom-wallet`: `lib/paraloom/swapReconcile.ts`, `lib/paraloom/swapReconcileClassify.ts`, `lib/para",
-  "ts": "2026-12-05T12:46:33.788Z",
+  "ts": "2026-12-05T20:57:18.953Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/swapReconcile.ts"
  },
@@ -357,7 +356,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 63156,
+  "age_seconds_since_open": 92600,
   "opened_at": "2026-12-04T19:13:30Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -380,7 +379,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "# Low: approval ids restart at 1 on every MV3 worker, so a stale approval window approves a different request (paraloom-wallet) **Scope:** `paraloom-wallet`, `main` @ `1e79eec`. **Suggested severity:** Low (consent-binding flaw; exploitation needs the user to act on an older approval window). ## Root cause - `src/background/index.ts:93` `let connectionIdCounter = 0`, `:122` `let swapIdCounter = 0` — module memory, reset to 0 whenever Chrome spins up a new service worker. - `:498` `const id = ++connectionIdCounter`; the pending connection is persisted as `pendingConn: { id, origin }` in `chrome",
-  "ts": "2026-12-05T12:46:36.535Z",
+  "ts": "2026-12-05T20:57:21.866Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/background/index.ts"
  },
@@ -395,7 +394,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 63165,
+  "age_seconds_since_open": 92609,
   "opened_at": "2026-12-04T19:13:21Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -421,7 +420,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "# Low: `deposit_note` / `deposit_note_spl` publish the full note opening, so the private-swap re-shield links the \"fresh unlinkable\" address back to the user's shielded identity **Scope:** `programs/paraloom/` (on-chain program), `main` @ `9e8c8e6`. Wallet call sites cited for impact only. **Suggested severity:** Low (bug-bounty.md: \"information leakage that weakens privacy\"). No funds at risk: spending still requires the private key (`signature = Poseidon(privkey, commitment, idx)`). ## Root cause `deposit_note(amount, pubkey: [u8;32], blinding: [u8;32])` (`programs/paraloom/src/lib.rs` ~L203",
-  "ts": "2026-12-05T12:46:39.263Z"
+  "ts": "2026-12-05T20:57:24.636Z"
  },
  {
   "id": "paraloom-core#1770",
@@ -434,7 +433,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 155009,
+  "age_seconds_since_open": 184453,
   "opened_at": "2026-12-03T17:42:37Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -460,7 +459,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary The node's settlement path confirms transactions and reads spent-nullifier state at `confirmed` commitment, while the deposit listener in the same codebase deliberately uses `finalized` — with an explicit comment explaining that a `confirmed` slot \"is not rooted\" and can be orphaned by a fork-choice switch. If a settlement transaction lands in a `confirmed` slot that is later orphaned, the node records the nullifiers as spent off-chain and answers `AlreadySettled` forever, while on-chain the nullifier PDAs are gone. The withdrawal is stuck until the node's in-memory spent set clears",
-  "ts": "2026-12-05T12:46:42.069Z"
+  "ts": "2026-12-05T20:57:27.475Z"
  },
  {
   "id": "paraloom-core#1769",
@@ -473,7 +472,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 155378,
+  "age_seconds_since_open": 184822,
   "opened_at": "2026-12-03T17:36:28Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -494,7 +493,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `maybeAutoLock()` is invoked fire-and-forget at the top level and from the 1-minute alarm, and no `onMessage` handler awaits it before serving a request. When the MV3 service worker respawns because a message arrived, the handler can win the race against the lock check and `loadSession()` succeeds even though the idle time already exceeds the auto-lock threshold. ## Affected component - `paraloom-wallet`: `src/background/index.ts` (`maybeAutoLock`, top-level invocation, `onMessage` handlers) - `HEAD 1e79eec` ## Root cause - `maybeAutoLock()` (`",
-  "ts": "2026-12-05T12:46:43.863Z",
+  "ts": "2026-12-05T20:57:29.202Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/background/index.ts"
  },
@@ -509,7 +508,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 155430,
+  "age_seconds_since_open": 184874,
   "opened_at": "2026-12-03T17:35:36Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -530,7 +529,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), an already-approved origin can call `window.paraloom.connect()` as often as it likes; when the wallet is unlocked the call returns success silently and refreshes the last-activity timestamp. The auto-lock timer therefore never fires while the tab stays open, so the seed and secrets remain in `chrome.storage.session` indefinitely. ## Affected component - `paraloom-wallet`: `src/background/index.ts` (`handleConnect`, `maybeAutoLock`) - `HEAD 1e79eec` ## Root cause - `handleConnect` (`:466-468`): `if (alreadyApproved && !locked) return succeed()` ",
-  "ts": "2026-12-05T12:46:46.031Z",
+  "ts": "2026-12-05T20:57:31.035Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/background/index.ts"
  },
@@ -545,7 +544,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 155477,
+  "age_seconds_since_open": 184921,
   "opened_at": "2026-12-03T17:34:49Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -570,7 +569,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `scanForNotes` (`lib/paraloom/scan.ts`) accepts a delivered note when decryption succeeds and the recomputed commitment matches `output_commitment` — with no check that the leaf exists on-chain. The node records a note in the `/transact/scan` feed as soon as the proof verifies, *before* on-chain settlement. An attacker who owns an input note of value V can therefore prove a payment of V to a victim, get it recorded in the feed, and never settle it — the victim's wallet then shows +V of phantom balance, and every spend attempt bricks at `ensureL",
-  "ts": "2026-12-05T12:46:48.760Z",
+  "ts": "2026-12-05T20:57:33.828Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/scan.ts"
  },
@@ -585,7 +584,7 @@
   "severity": null,
   "reward_usdc": 70,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5065145,
+  "age_seconds_since_open": 5094589,
   "opened_at": "2026-10-07T21:47:01Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -606,7 +605,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `next.config.ts` sets `eslint: { ignoreDuringBuilds: true }`. Combined with a workflow that never runs `next build`, this means lint errors introduced in a PR are invisible on both paths, and the only remaining lint signal is the mutating `biome lint --write --unsafe` step covered by issue 31. **Proposed Change** Turn `ignoreDuringBuilds` off so `next build` fails on lint errors, and let CI run the build (issue 46) or a dedicated lint job report them. **Acceptance Criteria** - `eslint.ignoreDuringBuilds` is removed or set to `false`. - A deliberately introduced lint error is assert",
-  "ts": "2026-12-05T12:47:00.095Z"
+  "ts": "2026-12-05T20:57:44.989Z"
  },
  {
   "id": "scaffold-studio-frontend#44",
@@ -619,7 +618,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5065150,
+  "age_seconds_since_open": 5094594,
   "opened_at": "2026-10-07T21:46:56Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -645,7 +644,7 @@
    "raw_snippet": "Hi @cythecode, I noticed issue #44 is still open, along with PR #104. I'm a TypeScript developer interested in completin"
   },
   "excerpt": "**Context** `playwright.config.ts` sets `retries: 0` unconditionally. Playwright's own convention is to retry on CI and not locally, because web-server startup, animation timing and network flake are the dominant failure modes for an end-to-end suite that talks to a blockchain RPC and an LLM provider. Without retries, every transient failure blocks a PR. **Proposed Change** Set `retries: process.env.CI ? 2 : 0` and keep `workers: 1` on CI. **Acceptance Criteria** - `retries` resolves to 2 when `process.env.CI` is set and 0 otherwise. - A deliberately flaky spec is asserted to pass on retry and",
-  "ts": "2026-12-05T12:47:02.171Z"
+  "ts": "2026-12-05T20:57:47.035Z"
  },
  {
   "id": "scaffold-studio-frontend#43",
@@ -658,7 +657,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5065156,
+  "age_seconds_since_open": 5094600,
   "opened_at": "2026-10-07T21:46:50Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -682,6 +681,6 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `playwright.config.ts` starts the app with `webServer.command` running the dev server, but `.github/workflows/playwright.yml` sets no environment. `lib/db/index.ts` reads `DATABASE_URL` and `lib/ai/providers.ts` constructs OpenAI models, so the server either crashes on boot or fails on the first request, which turns every end-to-end run into an environment failure rather than a test result. **Proposed Change** Add the required variables to the job's `env:` (with a disposable Postgres service container for `DATABASE_URL`) and reserve the OpenAI key for the secrets-gated path. **Acce",
-  "ts": "2026-12-05T12:47:04.135Z"
+  "ts": "2026-12-05T20:57:48.956Z"
  }
 ]

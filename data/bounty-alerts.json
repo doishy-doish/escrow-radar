@@ -1,12 +1,8 @@
 {
- "ts": "2026-12-05T12:47:10.009Z",
+ "ts": "2026-12-05T20:57:53.314Z",
  "count": 0,
  "alerts": [],
  "demoted": [
-  {
-   "id": "paraloom-core#1786",
-   "stale_reason": "stale_target:src/privacy/poseidon_circom.rs:114d"
-  },
   {
    "id": "paraloom-core#1782",
    "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"

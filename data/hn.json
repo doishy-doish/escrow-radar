@@ -1,242 +1,242 @@
 [
  {
-  "id": 50772169,
-  "title": "Attention Costs $100k",
-  "url": "https://tornikeo.com/your-attention-costs-100k/",
-  "score": 229,
-  "by": "tornikeo",
-  "time": "2026-12-05T10:41:53.000Z"
+  "id": 50775641,
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "score": 552,
+  "by": "aghuang",
+  "time": "2026-12-05T17:22:31.000Z"
+ },
+ {
+  "id": 50776787,
+  "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+  "url": "https://dreamstation.systems/personal/dkimdebian.html",
+  "score": 80,
+  "by": "robinpie",
+  "time": "2026-12-05T19:12:56.000Z"
+ },
+ {
+  "id": 50772977,
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "score": 460,
+  "by": "throw0101d",
+  "time": "2026-12-05T12:51:07.000Z"
+ },
+ {
+  "id": 50774578,
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "url": "https://mistral.ai/products/vibe/",
+  "score": 216,
+  "by": "doener",
+  "time": "2026-12-05T15:38:36.000Z"
+ },
+ {
+  "id": 50775795,
+  "title": "Yes, P-256 is probably cooked",
+  "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+  "score": 82,
+  "by": "int08h",
+  "time": "2026-12-05T17:37:21.000Z"
  },
  {
   "id": 50770970,
   "title": "Google Play Integrity locks out alternative operating systems",
   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-  "score": 353,
+  "score": 719,
   "by": "DeepLogin",
   "time": "2026-12-05T06:44:19.000Z"
  },
  {
-  "id": 50771319,
-  "title": "California to require businesses to provide customers with human support",
-  "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-  "score": 145,
-  "by": "DeepLogin",
-  "time": "2026-12-05T08:00:58.000Z"
+  "id": 50773224,
+  "title": "Why not rewrite ESLint in Rust?",
+  "url": "https://github.com/eslint/eslint/discussions/21626",
+  "score": 179,
+  "by": "ksec",
+  "time": "2026-12-05T13:19:55.000Z"
  },
  {
-  "id": 50768834,
-  "title": "My OpenAI Dot made a discovery without me asking",
-  "url": "https://echo.ls/dots-cwc/",
-  "score": 657,
-  "by": "maplet",
-  "time": "2026-12-05T00:32:42.000Z"
+  "id": 50773827,
+  "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+  "url": "https://rlvrbook.com/",
+  "score": 84,
+  "by": "jonbaer",
+  "time": "2026-12-05T14:18:04.000Z"
  },
  {
-  "id": 50770393,
-  "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-  "url": "https://bspicesim.com/",
-  "score": 146,
-  "by": "zdw",
-  "time": "2026-12-05T04:52:49.000Z"
+  "id": 50773867,
+  "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+  "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+  "score": 80,
+  "by": "rbanffy",
+  "time": "2026-12-05T14:23:49.000Z"
  },
  {
-  "id": 50770294,
-  "title": "What broke when I enabled PQC for Git and SSH",
-  "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-  "score": 143,
-  "by": "tukHelix",
-  "time": "2026-12-05T04:34:53.000Z"
+  "id": 50772881,
+  "title": "OpenEMR Electronic Health Record Platform Under Siege",
+  "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+  "score": 107,
+  "by": "ersinesen",
+  "time": "2026-12-05T12:37:21.000Z"
  },
  {
-  "id": 50762585,
-  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-  "url": "https://an.dywa.ng/ecc.html",
-  "score": 923,
-  "by": "cbeuw",
-  "time": "2026-12-04T16:00:11.000Z"
+  "id": 50773386,
+  "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+  "url": "https://kidger.site/thoughts/just-know-stuff/",
+  "score": 65,
+  "by": "learner_yearner",
+  "time": "2026-12-05T13:36:57.000Z"
  },
  {
-  "id": 50770896,
-  "title": "NSA, NIST, and post-quantum cryptography",
-  "url": "https://blog.cr.yp.to/20220805-nsa.html",
-  "score": 122,
-  "by": "frostbyte64",
-  "time": "2026-12-05T06:29:36.000Z"
+  "id": 50734463,
+  "title": "For random numbers on the GPU, encrypt a counter",
+  "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+  "score": 33,
+  "by": "evakhoury",
+  "time": "2026-12-02T19:25:21.000Z"
  },
  {
-  "id": 50772179,
-  "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-  "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-  "score": 76,
-  "by": "siguiriya",
-  "time": "2026-12-05T10:43:18.000Z"
+  "id": 50773105,
+  "title": "OpenAI mcpfs: MCP Filesystem Tools",
+  "url": "https://github.com/openai/mcpfs",
+  "score": 95,
+  "by": "tosh",
+  "time": "2026-12-05T13:06:08.000Z"
+ },
+ {
+  "id": 50775540,
+  "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+  "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+  "score": 135,
+  "by": "nickslaughter02",
+  "time": "2026-12-05T17:09:04.000Z"
+ },
+ {
+  "id": 50735798,
+  "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+  "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+  "score": 11,
+  "by": "rmason",
+  "time": "2026-12-02T20:40:43.000Z"
  },
  {
   "id": 50770612,
   "title": "FreeHand",
   "url": "https://microsoft.github.io/FreeHand/",
-  "score": 102,
+  "score": 320,
   "by": "jhack",
   "time": "2026-12-05T05:29:40.000Z"
+ },
+ {
+  "id": 50776426,
+  "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+  "url": "https://ibexlang.org/polars.html",
+  "score": 12,
+  "by": "Bootvis",
+  "time": "2026-12-05T18:37:56.000Z"
+ },
+ {
+  "id": 50748389,
+  "title": "Continuous reinvention: Volumes that fit",
+  "url": "https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html",
+  "score": 7,
+  "by": "werner",
+  "time": "2026-12-03T16:35:16.000Z"
+ },
+ {
+  "id": 50734761,
+  "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+  "url": "https://scene.p10node.org/en",
+  "score": 124,
+  "by": "pierreneter",
+  "time": "2026-12-02T19:43:26.000Z"
+ },
+ {
+  "id": 50772972,
+  "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+  "url": "https://github.com/microtun/microtun-boot",
+  "score": 72,
+  "by": "dpeckett",
+  "time": "2026-12-05T12:50:49.000Z"
+ },
+ {
+  "id": 50773634,
+  "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+  "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+  "score": 59,
+  "by": "mvip",
+  "time": "2026-12-05T14:00:02.000Z"
+ },
+ {
+  "id": 50773480,
+  "title": "A growing number of heists target cargoes of kit for data centres",
+  "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+  "score": 41,
+  "by": "edward",
+  "time": "2026-12-05T13:46:02.000Z"
+ },
+ {
+  "id": 50772169,
+  "title": "Your Attention Costs $100k",
+  "url": "https://tornikeo.com/your-attention-costs-100k/",
+  "score": 924,
+  "by": "tornikeo",
+  "time": "2026-12-05T10:41:53.000Z"
+ },
+ {
+  "id": 50742755,
+  "title": "Forced Colour Testing",
+  "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+  "score": 22,
+  "by": "robin_reala",
+  "time": "2026-12-03T08:50:22.000Z"
+ },
+ {
+  "id": 50771319,
+  "title": "California to require businesses to provide customers with human support",
+  "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+  "score": 590,
+  "by": "DeepLogin",
+  "time": "2026-12-05T08:00:58.000Z"
+ },
+ {
+  "id": 50773964,
+  "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+  "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+  "score": 139,
+  "by": "gavinray",
+  "time": "2026-12-05T14:34:08.000Z"
  },
  {
   "id": 50723145,
   "title": "Making cement in seconds just needs a big microwave",
   "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-  "score": 45,
+  "score": 112,
   "by": "amooe",
   "time": "2026-12-02T00:13:24.000Z"
  },
  {
-  "id": 50769052,
-  "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-  "url": "https://andonlabs.com/evals/mmm-bench",
-  "score": 164,
-  "by": "lukaspetersson",
-  "time": "2026-12-05T01:02:50.000Z"
+  "id": 50773516,
+  "title": "Website where an animated cat generates your password",
+  "url": "https://www.catpassword.com",
+  "score": 197,
+  "by": "thunderbong",
+  "time": "2026-12-05T13:49:49.000Z"
  },
  {
-  "id": 50762368,
-  "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-  "url": "https://cleanyour.tv",
-  "score": 546,
-  "by": "kls0e",
-  "time": "2026-12-04T15:44:29.000Z"
- },
- {
-  "id": 50767789,
-  "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-  "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-  "score": 291,
-  "by": "lumpa",
-  "time": "2026-12-04T22:28:51.000Z"
- },
- {
-  "id": 50764235,
-  "title": "Into which trinitarian heresy hath ye fallen?",
-  "url": "https://blesswrong.com",
-  "score": 512,
-  "by": "rachelshu",
-  "time": "2026-12-04T17:48:54.000Z"
- },
- {
-  "id": 50767519,
-  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-  "score": 208,
-  "by": "shinryuu",
-  "time": "2026-12-04T22:01:24.000Z"
- },
- {
-  "id": 50769304,
-  "title": "Tinybrowser: A browser running directly in the browser",
-  "url": "https://tinybrowser.ericc.ch/",
-  "score": 139,
-  "by": "auraham",
-  "time": "2026-12-05T01:48:41.000Z"
+  "id": 50770896,
+  "title": "NSA, NIST, and post-quantum cryptography (2022)",
+  "url": "https://blog.cr.yp.to/20220805-nsa.html",
+  "score": 190,
+  "by": "frostbyte64",
+  "time": "2026-12-05T06:29:36.000Z"
  },
  {
   "id": 50757517,
   "title": "Intellectual Debt After Generative AI",
   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-  "score": 607,
+  "score": 672,
   "by": "theanonymousone",
   "time": "2026-12-04T07:24:44.000Z"
- },
- {
-  "id": 50717996,
-  "title": "Dufuna canoe: world's second-oldest known boat",
-  "url": "https://en.wikipedia.org/wiki/Dufuna_canoe",
-  "score": 6,
-  "by": "bookofjoe",
-  "time": "2026-12-01T17:29:40.000Z"
- },
- {
-  "id": 50764475,
-  "title": "Claude still falls for old jailbreak exploits",
-  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-  "score": 373,
-  "by": "speckx",
-  "time": "2026-12-04T18:03:19.000Z"
- },
- {
-  "id": 50732322,
-  "title": "Counting large numbers of events in small floating point registers",
-  "url": "https://dotat.at/@/2026-12-02-approx-count.html",
-  "score": 3,
-  "by": "todsacerdoti",
-  "time": "2026-12-02T17:24:36.000Z"
- },
- {
-  "id": 50769342,
-  "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-  "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-  "score": 215,
-  "by": "xhevahir",
-  "time": "2026-12-05T01:56:13.000Z"
- },
- {
-  "id": 50772629,
-  "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
-  "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
-  "score": 12,
-  "by": "cromka",
-  "time": "2026-12-05T11:57:53.000Z"
- },
- {
-  "id": 50764364,
-  "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-  "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-  "score": 257,
-  "by": "gnabgib",
-  "time": "2026-12-04T17:56:12.000Z"
- },
- {
-  "id": 50772060,
-  "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-  "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-  "score": 10,
-  "by": "hellcow",
-  "time": "2026-12-05T10:19:11.000Z"
- },
- {
-  "id": 50729878,
-  "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-  "url": "https://nand2mario.github.io/posts/2026/z86/",
-  "score": 52,
-  "by": "wicket",
-  "time": "2026-12-02T15:01:22.000Z"
- },
- {
-  "id": 50758542,
-  "title": "An OS with no threads: The Actor Model",
-  "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-  "score": 342,
-  "by": "ingve",
-  "time": "2026-12-04T09:34:13.000Z"
- },
- {
-  "id": 50763084,
-  "title": "The spectrum between coding and vibe coding",
-  "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-  "score": 216,
-  "by": "dimonomid",
-  "time": "2026-12-04T16:33:53.000Z"
- },
- {
-  "id": 50762625,
-  "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-  "url": "https://github.com/weavon/weavon",
-  "score": 322,
-  "by": "deyvium",
-  "time": "2026-12-04T16:03:19.000Z"
- },
- {
-  "id": 50717836,
-  "title": "Diving Lock 21: a submerged Victorian canal lock on the St Lawrence River",
-  "url": "https://davidgibbins.com/journal/2016/4/8/diving-lock-21-a-submerged-victorian-canal-lock-on-the-st-lawrence-river-canada",
-  "score": 5,
-  "by": "pombo",
-  "time": "2026-12-01T17:21:35.000Z"
  }
 ]
