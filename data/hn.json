@@ -1,67 +1,163 @@
 [
  {
   "id": 50784883,
-  "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+  "title": "Making open-source models reliable research assistants for mathematicians",
   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-  "score": 483,
+  "score": 750,
   "by": "iamjs",
   "time": "2026-12-06T16:04:41.000Z"
+ },
+ {
+  "id": 50789257,
+  "title": "Data centers in space don't work",
+  "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+  "score": 60,
+  "by": "MaysonL",
+  "time": "2026-12-07T00:02:37.000Z"
+ },
+ {
+  "id": 50788025,
+  "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+  "url": "https://github.com/matu6968/open-mt7601u-fw",
+  "score": 64,
+  "by": "mateusz6768",
+  "time": "2026-12-06T21:33:36.000Z"
  },
  {
   "id": 50785014,
   "title": "Cracking the cryptogram in a Zürich law firm's window",
   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-  "score": 169,
+  "score": 402,
   "by": "thetrustworthy",
   "time": "2026-12-06T16:20:37.000Z"
  },
  {
+  "id": 50788058,
+  "title": "Show HN: German Enigma Machine Walkthrough",
+  "url": "https://raemond.com/enigma/",
+  "score": 64,
+  "by": "stingrae",
+  "time": "2026-12-06T21:36:50.000Z"
+ },
+ {
+  "id": 50716851,
+  "title": "I randomly started caring about coconut water",
+  "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+  "score": 289,
+  "by": "mcbobgorge",
+  "time": "2026-12-01T16:14:11.000Z"
+ },
+ {
+  "id": 50783703,
+  "title": "LLM UI smells and how to avoid them",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "score": 676,
+  "by": "supermatt",
+  "time": "2026-12-06T13:36:11.000Z"
+ },
+ {
   "id": 50785772,
-  "title": "How fast can *you* break an elliptic curve?",
+  "title": "How fast can you break an elliptic curve?",
   "url": "https://ecdlp.live/",
-  "score": 53,
+  "score": 212,
   "by": "grittygrease",
   "time": "2026-12-06T17:44:04.000Z"
  },
  {
-  "id": 50716851,
-  "title": "I Randomly Started Caring About Coconut Water",
-  "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-  "score": 55,
-  "by": "mcbobgorge",
-  "time": "2026-12-01T16:14:11.000Z"
+  "id": 50736518,
+  "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+  "url": "https://arxiv.org/abs/2612.00568",
+  "score": 52,
+  "by": "E-Reverance",
+  "time": "2026-12-02T21:29:11.000Z"
+ },
+ {
+  "id": 50787332,
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+  "score": 385,
+  "by": "cdrnsf",
+  "time": "2026-12-06T20:21:36.000Z"
+ },
+ {
+  "id": 50789171,
+  "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+  "url": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+  "score": 6,
+  "by": "andydotxyz",
+  "time": "2026-12-06T23:51:36.000Z"
+ },
+ {
+  "id": 50787397,
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "score": 56,
+  "by": "m-hodges",
+  "time": "2026-12-06T20:29:13.000Z"
  },
  {
   "id": 50784058,
   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-  "score": 107,
+  "score": 239,
   "by": "martin_hansen",
   "time": "2026-12-06T14:28:54.000Z"
  },
  {
-  "id": 50783703,
-  "title": "LLM UI Smells and How to Avoid Them",
-  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-  "score": 368,
-  "by": "supermatt",
-  "time": "2026-12-06T13:36:11.000Z"
+  "id": 50787943,
+  "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+  "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+  "score": 55,
+  "by": "robrain",
+  "time": "2026-12-06T21:26:22.000Z"
  },
  {
-  "id": 50785178,
-  "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-  "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+  "id": 50788570,
+  "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+  "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+  "score": 68,
+  "by": "MrBuddyCasino",
+  "time": "2026-12-06T22:32:45.000Z"
+ },
+ {
+  "id": 50762109,
+  "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+  "url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
   "score": 28,
-  "by": "issei",
-  "time": "2026-12-06T16:38:31.000Z"
+  "by": "titusblair",
+  "time": "2026-12-04T15:26:58.000Z"
  },
  {
-  "id": 50785466,
-  "title": "Mid-conversation system instructions in the Gemini API",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "score": 24,
-  "by": "gmays",
-  "time": "2026-12-06T17:08:35.000Z"
+  "id": 50788834,
+  "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+  "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+  "score": 8,
+  "by": "gnabgib",
+  "time": "2026-12-06T22:59:51.000Z"
+ },
+ {
+  "id": 50789142,
+  "title": "\"ARR\" Stands for \"Fraud\"",
+  "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+  "score": 21,
+  "by": "tyre",
+  "time": "2026-12-06T23:45:32.000Z"
+ },
+ {
+  "id": 50787125,
+  "title": "Learnings from running an LLM honeypot network",
+  "url": "https://vectoral.com/blog/llm-honeypot-network",
+  "score": 60,
+  "by": "konnora",
+  "time": "2026-12-06T20:02:17.000Z"
+ },
+ {
+  "id": 50716565,
+  "title": "How Hot Are Mitochondria?",
+  "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+  "score": 298,
+  "by": "mleighton",
+  "time": "2026-12-01T15:58:51.000Z"
  },
  {
   "id": 50785408,
@@ -72,171 +168,75 @@
   "time": "2026-12-06T17:04:06.000Z"
  },
  {
-  "id": 50716565,
-  "title": "How Hot Are Mitochondria?",
-  "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-  "score": 215,
-  "by": "mleighton",
-  "time": "2026-12-01T15:58:51.000Z"
+  "id": 50785178,
+  "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+  "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+  "score": 88,
+  "by": "issei",
+  "time": "2026-12-06T16:38:31.000Z"
  },
  {
-  "id": 50785139,
-  "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-  "url": "https://cactuscompute.com/blog/mirage",
-  "score": 20,
-  "by": "modinfo",
-  "time": "2026-12-06T16:35:19.000Z"
+  "id": 50787980,
+  "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+  "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+  "score": 19,
+  "by": "tcmichals",
+  "time": "2026-12-06T21:29:40.000Z"
  },
  {
-  "id": 50781297,
-  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-  "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-  "score": 355,
-  "by": "weeha",
-  "time": "2026-12-06T05:37:18.000Z"
+  "id": 50786310,
+  "title": "Robotic dog designed to scare off bears",
+  "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+  "score": 34,
+  "by": "mushstory",
+  "time": "2026-12-06T18:38:33.000Z"
  },
  {
-  "id": 50737051,
-  "title": "Making It Easier to Build and Ship Games on Xbox",
-  "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
-  "score": 76,
-  "by": "msephton",
-  "time": "2026-12-02T22:04:52.000Z"
- },
- {
-  "id": 50722008,
-  "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-  "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-  "score": 394,
-  "by": "ColinWright",
-  "time": "2026-12-01T22:32:34.000Z"
- },
- {
-  "id": 50784182,
-  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-  "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-  "score": 215,
-  "by": "Noaidi",
-  "time": "2026-12-06T14:46:23.000Z"
- },
- {
-  "id": 50783316,
-  "title": "Local models are good enough now",
-  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-  "score": 377,
-  "by": "potluri",
-  "time": "2026-12-06T12:32:50.000Z"
- },
- {
-  "id": 50780836,
-  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-  "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-  "score": 368,
-  "by": "gmays",
-  "time": "2026-12-06T04:03:56.000Z"
- },
- {
-  "id": 50785118,
-  "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-  "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-  "score": 52,
-  "by": "jruohonen",
-  "time": "2026-12-06T16:32:32.000Z"
- },
- {
-  "id": 50781605,
-  "title": "Minisign 2 Is Here",
-  "url": "https://00f.net/2026/12/04/minisign2/",
-  "score": 173,
-  "by": "chmaynard",
-  "time": "2026-12-06T06:49:14.000Z"
- },
- {
-  "id": 50780204,
-  "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-  "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-  "score": 291,
-  "by": "rexbee",
-  "time": "2026-12-06T02:14:12.000Z"
- },
- {
-  "id": 50781892,
-  "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-  "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-  "score": 248,
-  "by": "lucamark",
-  "time": "2026-12-06T07:53:47.000Z"
- },
- {
-  "id": 50785433,
-  "title": "US home prices: record highs in dollars, but not after inflation",
-  "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
-  "score": 6,
-  "by": "kkk4seis",
-  "time": "2026-12-06T17:06:56.000Z"
- },
- {
-  "id": 50728683,
-  "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-  "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-  "score": 123,
-  "by": "tsaki",
-  "time": "2026-12-02T13:18:58.000Z"
- },
- {
-  "id": 50783448,
-  "title": "An Antikythera Field Trip",
-  "url": "https://analogue.press/p/an-antikythera-field-trip",
-  "score": 49,
-  "by": "jkly",
-  "time": "2026-12-06T12:57:20.000Z"
- },
- {
-  "id": 50750309,
-  "title": "QSL? (Do You Confirm Receipt of My Transmission?) (2022)",
-  "url": "https://standardsmanual.com/products/qsl",
-  "score": 3,
-  "by": "NaOH",
-  "time": "2026-12-03T18:31:14.000Z"
+  "id": 50788870,
+  "title": "French chateau owner takes Google to court over fake reviews",
+  "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+  "score": 43,
+  "by": "gnabgib",
+  "time": "2026-12-06T23:06:06.000Z"
  },
  {
   "id": 50779419,
   "title": "The bitter lesson for agent memory",
   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-  "score": 485,
+  "score": 555,
   "by": "tosh",
   "time": "2026-12-06T00:06:28.000Z"
  },
  {
-  "id": 50736888,
-  "title": "Killed Any Mutants Lately?",
-  "url": "https://entropicthoughts.com/killed-any-mutants-recently",
-  "score": 18,
-  "by": "birdculture",
-  "time": "2026-12-02T21:54:41.000Z"
+  "id": 50788769,
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "url": "https://twitter.com/game00dev/status/2129709935953076495",
+  "score": 77,
+  "by": "bennydog224",
+  "time": "2026-12-06T22:53:09.000Z"
  },
  {
-  "id": 50778191,
-  "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
-  "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
-  "score": 21,
-  "by": "brudgers",
-  "time": "2026-12-05T21:46:45.000Z"
+  "id": 50783316,
+  "title": "Local models are good enough now",
+  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "score": 497,
+  "by": "potluri",
+  "time": "2026-12-06T12:32:50.000Z"
  },
  {
-  "id": 50778049,
-  "title": "OpenBridge, a modern standard for industrial UIs",
-  "url": "https://www.openbridge.no",
-  "score": 451,
-  "by": "starkparker",
-  "time": "2026-12-05T21:31:51.000Z"
+  "id": 50754507,
+  "title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+  "url": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
+  "score": 12,
+  "by": "crookedroad44",
+  "time": "2026-12-04T00:18:15.000Z"
  },
  {
-  "id": 50776982,
-  "title": "The need for at least a third mobile OS option",
-  "url": "https://blog.ovalerio.net/archives/3359",
-  "score": 405,
-  "by": "brazukadev",
-  "time": "2026-12-05T19:30:07.000Z"
+  "id": 50765469,
+  "title": "Show HN: Plastic disk force chain simulator",
+  "url": "https://forcechains.jkool.dev/",
+  "score": 35,
+  "by": "qtk8",
+  "time": "2026-12-04T19:15:57.000Z"
  }
 ]
