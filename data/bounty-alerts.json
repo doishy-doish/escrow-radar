@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T08:59:11.604Z",
+ "ts": "2026-12-07T22:35:41.088Z",
  "count": 0,
  "alerts": [],
  "demoted": [
@@ -16,6 +16,10 @@
    "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"
   },
   {
+   "id": "paraloom-core#1795",
+   "stale_reason": "stale_target:src/network/discovery.rs:215d"
+  },
+  {
    "id": "paraloom-core#1781",
    "stale_reason": "repo_mismatch:src/popup/ConnectApprove.tsx"
   },
@@ -24,12 +28,12 @@
    "stale_reason": "repo_mismatch:lib/paraloom/privateSwap.ts"
   },
   {
-   "id": "paraloom-core#1780",
-   "stale_reason": "repo_mismatch:src/popup/SwapApprove.tsx"
+   "id": "paraloom-core#1796",
+   "stale_reason": "stale_target:src/ceremony/contribute.rs:130d"
   },
   {
-   "id": "paraloom-core#1775",
-   "stale_reason": "repo_mismatch:src/background/index.ts"
+   "id": "paraloom-core#1780",
+   "stale_reason": "repo_mismatch:src/popup/SwapApprove.tsx"
   },
   {
    "id": "paraloom-core#1785",
