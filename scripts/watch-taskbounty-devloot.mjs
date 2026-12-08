@@ -47,12 +47,29 @@ async function dlOpen() {
   });
   if (!call.ok) throw new Error('dl fb ' + call.status);
   const j = JSON.parse(await call.text());
-  const d = JSON.parse((j && j.result && j.result.content && j.result.content[0] && j.result.content[0].text) || '{}');
+  const contentArray = j && j.result && j.result.content;
+  let d = {};
+  if (Array.isArray(contentArray)) {
+    for (const item of contentArray) {
+      if (item && item.type === 'text' && typeof item.text === 'string') {
+        try {
+          const parsed = JSON.parse(item.text);
+          if (parsed && Array.isArray(parsed.bounties)) {
+            d = parsed;
+            break;
+          }
+        } catch {}
+      }
+    }
+  }
+  if (!d.bounties && contentArray && contentArray[0] && contentArray[0].text) {
+    try { d = JSON.parse(contentArray[0].text); } catch {}
+  }
   const bounties = (d.bounties || []).map((b) => ({
     id: b.id, issue: b.issueUrl, amount: b.amount,
     status: b.status, difficulty: b.difficulty,
   }));
-  return { ok: true, total: d.total || 0, bounties };
+  return { ok: true, total: d.total || bounties.length || 0, bounties };
 }
 
 async function gh(path, method, body) {
