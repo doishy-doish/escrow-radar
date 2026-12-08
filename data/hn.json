@@ -1,9 +1,17 @@
 [
  {
+  "id": 50803268,
+  "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+  "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+  "score": 225,
+  "by": "wglb",
+  "time": "2026-12-08T01:43:08.000Z"
+ },
+ {
   "id": 50800677,
   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-  "score": 193,
+  "score": 564,
   "by": "acossta",
   "time": "2026-12-07T21:06:26.000Z"
  },
@@ -11,232 +19,224 @@
   "id": 50798828,
   "title": "Thank You HN: Six Years of Mathematics",
   "url": null,
-  "score": 449,
+  "score": 903,
   "by": "susam",
   "time": "2026-12-07T18:46:09.000Z"
  },
  {
-  "id": 50799662,
-  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-  "url": "https://cohere.com/blog/transcribe-2",
-  "score": 159,
-  "by": "handfuloflight",
-  "time": "2026-12-07T19:49:54.000Z"
+  "id": 50803168,
+  "title": "Finding a zero-day RCE in Zoom's custom video codec",
+  "url": "https://mrbruh.com/zoom/",
+  "score": 165,
+  "by": "mtlynch",
+  "time": "2026-12-08T01:32:55.000Z"
+ },
+ {
+  "id": 50797973,
+  "title": "Ask HN: Is learning a waste of time?",
+  "url": null,
+  "score": 609,
+  "by": "dylanhouli",
+  "time": "2026-12-07T17:37:36.000Z"
+ },
+ {
+  "id": 50803387,
+  "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+  "url": "https://zhoujingyu.com/nedo/",
+  "score": 94,
+  "by": "lnyan",
+  "time": "2026-12-08T02:03:23.000Z"
  },
  {
   "id": 50800830,
-  "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+  "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-  "score": 46,
+  "score": 245,
   "by": "talboren",
   "time": "2026-12-07T21:20:41.000Z"
+ },
+ {
+  "id": 50805124,
+  "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+  "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+  "score": 1,
+  "by": "mbornstein",
+  "time": "2026-12-08T07:00:38.000Z"
  },
  {
   "id": 50797510,
   "title": "They are vibecoding in the field",
   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-  "score": 343,
+  "score": 536,
   "by": "nathanfig",
   "time": "2026-12-07T17:00:54.000Z"
- },
- {
-  "id": 50797321,
-  "title": "Small acts of kindness matter more than you think (2023)",
-  "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-  "score": 208,
-  "by": "NaOH",
-  "time": "2026-12-07T16:44:34.000Z"
- },
- {
-  "id": 50779738,
-  "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-  "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-  "score": 48,
-  "by": "luu",
-  "time": "2026-12-06T00:55:53.000Z"
- },
- {
-  "id": 50744488,
-  "title": "Xbox CLI",
-  "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-  "score": 124,
-  "by": "tosh",
-  "time": "2026-12-03T12:13:29.000Z"
- },
- {
-  "id": 50793983,
-  "title": "Critical Vulnerability Chain in TeamViewer Clients",
-  "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-  "score": 500,
-  "by": "gaybees",
-  "time": "2026-12-07T11:35:17.000Z"
- },
- {
-  "id": 50797440,
-  "title": "GitHub needs collective moderation primitives",
-  "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-  "score": 158,
-  "by": "woodruffw",
-  "time": "2026-12-07T16:54:26.000Z"
- },
- {
-  "id": 50799396,
-  "title": "Disruption with GitHub Actions",
-  "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-  "score": 78,
-  "by": "damontal",
-  "time": "2026-12-07T19:30:37.000Z"
- },
- {
-  "id": 50762214,
-  "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
-  "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
-  "score": 15,
-  "by": "gmays",
-  "time": "2026-12-04T15:33:24.000Z"
- },
- {
-  "id": 50794739,
-  "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-  "url": "https://www.int08h.com/post/p-256-obituary/",
-  "score": 280,
-  "by": "int08h",
-  "time": "2026-12-07T13:02:00.000Z"
- },
- {
-  "id": 50783437,
-  "title": "A Better UTF-8 Automaton",
-  "url": "https://orlp.net/blog/utf8-dfa/",
-  "score": 58,
-  "by": "orlp",
-  "time": "2026-12-06T12:55:15.000Z"
- },
- {
-  "id": 50796259,
-  "title": "Lawmakers Probe Data Security at ID Verification Firms",
-  "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-  "score": 153,
-  "by": "Bender",
-  "time": "2026-12-07T15:19:41.000Z"
- },
- {
-  "id": 50797973,
-  "title": "Ask HN: Is Learning a Waste of Time?",
-  "url": null,
-  "score": 152,
-  "by": "dylanhouli",
-  "time": "2026-12-07T17:37:36.000Z"
- },
- {
-  "id": 50797518,
-  "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-  "url": "https://www.runconverge.com/careers/product-engineer",
-  "score": 1,
-  "by": "thomashlvt",
-  "time": "2026-12-07T17:01:25.000Z"
- },
- {
-  "id": 50793627,
-  "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-  "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-  "score": 466,
-  "by": "quintussss",
-  "time": "2026-12-07T10:46:20.000Z"
- },
- {
-  "id": 50794287,
-  "title": "Tesla and SpaceX end talks over merger",
-  "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-  "score": 286,
-  "by": "ViktorRay",
-  "time": "2026-12-07T12:12:10.000Z"
- },
- {
-  "id": 50797112,
-  "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-  "url": "https://arxiv.org/abs/2612.07426",
-  "score": 140,
-  "by": "bathory",
-  "time": "2026-12-07T16:26:54.000Z"
- },
- {
-  "id": 50774390,
-  "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-  "url": "https://github.com/gfire-sigs/gvx",
-  "score": 34,
-  "by": "lemonmint",
-  "time": "2026-12-05T15:20:15.000Z"
  },
  {
   "id": 50796504,
   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
   "url": null,
-  "score": 59,
+  "score": 309,
   "by": "nonethewiser",
   "time": "2026-12-07T15:39:06.000Z"
+ },
+ {
+  "id": 50776954,
+  "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+  "url": "https://est900.com/writeup",
+  "score": 24,
+  "by": "titusblair",
+  "time": "2026-12-05T19:27:44.000Z"
+ },
+ {
+  "id": 50799662,
+  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "url": "https://cohere.com/blog/transcribe-2",
+  "score": 344,
+  "by": "handfuloflight",
+  "time": "2026-12-07T19:49:54.000Z"
+ },
+ {
+  "id": 50799160,
+  "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+  "url": "https://defyallchallenges.com/",
+  "score": 312,
+  "by": "blnkhz",
+  "time": "2026-12-07T19:11:24.000Z"
+ },
+ {
+  "id": 50797321,
+  "title": "Small acts of kindness matter more than you think (2023)",
+  "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+  "score": 349,
+  "by": "NaOH",
+  "time": "2026-12-07T16:44:34.000Z"
+ },
+ {
+  "id": 50793983,
+  "title": "Critical Vulnerability Chain in TeamViewer Clients",
+  "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "score": 548,
+  "by": "gaybees",
+  "time": "2026-12-07T11:35:17.000Z"
+ },
+ {
+  "id": 50802424,
+  "title": "Beyond the Theorem Economy",
+  "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+  "score": 85,
+  "by": "jlev1",
+  "time": "2026-12-07T23:56:19.000Z"
+ },
+ {
+  "id": 50780079,
+  "title": "First footage of an anglerfish sucking prey into its toothed maw",
+  "url": "https://www.cbc.ca/lite/story/9.7447059",
+  "score": 87,
+  "by": "colinprince",
+  "time": "2026-12-06T01:50:05.000Z"
+ },
+ {
+  "id": 50771767,
+  "title": "What kind of facilities does the Internet Archive have and how is it operated?",
+  "url": "https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/",
+  "score": 11,
+  "by": "FrankyHollywood",
+  "time": "2026-12-05T09:26:13.000Z"
+ },
+ {
+  "id": 50802361,
+  "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+  "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+  "score": 26,
+  "by": "comeagain",
+  "time": "2026-12-07T23:50:44.000Z"
+ },
+ {
+  "id": 50803342,
+  "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+  "url": "https://postbirdapp.com/",
+  "score": 52,
+  "by": "pavelevst",
+  "time": "2026-12-08T01:55:52.000Z"
+ },
+ {
+  "id": 50802312,
+  "title": "Let's Make a Theremin",
+  "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+  "score": 37,
+  "by": "surprisetalk",
+  "time": "2026-12-07T23:45:13.000Z"
+ },
+ {
+  "id": 50802686,
+  "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+  "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+  "score": 69,
+  "by": "FrickHazard",
+  "time": "2026-12-08T00:30:19.000Z"
+ },
+ {
+  "id": 50793627,
+  "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+  "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+  "score": 540,
+  "by": "quintussss",
+  "time": "2026-12-07T10:46:20.000Z"
+ },
+ {
+  "id": 50779738,
+  "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+  "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+  "score": 133,
+  "by": "luu",
+  "time": "2026-12-06T00:55:53.000Z"
+ },
+ {
+  "id": 50762214,
+  "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+  "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+  "score": 87,
+  "by": "gmays",
+  "time": "2026-12-04T15:33:24.000Z"
+ },
+ {
+  "id": 50794287,
+  "title": "Tesla and SpaceX end talks over merger",
+  "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+  "score": 345,
+  "by": "ViktorRay",
+  "time": "2026-12-07T12:12:10.000Z"
+ },
+ {
+  "id": 50802246,
+  "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+  "url": "https://getfrostbyte.dev/?via=hn",
+  "score": 29,
+  "by": "Skyfall106",
+  "time": "2026-12-07T23:38:36.000Z"
+ },
+ {
+  "id": 50797440,
+  "title": "GitHub needs collective moderation primitives",
+  "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+  "score": 205,
+  "by": "woodruffw",
+  "time": "2026-12-07T16:54:26.000Z"
+ },
+ {
+  "id": 50796259,
+  "title": "Lawmakers Probe Data Security at ID Verification Firms",
+  "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "score": 197,
+  "by": "Bender",
+  "time": "2026-12-07T15:19:41.000Z"
  },
  {
   "id": 50792816,
   "title": "So all software is free as in money now?",
   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-  "score": 437,
+  "score": 547,
   "by": "self",
   "time": "2026-12-07T08:43:46.000Z"
- },
- {
-  "id": 50795676,
-  "title": "Materia-UI: A Final Fantasy VII UI component library",
-  "url": "https://www.materia-ui.com/",
-  "score": 676,
-  "by": "harmoni-pet",
-  "time": "2026-12-07T14:32:15.000Z"
- },
- {
-  "id": 50792971,
-  "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-  "url": "https://wasmdroid.dev/",
-  "score": 288,
-  "by": "lucamark",
-  "time": "2026-12-07T09:06:27.000Z"
- },
- {
-  "id": 50796407,
-  "title": "Bento: Take Software Apart",
-  "url": "https://takeitapart.app/",
-  "score": 152,
-  "by": "auraham",
-  "time": "2026-12-07T15:30:00.000Z"
- },
- {
-  "id": 50798894,
-  "title": "Show HN: A map of where your savings would last a lifetime",
-  "url": "https://wheretoretire.app",
-  "score": 27,
-  "by": "theMamu",
-  "time": "2026-12-07T18:50:29.000Z"
- },
- {
-  "id": 50780292,
-  "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-  "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-  "score": 65,
-  "by": "aanet",
-  "time": "2026-12-06T02:29:31.000Z"
- },
- {
-  "id": 50772399,
-  "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-  "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
-  "score": 62,
-  "by": "theanonymousone",
-  "time": "2026-12-05T11:25:59.000Z"
- },
- {
-  "id": 50746858,
-  "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
-  "url": "https://github.com/gitkb/meta",
-  "score": 13,
-  "by": "mateodelnorte",
-  "time": "2026-12-03T15:07:59.000Z"
  }
 ]

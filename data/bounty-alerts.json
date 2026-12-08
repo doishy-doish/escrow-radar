@@ -1,16 +1,8 @@
 {
- "ts": "2026-12-07T22:35:41.088Z",
+ "ts": "2026-12-08T07:52:37.265Z",
  "count": 0,
  "alerts": [],
  "demoted": [
-  {
-   "id": "paraloom-core#1792",
-   "stale_reason": "stale_target:src/consensus/leader.rs:113d"
-  },
-  {
-   "id": "paraloom-core#1791",
-   "stale_reason": "stale_target:src/consensus/vote_tally.rs:112d"
-  },
   {
    "id": "paraloom-core#1782",
    "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"
@@ -26,10 +18,6 @@
   {
    "id": "paraloom-core#1784",
    "stale_reason": "repo_mismatch:lib/paraloom/privateSwap.ts"
-  },
-  {
-   "id": "paraloom-core#1796",
-   "stale_reason": "stale_target:src/ceremony/contribute.rs:130d"
   },
   {
    "id": "paraloom-core#1780",
