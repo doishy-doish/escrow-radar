@@ -1,19 +1,11 @@
 {
- "ts": "2026-12-08T19:51:08.222Z",
+ "ts": "2026-12-09T04:23:35.816Z",
  "count": 0,
  "alerts": [],
  "demoted": [
   {
    "id": "paraloom-core#1782",
    "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"
-  },
-  {
-   "id": "paraloom-core#1801",
-   "stale_reason": "stale_target:src/network/protocol.rs:114d"
-  },
-  {
-   "id": "paraloom-core#1795",
-   "stale_reason": "stale_target:src/network/discovery.rs:215d"
   },
   {
    "id": "paraloom-core#1781",
