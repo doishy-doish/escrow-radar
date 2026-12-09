@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T04:23:35.816Z",
+ "ts": "2026-12-09T18:07:52.949Z",
  "count": 0,
  "alerts": [],
  "demoted": [
@@ -22,10 +22,6 @@
   {
    "id": "paraloom-core#1785",
    "stale_reason": "stale_target:src/consensus/transact.rs:111d"
-  },
-  {
-   "id": "paraloom-core#1779",
-   "stale_reason": "repo_mismatch:lib/paraloom/reshieldRecovery.ts"
   },
   {
    "id": "paraloom-core#1783",
