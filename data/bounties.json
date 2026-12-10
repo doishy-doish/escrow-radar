@@ -10,7 +10,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 40486,
+  "age_seconds_since_open": 88915,
   "opened_at": "2026-12-09T06:51:53Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -32,7 +32,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Severity:** Low **Scope note (up front, for triage)** This report concerns the devnet deployment the bug bounty program pins as its scope reference (program `8gPsRSm1CAw38mfzc1bcLMUXyFN7LnS8k6CV5hPUTWrP`, source commit `468ffaa`). The defect below is fully reproducible on that pinned build — the PoC in this issue was executed against the pinned source tree — and it is not recorded in `docs/security-log.md` at the pinned commit or at current `main`. In the interest of transparency: we are aware that current upstream `main` contains a change that adds the missing update. That change has not be",
-  "ts": "2026-12-09T18:06:50.945Z"
+  "ts": "2026-12-10T07:34:00.358Z"
  },
  {
   "id": "paraloom-core#1801",
@@ -45,7 +45,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 117404,
+  "age_seconds_since_open": 165833,
   "opened_at": "2026-12-08T09:29:55Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -69,7 +69,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary `NetworkManager::new` (`src/network/protocol.rs:388-394`) configures `libp2p::connection_limits::Behaviour` with only two caps: ```rust connection_limits: connection_limits::Behaviour::new( ConnectionLimits::default() .with_max_established_per_peer(Some(8)) .with_max_established(Some(1024)), ), ``` `max_pending_incoming` (and `max_pending_outgoing` / `max_established_incoming`) are never set, and the only connection timeout in the builder is the 60 s idle timeout (`protocol.rs:398-402`), which applies to ESTABLISHED connections only. There is no timeout on the transport itself (no `",
-  "ts": "2026-12-09T18:06:54.333Z"
+  "ts": "2026-12-10T07:34:03.599Z"
  },
  {
   "id": "paraloom-core#1796",
@@ -82,11 +82,12 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 160747,
+  "age_seconds_since_open": 209176,
   "opened_at": "2026-12-07T21:27:32Z",
-  "competing_prs": 1,
+  "competing_prs": 2,
   "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1799"
+   "https://github.com/paraloom-labs/paraloom-core/pull/1799",
+   "https://github.com/paraloom-labs/paraloom-core/pull/1822"
   ],
   "ci_status": "failing",
   "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
@@ -104,10 +105,15 @@
    "src/ceremony/mod.rs"
   ],
   "stack_excerpt": null,
-  "claimed_in_comments": false,
-  "claim_evidence": null,
+  "claimed_in_comments": true,
+  "claim_evidence": {
+   "type": "pr_reference",
+   "author": "iamGodofall",
+   "target_ref": "paraloom-labs#1822",
+   "raw_snippet": "/try Taking this on — the reproduction, root cause and the fix (PR link and/or patch) are in this comment. Nothing is de"
+  },
   "excerpt": "## Summary `contribute()` (`src/ceremony/contribute.rs:72-73`) samples the contributor's secret scalar `delta_i = Fr::rand(rng)`, applies it via `apply_contribution`, then drops it with a plain Rust drop. The doc comment on the same function (`contribute.rs:52-55`) claims `delta_i` \"is dropped at the end of the call so it does not outlive the stack frame\" — that claim is false as a security property: `Fr` is `ark_ff::Fp`, a plain struct over `[u64; 4]` with no `Drop` implementation that zeroes memory. A plain drop leaves the secret bytes sitting in the process stack after `contribute()` return",
-  "ts": "2026-12-09T18:06:57.623Z"
+  "ts": "2026-12-10T07:34:05.760Z"
  },
  {
   "id": "paraloom-core#1795",
@@ -120,7 +126,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 175063,
+  "age_seconds_since_open": 223492,
   "opened_at": "2026-12-07T17:28:56Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -145,7 +151,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary `PeerRegistry` (`src/network/discovery.rs`) stores one entry per `NodeId` forever. The production swarm event loop inserts a new entry on **every** libp2p `ConnectionEstablished` / `ConnectionClosed` event, for **any** peer — there is no peer allowlist, and no cap, TTL, or eviction anywhere in the registry. An attacker can churn fresh ed25519 identities (free, no registration or stake) and connect/disconnect repeatedly, leaving one permanent entry per identity. Memory of a long-running validator node grows without bound from unauthenticated input. ## Affected component & versions - ",
-  "ts": "2026-12-09T18:07:00.947Z"
+  "ts": "2026-12-10T07:34:08.855Z"
  },
  {
   "id": "paraloom-core#1793",
@@ -158,7 +164,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 222027,
+  "age_seconds_since_open": 270456,
   "opened_at": "2026-12-07T04:26:12Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -179,7 +185,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `src/node/mod.rs`, a bridge-enabled `Node` (`NodeType::ResourceProvider | NodeType::Bridge` with `settings.bridge.enabled = true`) persists the Solana deposit listener's scan cursor to disk (`{data_dir}/bridge_cursor`), while initializing `shielded_pool` as an in-memory-only `ShieldedPool::new()` (with `privacy_storage: None`). Across a node restart, `EventListener::start()` loads the persisted `bridge_cursor` and only fetches Solana transactions newer than that signature (`until: effective_cursor`). Because `shielded_pool` was reset to an empty in-memory instance, all pre-restar",
-  "ts": "2026-12-09T18:07:03.058Z"
+  "ts": "2026-12-10T07:34:10.869Z"
  },
  {
   "id": "paraloom-core#1792",
@@ -192,7 +198,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 256433,
+  "age_seconds_since_open": 304862,
   "opened_at": "2026-12-06T18:52:46Z",
   "competing_prs": 2,
   "competing_pr_urls": [
@@ -221,7 +227,7 @@
    "raw_snippet": "Submitted [PR #1802](https://github.com/paraloom-labs/paraloom-core/pull/1802) to resolve this bounty: - Canonically sor"
   },
   "excerpt": "## Summary `LeaderSelector::select_leader` (`src/consensus/leader.rs:172-203`) is documented to use deterministic randomness *\"so all validators will select the same leader given the same seed\"*. However, `LeaderSelector::validators` is a `std::collections::HashMap<NodeId, ValidatorInfo>` (`src/consensus/leader.rs:76`), and `select_leader` iterates `self.validators.values()` without sorting by `NodeId`. Because Rust `HashMap` uses per-process randomized `RandomState` hashing and insertion-dependent bucket layout, two nodes with the exact same active validator set and the exact same `seed` iter",
-  "ts": "2026-12-09T18:07:05.420Z"
+  "ts": "2026-12-10T07:34:12.860Z"
  },
  {
   "id": "paraloom-core#1791",
@@ -234,7 +240,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 256743,
+  "age_seconds_since_open": 305172,
   "opened_at": "2026-12-06T18:47:36Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -259,7 +265,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `src/consensus/vote_tally.rs` and `src/consensus/transact.rs`, a single Byzantine validator (holding `< 1/3` stake, e.g. `1` of `4` equal-stake validators) can prematurely abort a valid settlement round in `TransactVerificationCoordinator::check_consensus` (`Node::transact_consensus_status`) simply by submitting an `Invalid` vote among the first `min_validators_for_consensus` votes. **Scope:** `src/consensus/vote_tally.rs`, `src/consensus/transact.rs`, `src/node/mod.rs` (`main` @ `468ffaa` / HEAD). **Suggested Severity:** Medium (liveness/griefing path halting settlement before h",
-  "ts": "2026-12-09T18:07:08.936Z"
+  "ts": "2026-12-10T07:34:17.827Z"
  },
  {
   "id": "paraloom-core#1789",
@@ -272,7 +278,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "explicit",
-  "age_seconds_since_open": 284830,
+  "age_seconds_since_open": 333259,
   "opened_at": "2026-12-06T10:59:29Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -299,7 +305,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "[BOUNTY] Low: Off-chain pool tree hashes with legacy sponge Poseidon; on-chain tree + v3 circuit use circom Poseidon(2) — pool.path() + pool.root() can never feed a valid v3 proof Severity claimed: Low (program table: Low up to $50). Devnet, fail-closed, no funds at risk. ## Summary The v3 migration moved the circuit and the on-chain Merkle tree to circom fixed-width Poseidon, but never migrated the off-chain MerkleTree / MerklePath::verify in src/privacy/. They still hash with the v2 arkworks sponge Poseidon plus a MERKLE_PAIR domain tag. Two different hash functions over the same leaves prod",
-  "ts": "2026-12-09T18:07:12.393Z"
+  "ts": "2026-12-10T07:34:21.715Z"
  },
  {
   "id": "paraloom-core#1786",
@@ -312,7 +318,7 @@
   "severity": null,
   "reward_usdc": 50,
   "reward_source": "explicit",
-  "age_seconds_since_open": 365013,
+  "age_seconds_since_open": 413442,
   "opened_at": "2026-12-05T12:43:06Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -335,7 +341,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "Hello Paraloom Security Team, I found three low-severity consistency issues in the pinned core source: a field-serialization doc comment that contradicts the implementation, two hash families sharing a Poseidon width without distinct domain tags, and a bridge-state accounting field that is never written. 1. Severity Low — CVSS N/A (logic/documentation consistency issues, no standard vectors) — Tier Low (up to $50 USDC) per the published program table. Three findings reported together. 2. Affected Component paraloom-labs/paraloom-core @ commit 468ffaa (main, pinned scope) - src/privacy field se",
-  "ts": "2026-12-09T18:07:16.009Z"
+  "ts": "2026-12-10T07:34:25.314Z"
  },
  {
   "id": "paraloom-core#1785",
@@ -348,7 +354,7 @@
   "severity": null,
   "reward_usdc": 150,
   "reward_source": "explicit",
-  "age_seconds_since_open": 365592,
+  "age_seconds_since_open": 414021,
   "opened_at": "2026-12-05T12:33:27Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -373,7 +379,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "Hello Paraloom Security Team, I found that two transact verification requests sharing a request_id merge into a single consensus tally, so an approval can be emitted for a payload that was never voted on, and a duplicate submission wipes the collected votes of the in-flight round. 1. Severity Medium — CVSS 5.3 (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N) for F-U9-1 (consensus-integrity); Medium — CVSS 4.3 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L) for F-U9-2 (settlement liveness) — Tier Medium (up to $150 USDC) per the published program table. 2. Affected Component paraloom-labs/paraloom",
-  "ts": "2026-12-09T18:07:18.219Z",
+  "ts": "2026-12-10T07:34:27.473Z",
   "days_since_target_touch": 111,
   "stale_context": true,
   "stale_reason": "stale_target:src/consensus/transact.rs:111d"
@@ -389,7 +395,7 @@
   "severity": null,
   "reward_usdc": 150,
   "reward_source": "explicit",
-  "age_seconds_since_open": 365827,
+  "age_seconds_since_open": 414256,
   "opened_at": "2026-12-05T12:29:32Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -412,7 +418,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "Hello Paraloom Security Team, I found that the browser wallet's private-swap flow signs a fully router-controlled transaction with zero client-side validation and silently drops the dapp-approved slippage parameter, while the swap approval screen understates what is spent and misstates the reshield behavior. 1. Severity Medium — CVSS 6.5 (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N) for F1; Medium — CVSS 5.4 (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L) for F2 — Tier Medium (up to $150 USDC) per the published program table. Both findings are reported together; the compromised-router arm of F",
-  "ts": "2026-12-09T18:07:20.570Z",
+  "ts": "2026-12-10T07:34:29.954Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:lib/paraloom/privateSwap.ts"
  },
@@ -427,7 +433,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 376867,
+  "age_seconds_since_open": 425296,
   "opened_at": "2026-12-05T09:25:32Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -452,7 +458,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Unlock screen's brute-force protection — 5 attempts, then a 30-second lockout — is stored only in React component state. Closing and reopening the popup resets the counter to zero, so password guesses through the popup are effectively unlimited. ## Affected component - `paraloom-wallet`: `src/popup/Unlock.tsx` (`MAX_ATTEMPTS`, `LOCKOUT_SECONDS`, `attempts`, `lockedUntil`, `handleUnlock`), `HEAD 1e79eec` ## Root cause 1. `MAX_ATTEMPTS = 5` and `LOCKOUT_SECONDS = 30` (`Unlock.tsx:19-20`), but `attempts` and `lockedUntil` are plain `useState` ",
-  "ts": "2026-12-09T18:07:24.750Z",
+  "ts": "2026-12-10T07:34:34.327Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/Unlock.tsx"
  },
@@ -467,7 +473,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 376911,
+  "age_seconds_since_open": 425340,
   "opened_at": "2026-12-05T09:24:48Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -488,7 +494,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the create-wallet seed verification quiz (step 2 of `src/popup/Onboarding.tsx`) can be passed without knowing — or having written down — any word of the seed phrase. The decoys are drawn from the seed's own 12 words while the other 9 words are shown on screen, so most decoys can be eliminated by sight; and a wrong answer resets progress but never reshuffles the options, so plain trial-and-error deterministically passes all three questions in at most 9 wrong guesses. ## Affected component - `paraloom-wallet`: `src/popup/Onboarding.tsx` (`pickDec",
-  "ts": "2026-12-09T18:07:27.839Z",
+  "ts": "2026-12-10T07:34:37.246Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/Onboarding.tsx"
  },
@@ -503,7 +509,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 404582,
+  "age_seconds_since_open": 453011,
   "opened_at": "2026-12-05T01:43:37Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -525,7 +531,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Connect screen tells the user a site \"will be able to see your shielded address\" — the only permission it mentions. In fact, once an origin is approved, it can also read the shielded SOL balance, shielded SPL balances per mint, and the transparent public address, all without any further prompt. For a wallet whose core selling point is privacy, the approval screen materially understates what is being granted. ## Affected component - `paraloom-wallet`: `src/popup/ConnectApprove.tsx`, `src/background/index.ts` - `HEAD 1e79eec` ## Root cause 1.",
-  "ts": "2026-12-09T18:07:29.822Z",
+  "ts": "2026-12-10T07:34:39.053Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/ConnectApprove.tsx"
  },
@@ -540,7 +546,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 404655,
+  "age_seconds_since_open": 453084,
   "opened_at": "2026-12-05T01:42:24Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -563,7 +569,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the SwapApprove screen tells the user the swap result \"stays at that address (it is not re-shielded)\" whenever `params.reshield` is falsy — including when the dapp simply omitted the optional field. But the background's token-input path defaults `reshield` to `true`, so the funds are actually re-shielded back into the pool. The approval screen and the execution disagree about where the money ends up. ## Affected component - `paraloom-wallet`: `src/popup/SwapApprove.tsx`, `src/background/index.ts`, `src/contents/inpage.ts` - `HEAD 1e79eec` ## Ro",
-  "ts": "2026-12-09T18:07:31.831Z",
+  "ts": "2026-12-10T07:34:40.881Z",
   "stale_context": true,
   "stale_reason": "repo_mismatch:src/popup/SwapApprove.tsx"
  },
@@ -578,7 +584,7 @@
   "severity": null,
   "reward_usdc": 70,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5429978,
+  "age_seconds_since_open": 5478407,
   "opened_at": "2026-10-07T21:47:01Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -599,7 +605,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `next.config.ts` sets `eslint: { ignoreDuringBuilds: true }`. Combined with a workflow that never runs `next build`, this means lint errors introduced in a PR are invisible on both paths, and the only remaining lint signal is the mutating `biome lint --write --unsafe` step covered by issue 31. **Proposed Change** Turn `ignoreDuringBuilds` off so `next build` fails on lint errors, and let CI run the build (issue 46) or a dedicated lint job report them. **Acceptance Criteria** - `eslint.ignoreDuringBuilds` is removed or set to `false`. - A deliberately introduced lint error is assert",
-  "ts": "2026-12-09T18:07:43.972Z"
+  "ts": "2026-12-10T07:34:52.274Z"
  },
  {
   "id": "scaffold-studio-frontend#44",
@@ -612,7 +618,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5429983,
+  "age_seconds_since_open": 5478412,
   "opened_at": "2026-10-07T21:46:56Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -638,7 +644,7 @@
    "raw_snippet": "Hi @cythecode, I noticed issue #44 is still open, along with PR #104. I'm a TypeScript developer interested in completin"
   },
   "excerpt": "**Context** `playwright.config.ts` sets `retries: 0` unconditionally. Playwright's own convention is to retry on CI and not locally, because web-server startup, animation timing and network flake are the dominant failure modes for an end-to-end suite that talks to a blockchain RPC and an LLM provider. Without retries, every transient failure blocks a PR. **Proposed Change** Set `retries: process.env.CI ? 2 : 0` and keep `workers: 1` on CI. **Acceptance Criteria** - `retries` resolves to 2 when `process.env.CI` is set and 0 otherwise. - A deliberately flaky spec is asserted to pass on retry and",
-  "ts": "2026-12-09T18:07:46.208Z"
+  "ts": "2026-12-10T07:34:54.385Z"
  },
  {
   "id": "scaffold-studio-frontend#43",
@@ -651,7 +657,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 5429989,
+  "age_seconds_since_open": 5478418,
   "opened_at": "2026-10-07T21:46:50Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -675,6 +681,6 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `playwright.config.ts` starts the app with `webServer.command` running the dev server, but `.github/workflows/playwright.yml` sets no environment. `lib/db/index.ts` reads `DATABASE_URL` and `lib/ai/providers.ts` constructs OpenAI models, so the server either crashes on boot or fails on the first request, which turns every end-to-end run into an environment failure rather than a test result. **Proposed Change** Add the required variables to the job's `env:` (with a disposable Postgres service container for `DATABASE_URL`) and reserve the OpenAI key for the secrets-gated path. **Acce",
-  "ts": "2026-12-09T18:07:48.404Z"
+  "ts": "2026-12-10T07:34:56.403Z"
  }
 ]

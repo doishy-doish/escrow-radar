@@ -1,242 +1,242 @@
 [
  {
+  "id": 50833569,
+  "title": "Run iOS 27 as an App on Android",
+  "url": "https://github.com/tiann/iDroid",
+  "score": 132,
+  "by": "jeswin",
+  "time": "2026-12-10T04:39:10.000Z"
+ },
+ {
+  "id": 50826306,
+  "title": "The internet needs new locks. Don't let NSA pick them",
+  "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "score": 975,
+  "by": "charlieok",
+  "time": "2026-12-09T18:16:47.000Z"
+ },
+ {
+  "id": 50832741,
+  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "score": 185,
+  "by": "wondersky",
+  "time": "2026-12-10T02:39:35.000Z"
+ },
+ {
+  "id": 50807851,
+  "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+  "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+  "score": 94,
+  "by": "LaurensBER",
+  "time": "2026-12-08T13:18:55.000Z"
+ },
+ {
+  "id": 50831882,
+  "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+  "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+  "score": 140,
+  "by": "wondersky",
+  "time": "2026-12-10T01:10:32.000Z"
+ },
+ {
+  "id": 50804005,
+  "title": "Toaster – turns whatever's playing into live Strudel code",
+  "url": "https://toaster.locust.lol",
+  "score": 60,
+  "by": "Aryon111",
+  "time": "2026-12-08T03:48:29.000Z"
+ },
+ {
+  "id": 50833479,
+  "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "score": 233,
+  "by": "freakynit",
+  "time": "2026-12-10T04:24:35.000Z"
+ },
+ {
+  "id": 50829167,
+  "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+  "url": "https://olo-desktop.com/",
+  "score": 358,
+  "by": "akka47",
+  "time": "2026-12-09T21:29:44.000Z"
+ },
+ {
+  "id": 50817238,
+  "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+  "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+  "score": 18,
+  "by": "toomuchtodo",
+  "time": "2026-12-09T01:34:33.000Z"
+ },
+ {
+  "id": 50831338,
+  "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+  "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+  "score": 160,
+  "by": "wondersky",
+  "time": "2026-12-10T00:10:33.000Z"
+ },
+ {
+  "id": 50828804,
+  "title": ".NET Framework flaw lets unauthenticated attackers run code",
+  "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+  "score": 207,
+  "by": "testemailfordg2",
+  "time": "2026-12-09T21:03:04.000Z"
+ },
+ {
   "id": 50823377,
-  "title": "Theta. The first foundation model of neural networks",
+  "title": "Theta – A foundation model trained on neural network weights directly",
   "url": "https://weightspacelabs.ai/theta/",
-  "score": 263,
+  "score": 534,
   "by": "goatley",
   "time": "2026-12-09T14:59:58.000Z"
  },
  {
-  "id": 50822944,
-  "title": "Why are we taking AI executives seriously?",
+  "id": 50833907,
+  "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+  "url": "https://awill.co/uwb-pt1",
+  "score": 17,
+  "by": "aaronw122",
+  "time": "2026-12-10T05:26:16.000Z"
+ },
+ {
+  "id": 50828982,
+  "title": "After Oakland installed classroom air purifiers, kids missed less school",
+  "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+  "score": 553,
+  "by": "ceejayoz",
+  "time": "2026-12-09T21:16:45.000Z"
+ },
+ {
+  "id": 50784972,
+  "title": "Ancient islanders ferried wallabies across the open sea",
+  "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+  "score": 43,
+  "by": "xqcgrek2",
+  "time": "2026-12-06T16:16:35.000Z"
+ },
+ {
+  "id": 50803988,
+  "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+  "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
+  "score": 32,
+  "by": "gmays",
+  "time": "2026-12-08T03:46:14.000Z"
+ },
+ {
+  "id": 50827147,
+  "title": "GPUI Has Its Own Repository",
+  "url": "https://zed.dev/blog/gpui-own-repository",
+  "score": 218,
+  "by": "vquemener",
+  "time": "2026-12-09T19:05:35.000Z"
+ },
+ {
+  "id": 50831582,
+  "title": "Oil Wells Hidden in Plain Sight in L.A",
+  "url": "https://lamag.com/technology/hidden-oil-wells/",
+  "score": 54,
+  "by": "nixass",
+  "time": "2026-12-10T00:34:37.000Z"
+ },
+ {
+  "id": 50808547,
+  "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+  "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+  "score": 44,
+  "by": "bookofjoe",
+  "time": "2026-12-08T14:10:47.000Z"
+ },
+ {
+  "id": 50826766,
+  "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+  "url": "https://twitter.com/i/trending/2130681329087906197",
+  "score": 875,
+  "by": "bigwheels",
+  "time": "2026-12-09T18:43:50.000Z"
+ },
+ {
+  "id": 50820868,
+  "title": "Ask HN: What are the best resources/examples for writing well?",
   "url": null,
-  "score": 605,
-  "by": "blackcatsec",
-  "time": "2026-12-09T14:23:33.000Z"
+  "score": 345,
+  "by": "mobiuscog",
+  "time": "2026-12-09T10:29:58.000Z"
  },
  {
-  "id": 50818064,
-  "title": "Anneal – Formal verification for Rust programs in Lean 4",
-  "url": "https://github.com/google/anneal",
-  "score": 660,
-  "by": "droidjj",
-  "time": "2026-12-09T03:30:24.000Z"
+  "id": 50834275,
+  "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+  "url": "https://github.com/apple-aiml-research/ml-simplefold",
+  "score": 3,
+  "by": "ai2l",
+  "time": "2026-12-10T06:20:01.000Z"
  },
  {
-  "id": 50774622,
-  "title": "Understanding the VP ≠ VNP Proof",
-  "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-  "score": 57,
-  "by": "lowdanie",
-  "time": "2026-12-05T15:42:57.000Z"
+  "id": 50827884,
+  "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+  "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+  "score": 522,
+  "by": "gsky",
+  "time": "2026-12-09T19:55:07.000Z"
  },
  {
-  "id": 50825328,
-  "title": "Anthropic tries to block Claude from being used to crack security systems",
-  "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-  "score": 52,
-  "by": "geox",
-  "time": "2026-12-09T17:06:21.000Z"
+  "id": 50834526,
+  "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+  "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+  "score": 11,
+  "by": "HotGarbage",
+  "time": "2026-12-10T06:51:04.000Z"
  },
  {
-  "id": 50818663,
-  "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-  "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-  "score": 403,
-  "by": "datruck",
-  "time": "2026-12-09T05:08:06.000Z"
+  "id": 50829443,
+  "title": "Anthropic announces Explore, a Claude artifacts app store",
+  "url": "https://claude.com/resources/articles/explore-artifacts",
+  "score": 126,
+  "by": "bartekrutkowski",
+  "time": "2026-12-09T21:50:25.000Z"
+ },
+ {
+  "id": 50826406,
+  "title": "Proofs for Free",
+  "url": "https://elm-lang.org/news/proofs-for-free",
+  "score": 203,
+  "by": "benrutter",
+  "time": "2026-12-09T18:22:51.000Z"
+ },
+ {
+  "id": 50822139,
+  "title": "Looks like the intelligence explosion will happen in 2027 after all",
+  "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+  "score": 167,
+  "by": "OccamsMirror",
+  "time": "2026-12-09T13:08:53.000Z"
+ },
+ {
+  "id": 50828344,
+  "title": "Plants That Live Off Fungi",
+  "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+  "score": 95,
+  "by": "speckx",
+  "time": "2026-12-09T20:29:36.000Z"
+ },
+ {
+  "id": 50831834,
+  "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+  "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+  "score": 141,
+  "by": "elo2000",
+  "time": "2026-12-10T01:02:39.000Z"
  },
  {
   "id": 50822639,
   "title": "SwiftCrossUI",
   "url": "https://swiftcrossui.dev",
-  "score": 50,
+  "score": 206,
   "by": "frizlab",
   "time": "2026-12-09T13:57:57.000Z"
- },
- {
-  "id": 50825765,
-  "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-  "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-  "score": 32,
-  "by": "pierreneter",
-  "time": "2026-12-09T17:39:04.000Z"
- },
- {
-  "id": 50810966,
-  "title": "Nano Banana 3",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-  "score": 1245,
-  "by": "ollin",
-  "time": "2026-12-08T17:03:55.000Z"
- },
- {
-  "id": 50780575,
-  "title": "The 10 Levels of Shader Math",
-  "url": "https://fragcoord.xyz/t/tf1bv2g5",
-  "score": 282,
-  "by": "azhenley",
-  "time": "2026-12-06T03:20:29.000Z"
- },
- {
-  "id": 50825485,
-  "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
-  "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
-  "score": 34,
-  "by": "Jimmc414",
-  "time": "2026-12-09T17:17:44.000Z"
- },
- {
-  "id": 50809071,
-  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-  "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-  "score": 1030,
-  "by": "encyclopedism",
-  "time": "2026-12-08T14:48:53.000Z"
- },
- {
-  "id": 50783705,
-  "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-  "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-  "score": 66,
-  "by": "Bluestein",
-  "time": "2026-12-06T13:36:30.000Z"
- },
- {
-  "id": 50813672,
-  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-  "score": 461,
-  "by": "tptacek",
-  "time": "2026-12-08T19:57:30.000Z"
- },
- {
-  "id": 50771154,
-  "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-  "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-  "score": 225,
-  "by": "tech234a",
-  "time": "2026-12-05T07:26:42.000Z"
- },
- {
-  "id": 50810026,
-  "title": "Solving the K8s-1M Problem",
-  "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-  "score": 30,
-  "by": "g0xA52A2A",
-  "time": "2026-12-08T15:59:14.000Z"
- },
- {
-  "id": 50814242,
-  "title": "What are OnlyFans creators really selling?",
-  "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-  "score": 87,
-  "by": "the-needful",
-  "time": "2026-12-08T20:38:55.000Z"
- },
- {
-  "id": 50812260,
-  "title": "I am curious about the anti-AI motivations",
-  "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-  "score": 411,
-  "by": "tosh",
-  "time": "2026-12-08T18:25:27.000Z"
- },
- {
-  "id": 50819142,
-  "title": "The Intel 8087 chip: logarithm algorithms",
-  "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-  "score": 147,
-  "by": "signa11",
-  "time": "2026-12-09T06:28:47.000Z"
- },
- {
-  "id": 50818230,
-  "title": "Building a networking switch ASIC chip",
-  "url": "https://essenceia.github.io/projects/expresso/",
-  "score": 188,
-  "by": "TanZeng",
-  "time": "2026-12-09T03:59:54.000Z"
- },
- {
-  "id": 50810899,
-  "title": "State of AI, 2026",
-  "url": "https://openrouter.ai/state-of-ai/2026",
-  "score": 576,
-  "by": "vinhnx",
-  "time": "2026-12-08T17:00:16.000Z"
- },
- {
-  "id": 50813095,
-  "title": "Vega",
-  "url": "https://www.nianticspatial.com/blog/vega",
-  "score": 477,
-  "by": "lnivlac",
-  "time": "2026-12-08T19:19:10.000Z"
- },
- {
-  "id": 50814216,
-  "title": "The Unruh effect, without the acceleration",
-  "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
-  "score": 33,
-  "by": "marjancek",
-  "time": "2026-12-08T20:36:42.000Z"
- },
- {
-  "id": 50823972,
-  "title": "Hetzner threatened to lock out BetterStack",
-  "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-  "score": 153,
-  "by": "Liriel",
-  "time": "2026-12-09T15:41:11.000Z"
- },
- {
-  "id": 50806994,
-  "title": "Local LLM development is here?",
-  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-  "score": 462,
-  "by": "mpweiher",
-  "time": "2026-12-08T11:43:29.000Z"
- },
- {
-  "id": 50773150,
-  "title": "Why did big pharmaceutical companies abandon antibiotics?",
-  "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-  "score": 228,
-  "by": "Brajeshwar",
-  "time": "2026-12-05T13:10:58.000Z"
- },
- {
-  "id": 50808749,
-  "title": "Ask HN: I'm burned out",
-  "url": null,
-  "score": 1073,
-  "by": "allanmacgregor",
-  "time": "2026-12-08T14:25:02.000Z"
- },
- {
-  "id": 50818260,
-  "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-  "url": "https://daemonless.io/",
-  "score": 107,
-  "by": "mr_person",
-  "time": "2026-12-09T04:05:02.000Z"
- },
- {
-  "id": 50788503,
-  "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
-  "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-  "score": 125,
-  "by": "zdw",
-  "time": "2026-12-06T22:25:11.000Z"
- },
- {
-  "id": 50813949,
-  "title": "On Czech Cubist architecture",
-  "url": "https://newcriterion.com/article/czech-please/",
-  "score": 52,
-  "by": "beatstop",
-  "time": "2026-12-08T20:18:14.000Z"
  }
 ]
