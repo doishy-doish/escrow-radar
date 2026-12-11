@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T07:35:00.283Z",
+ "ts": "2026-12-11T00:36:50.650Z",
  "count": 0,
  "alerts": [],
  "demoted": [
@@ -14,10 +14,6 @@
   {
    "id": "paraloom-core#1784",
    "stale_reason": "repo_mismatch:lib/paraloom/privateSwap.ts"
-  },
-  {
-   "id": "paraloom-core#1780",
-   "stale_reason": "repo_mismatch:src/popup/SwapApprove.tsx"
   },
   {
    "id": "paraloom-core#1785",
