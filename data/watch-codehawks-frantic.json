@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T00:36:52.556Z",
+ "checked_at": "2026-12-11T15:44:24.673Z",
  "codehawks": {
   "ok": true,
   "count": 45,
@@ -639,7 +639,7 @@
  },
  "frantic": {
   "ok": true,
-  "day": 173,
+  "day": 172,
   "open": 0,
   "funded": 60,
   "bounties": []
