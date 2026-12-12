@@ -1,242 +1,242 @@
 [
  {
-  "id": 50853931,
-  "title": "Radius",
-  "url": "https://earendil.com/posts/radius/",
-  "score": 48,
-  "by": "soheilpro",
-  "time": "2026-12-11T14:57:28.000Z"
+  "id": 50857431,
+  "title": "GPT-6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "score": 1365,
+  "by": "sfkgtbor",
+  "time": "2026-12-11T18:57:48.000Z"
  },
  {
-  "id": 50848787,
-  "title": "Is your son an open source AI hacker?",
-  "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-  "score": 812,
-  "by": "lxe",
-  "time": "2026-12-11T05:00:21.000Z"
+  "id": 50862859,
+  "title": "Notes on the TRACE Act",
+  "url": "https://neilmacintyre.com/posts/trace-act/",
+  "score": 58,
+  "by": "neil_macintyre",
+  "time": "2026-12-12T05:16:54.000Z"
  },
  {
-  "id": 50850418,
-  "title": "OpenFace – a permanent archive for open-source AI models",
-  "url": "https://openface.co/",
-  "score": 266,
-  "by": "RachelF",
-  "time": "2026-12-11T08:57:01.000Z"
+  "id": 50860580,
+  "title": "Cosmopolitan v5.0",
+  "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "score": 252,
+  "by": "rowbin",
+  "time": "2026-12-11T23:10:41.000Z"
  },
  {
-  "id": 50836838,
-  "title": "DeepSeek weighs $250B IPO, filing by February",
-  "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-  "score": 294,
-  "by": "ftchd",
-  "time": "2026-12-10T11:40:19.000Z"
+  "id": 50859578,
+  "title": "Portable Markdown – A PDF Alternative",
+  "url": "https://portablemarkdown.com",
+  "score": 357,
+  "by": "tilt",
+  "time": "2026-12-11T21:32:56.000Z"
  },
  {
-  "id": 50850084,
-  "title": "Compromising Global Passport, Visa and Immigration Systems",
-  "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-  "score": 272,
-  "by": "matteason",
-  "time": "2026-12-11T08:17:03.000Z"
- },
- {
-  "id": 50851912,
-  "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-  "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-  "score": 276,
-  "by": "notfried",
-  "time": "2026-12-11T12:16:48.000Z"
- },
- {
-  "id": 50799027,
-  "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-  "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-  "score": 73,
-  "by": "evakhoury",
-  "time": "2026-12-07T19:03:04.000Z"
- },
- {
-  "id": 50847550,
-  "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-  "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-  "score": 388,
-  "by": "hackthemack",
-  "time": "2026-12-11T01:58:35.000Z"
- },
- {
-  "id": 50841857,
-  "title": "IPLisp: A Lisp 1.5 written in IPL-V",
-  "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-  "score": 15,
-  "by": "abrax3141",
-  "time": "2026-12-10T18:15:05.000Z"
- },
- {
-  "id": 50852005,
-  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-  "score": 1168,
-  "by": "theorchid",
-  "time": "2026-12-11T12:28:05.000Z"
- },
- {
-  "id": 50828233,
-  "title": "Snail Box",
-  "url": "https://aegir.org/words/snail-box",
-  "score": 33,
-  "by": "NaOH",
-  "time": "2026-12-09T20:19:51.000Z"
- },
- {
-  "id": 50842081,
-  "title": "Evangelion UI",
-  "url": "https://www.ff.bio/ui/evangelion",
-  "score": 944,
-  "by": "frownyface",
-  "time": "2026-12-10T18:28:53.000Z"
- },
- {
-  "id": 50843712,
-  "title": "GitLab pushes a prompt injection to every instance",
-  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-  "score": 719,
-  "by": "gwehrli",
-  "time": "2026-12-10T20:13:06.000Z"
- },
- {
-  "id": 50852885,
-  "title": "HashiCorp hasn't updated about the breach since 44 hours",
-  "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-  "score": 85,
-  "by": "frostbyte64",
-  "time": "2026-12-11T13:44:03.000Z"
- },
- {
-  "id": 50784322,
-  "title": "QuePaxa: Escaping the Tyranny of Timeouts in Consensus",
-  "url": "https://dl.acm.org/doi/10.1145/3600006.3613150",
-  "score": 29,
-  "by": "mooreds",
-  "time": "2026-12-06T15:00:13.000Z"
- },
- {
-  "id": 50850750,
-  "title": "Don McLean has died",
-  "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-  "score": 193,
-  "by": "Bluestein",
-  "time": "2026-12-11T09:42:28.000Z"
- },
- {
-  "id": 50844197,
-  "title": "Bring back netbooks please",
-  "url": "https://jetgirl.art/bring-back-netbooks-please/",
-  "score": 526,
-  "by": "speckx",
-  "time": "2026-12-10T20:48:43.000Z"
- },
- {
-  "id": 50838492,
-  "title": "The First Tandy Business Computer",
-  "url": "https://tandy10.com/",
-  "score": 20,
-  "by": "pskisf",
-  "time": "2026-12-10T14:14:56.000Z"
- },
- {
-  "id": 50843521,
-  "title": "Attention really is all you need",
-  "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-  "score": 722,
-  "by": "nick007",
-  "time": "2026-12-10T20:01:47.000Z"
- },
- {
-  "id": 50847451,
-  "title": "Pretraining data can play a large role in misalignment",
-  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+  "id": 50838363,
+  "title": "Show HN: I built a retro game console for my kids",
+  "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
   "score": 218,
-  "by": "mlmonkey",
-  "time": "2026-12-11T01:42:06.000Z"
+  "by": "simedw",
+  "time": "2026-12-10T14:04:33.000Z"
  },
  {
-  "id": 50821328,
-  "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-  "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
-  "score": 88,
-  "by": "nextputall",
-  "time": "2026-12-09T11:32:07.000Z"
+  "id": 50861500,
+  "title": "How Diplomats See the World",
+  "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+  "score": 176,
+  "by": "jdjxicndkso",
+  "time": "2026-12-12T01:09:04.000Z"
  },
  {
-  "id": 50839235,
-  "title": "Show HN: Danish public transport isochrones computed in the browser",
-  "url": "https://www.isochrone.dk/",
-  "score": 18,
-  "by": "aubryio",
-  "time": "2026-12-10T15:10:29.000Z"
+  "id": 50859662,
+  "title": "Detecting unreported random number generation in scientific papers",
+  "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "score": 277,
+  "by": "RachelF",
+  "time": "2026-12-11T21:40:53.000Z"
  },
  {
-  "id": 50842713,
-  "title": "Behind the Curtain: Unsafe AI Houses",
-  "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-  "score": 22,
-  "by": "biggerspoon",
-  "time": "2026-12-10T19:12:12.000Z"
+  "id": 50863065,
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "score": 23,
+  "by": "LatentFox",
+  "time": "2026-12-12T06:09:21.000Z"
  },
  {
-  "id": 50841026,
-  "title": "Gemini Transcribe 1",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-  "score": 559,
-  "by": "acossta",
-  "time": "2026-12-10T17:17:34.000Z"
+  "id": 50857365,
+  "title": "Jank is being renamed to ClojureNative",
+  "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "score": 361,
+  "by": "sourdecor",
+  "time": "2026-12-11T18:53:40.000Z"
  },
  {
-  "id": 50819034,
-  "title": "Tensordyne is making AI more efficient using logarithms",
-  "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-  "score": 37,
-  "by": "JumpCrisscross",
-  "time": "2026-12-09T06:11:44.000Z"
+  "id": 50825488,
+  "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+  "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+  "score": 72,
+  "by": "louwrentius",
+  "time": "2026-12-09T17:17:53.000Z"
  },
  {
-  "id": 50846306,
-  "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-  "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-  "score": 226,
-  "by": "piotrgrabowski",
-  "time": "2026-12-10T23:32:35.000Z"
+  "id": 50860741,
+  "title": "TensorFlow Enters Maintenance Mode",
+  "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+  "score": 92,
+  "by": "bear_with_me",
+  "time": "2026-12-11T23:26:07.000Z"
  },
  {
-  "id": 50850547,
-  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-  "url": "https://www.anthropic.com/news/risk-report-updates",
-  "score": 107,
-  "by": "michalskibinski",
-  "time": "2026-12-11T09:13:04.000Z"
+  "id": 50861666,
+  "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+  "url": "https://eraofai.org/",
+  "score": 54,
+  "by": "baursha",
+  "time": "2026-12-12T01:34:36.000Z"
+ },
+ {
+  "id": 50859459,
+  "title": "A kind thing more people should do",
+  "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+  "score": 177,
+  "by": "lioeters",
+  "time": "2026-12-11T21:23:24.000Z"
+ },
+ {
+  "id": 50862399,
+  "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+  "url": "https://rdui.app",
+  "score": 4,
+  "by": "danwills",
+  "time": "2026-12-12T03:38:42.000Z"
+ },
+ {
+  "id": 50829379,
+  "title": "Managing Ubuntu Desktops \"As Code\"",
+  "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+  "score": 8,
+  "by": "psxuaw",
+  "time": "2026-12-09T21:45:48.000Z"
+ },
+ {
+  "id": 50788801,
+  "title": "My bike was stolen. I tracked it down and got it back",
+  "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+  "score": 188,
+  "by": "duggan",
+  "time": "2026-12-06T22:56:38.000Z"
  },
  {
   "id": 50852427,
   "title": "A Statement from Cryptography Researchers",
   "url": "https://cryptography-letter.ai",
-  "score": 15,
+  "score": 416,
   "by": "johnwards",
   "time": "2026-12-11T13:13:34.000Z"
  },
  {
-  "id": 50849320,
-  "title": "How to Make Real Pixel Art Games with AI",
-  "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-  "score": 224,
-  "by": "kalasoo",
-  "time": "2026-12-11T06:19:26.000Z"
+  "id": 50856699,
+  "title": "Crush v1.0",
+  "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+  "score": 219,
+  "by": "andreynering",
+  "time": "2026-12-11T18:05:42.000Z"
  },
  {
-  "id": 50847856,
-  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-  "score": 844,
-  "by": "toss1",
-  "time": "2026-12-11T02:39:54.000Z"
+  "id": 50854831,
+  "title": "Ask HN: Technical books for learning AI?",
+  "url": null,
+  "score": 199,
+  "by": "Hack3r1729",
+  "time": "2026-12-11T15:57:15.000Z"
+ },
+ {
+  "id": 50859326,
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "score": 383,
+  "by": "waximabbax",
+  "time": "2026-12-11T21:12:51.000Z"
+ },
+ {
+  "id": 50853931,
+  "title": "Radius",
+  "url": "https://earendil.com/posts/radius/",
+  "score": 276,
+  "by": "soheilpro",
+  "time": "2026-12-11T14:57:28.000Z"
+ },
+ {
+  "id": 50855968,
+  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "score": 201,
+  "by": "mrkn1",
+  "time": "2026-12-11T17:12:56.000Z"
+ },
+ {
+  "id": 50862783,
+  "title": "Interoperable Context",
+  "url": "https://interoperable-context.org/en/letter",
+  "score": 12,
+  "by": "Garbage",
+  "time": "2026-12-12T05:00:39.000Z"
+ },
+ {
+  "id": 50856392,
+  "title": "Lean is cool, but have you heard of Dafny?",
+  "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+  "score": 203,
+  "by": "gavinray",
+  "time": "2026-12-11T17:42:32.000Z"
+ },
+ {
+  "id": 50806671,
+  "title": "France's first electronic instrument library to open in Saint-Denis",
+  "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+  "score": 54,
+  "by": "alberto-m",
+  "time": "2026-12-08T10:53:37.000Z"
+ },
+ {
+  "id": 50850750,
+  "title": "Don McLean has died",
+  "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+  "score": 263,
+  "by": "Bluestein",
+  "time": "2026-12-11T09:42:28.000Z"
+ },
+ {
+  "id": 50856761,
+  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+  "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+  "score": 557,
+  "by": "g-b-r",
+  "time": "2026-12-11T18:09:45.000Z"
+ },
+ {
+  "id": 50860362,
+  "title": "PostHog got attacked and what we're doing about it",
+  "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+  "score": 148,
+  "by": "amacneil",
+  "time": "2026-12-11T22:46:00.000Z"
+ },
+ {
+  "id": 50852005,
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "score": 1953,
+  "by": "theorchid",
+  "time": "2026-12-11T12:28:05.000Z"
+ },
+ {
+  "id": 50854365,
+  "title": "Drones that land on live power lines and recharge from the magnetic field",
+  "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+  "score": 149,
+  "by": "bookofjoe",
+  "time": "2026-12-11T15:26:35.000Z"
  }
 ]
