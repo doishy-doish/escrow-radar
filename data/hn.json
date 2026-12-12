@@ -1,242 +1,242 @@
 [
  {
-  "id": 50857431,
-  "title": "GPT-6.3 Astra",
-  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-  "score": 1365,
-  "by": "sfkgtbor",
-  "time": "2026-12-11T18:57:48.000Z"
+  "id": 50870018,
+  "title": "I found re-used images in Alzheimer's papers",
+  "url": "https://science.caseyhandmer.com/alzheimers/",
+  "score": 160,
+  "by": "momentmaker",
+  "time": "2026-12-12T21:44:48.000Z"
  },
  {
-  "id": 50862859,
-  "title": "Notes on the TRACE Act",
-  "url": "https://neilmacintyre.com/posts/trace-act/",
-  "score": 58,
-  "by": "neil_macintyre",
-  "time": "2026-12-12T05:16:54.000Z"
+  "id": 50867875,
+  "title": "The abc conjecture [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "score": 435,
+  "by": "asdfologist",
+  "time": "2026-12-12T18:11:14.000Z"
  },
  {
-  "id": 50860580,
-  "title": "Cosmopolitan v5.0",
-  "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-  "score": 252,
-  "by": "rowbin",
-  "time": "2026-12-11T23:10:41.000Z"
+  "id": 50869674,
+  "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+  "score": 50,
+  "by": "UncleOxidant",
+  "time": "2026-12-12T21:13:04.000Z"
  },
  {
-  "id": 50859578,
-  "title": "Portable Markdown – A PDF Alternative",
-  "url": "https://portablemarkdown.com",
-  "score": 357,
-  "by": "tilt",
-  "time": "2026-12-11T21:32:56.000Z"
+  "id": 50867196,
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "url": "https://github.com/McFredward/TableTop-Beamer",
+  "score": 234,
+  "by": "coconutrandom",
+  "time": "2026-12-12T17:02:50.000Z"
  },
  {
-  "id": 50838363,
-  "title": "Show HN: I built a retro game console for my kids",
-  "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-  "score": 218,
-  "by": "simedw",
-  "time": "2026-12-10T14:04:33.000Z"
+  "id": 50867581,
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "score": 243,
+  "by": "throwaway887228",
+  "time": "2026-12-12T17:42:47.000Z"
+ },
+ {
+  "id": 50861722,
+  "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+  "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+  "score": 111,
+  "by": "ninjascotsman",
+  "time": "2026-12-12T01:44:48.000Z"
+ },
+ {
+  "id": 50842627,
+  "title": "A Brain Tumor Patient's Journey",
+  "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+  "score": 52,
+  "by": "sebg",
+  "time": "2026-12-10T19:07:16.000Z"
+ },
+ {
+  "id": 50867211,
+  "title": "Critical security update in Home Assistant 2026.12.2",
+  "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+  "score": 127,
+  "by": "coryalthoff",
+  "time": "2026-12-12T17:04:55.000Z"
+ },
+ {
+  "id": 50869171,
+  "title": "Cat Petting Simulator",
+  "url": "https://pet-the-cat.pages.dev/",
+  "score": 47,
+  "by": "cainxinth",
+  "time": "2026-12-12T20:19:27.000Z"
+ },
+ {
+  "id": 50855927,
+  "title": "Sony's Camera BootROM Backdoor",
+  "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+  "score": 41,
+  "by": "wondersky",
+  "time": "2026-12-11T17:10:24.000Z"
+ },
+ {
+  "id": 50865757,
+  "title": "Ask HN: What are your favorite niche books?",
+  "url": null,
+  "score": 182,
+  "by": "Rocka24",
+  "time": "2026-12-12T14:19:14.000Z"
+ },
+ {
+  "id": 50868134,
+  "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+  "url": "https://github.com/tuct/alpstuga-esphome",
+  "score": 43,
+  "by": "tuct",
+  "time": "2026-12-12T18:35:46.000Z"
+ },
+ {
+  "id": 50870425,
+  "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+  "score": 5,
+  "by": "scuppernong",
+  "time": "2026-12-12T22:26:36.000Z"
+ },
+ {
+  "id": 50869932,
+  "title": "Ask HN: How unsafe are old devices?",
+  "url": null,
+  "score": 24,
+  "by": "trencedamp",
+  "time": "2026-12-12T21:36:41.000Z"
+ },
+ {
+  "id": 50870327,
+  "title": "BMDS – Bare Metal Do Stuff",
+  "url": "https://github.com/jthwho/bmds",
+  "score": 5,
+  "by": "AlexeyBrin",
+  "time": "2026-12-12T22:17:45.000Z"
  },
  {
   "id": 50861500,
   "title": "How Diplomats See the World",
   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-  "score": 176,
+  "score": 612,
   "by": "jdjxicndkso",
   "time": "2026-12-12T01:09:04.000Z"
  },
  {
-  "id": 50859662,
-  "title": "Detecting unreported random number generation in scientific papers",
-  "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-  "score": 277,
-  "by": "RachelF",
-  "time": "2026-12-11T21:40:53.000Z"
+  "id": 50854703,
+  "title": "Stop the STOP CSAM Act",
+  "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+  "score": 861,
+  "by": "matthewdgreen",
+  "time": "2026-12-11T15:49:40.000Z"
  },
  {
-  "id": 50863065,
-  "title": "Search smuggling: AI rigs its research to prove its point",
-  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-  "score": 23,
-  "by": "LatentFox",
-  "time": "2026-12-12T06:09:21.000Z"
- },
- {
-  "id": 50857365,
-  "title": "Jank is being renamed to ClojureNative",
-  "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-  "score": 361,
-  "by": "sourdecor",
-  "time": "2026-12-11T18:53:40.000Z"
- },
- {
-  "id": 50825488,
-  "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-  "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-  "score": 72,
-  "by": "louwrentius",
-  "time": "2026-12-09T17:17:53.000Z"
- },
- {
-  "id": 50860741,
-  "title": "TensorFlow Enters Maintenance Mode",
-  "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-  "score": 92,
-  "by": "bear_with_me",
-  "time": "2026-12-11T23:26:07.000Z"
- },
- {
-  "id": 50861666,
-  "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-  "url": "https://eraofai.org/",
-  "score": 54,
-  "by": "baursha",
-  "time": "2026-12-12T01:34:36.000Z"
- },
- {
-  "id": 50859459,
-  "title": "A kind thing more people should do",
-  "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-  "score": 177,
-  "by": "lioeters",
-  "time": "2026-12-11T21:23:24.000Z"
- },
- {
-  "id": 50862399,
-  "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-  "url": "https://rdui.app",
-  "score": 4,
-  "by": "danwills",
-  "time": "2026-12-12T03:38:42.000Z"
- },
- {
-  "id": 50829379,
-  "title": "Managing Ubuntu Desktops \"As Code\"",
-  "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-  "score": 8,
-  "by": "psxuaw",
-  "time": "2026-12-09T21:45:48.000Z"
- },
- {
-  "id": 50788801,
-  "title": "My bike was stolen. I tracked it down and got it back",
-  "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-  "score": 188,
-  "by": "duggan",
-  "time": "2026-12-06T22:56:38.000Z"
- },
- {
-  "id": 50852427,
-  "title": "A Statement from Cryptography Researchers",
-  "url": "https://cryptography-letter.ai",
-  "score": 416,
-  "by": "johnwards",
-  "time": "2026-12-11T13:13:34.000Z"
- },
- {
-  "id": 50856699,
-  "title": "Crush v1.0",
-  "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-  "score": 219,
-  "by": "andreynering",
-  "time": "2026-12-11T18:05:42.000Z"
- },
- {
-  "id": 50854831,
-  "title": "Ask HN: Technical books for learning AI?",
-  "url": null,
+  "id": 50864434,
+  "title": "Show HN: Building a peer to peer \"internet\"",
+  "url": "https://github.com/plainprince/pwb",
   "score": 199,
-  "by": "Hack3r1729",
-  "time": "2026-12-11T15:57:15.000Z"
+  "by": "plainprince",
+  "time": "2026-12-12T10:35:10.000Z"
  },
  {
-  "id": 50859326,
-  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-  "score": 383,
-  "by": "waximabbax",
-  "time": "2026-12-11T21:12:51.000Z"
+  "id": 50869544,
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+  "score": 52,
+  "by": "serdemozkan",
+  "time": "2026-12-12T21:00:02.000Z"
  },
  {
-  "id": 50853931,
-  "title": "Radius",
-  "url": "https://earendil.com/posts/radius/",
-  "score": 276,
-  "by": "soheilpro",
-  "time": "2026-12-11T14:57:28.000Z"
+  "id": 50865101,
+  "title": "Show HN: No Slop UI",
+  "url": "https://no-slop-ui.dev/",
+  "score": 76,
+  "by": "LeoStehlik",
+  "time": "2026-12-12T12:34:40.000Z"
  },
  {
-  "id": 50855968,
-  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-  "url": "https://arxiv.org/abs/2509.24372",
-  "score": 201,
-  "by": "mrkn1",
-  "time": "2026-12-11T17:12:56.000Z"
+  "id": 50866006,
+  "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+  "url": "https://github.com/dadanobel/ptolemy",
+  "score": 88,
+  "by": "ranger_danger",
+  "time": "2026-12-12T14:46:13.000Z"
  },
  {
-  "id": 50862783,
+  "id": 50866224,
+  "title": "Where we live, and where we don't",
+  "url": "https://wherewelive.bogachev.fr/",
+  "score": 146,
+  "by": "jonbaer",
+  "time": "2026-12-12T15:10:30.000Z"
+ },
+ {
+  "id": 50833541,
+  "title": "At the Mountains of Madness",
+  "url": "https://antithesis.com/blog/madness/",
+  "score": 17,
+  "by": "jcbhmr",
+  "time": "2026-12-10T04:33:44.000Z"
+ },
+ {
+  "id": 50838492,
+  "title": "The First Tandy Business Computer",
+  "url": "https://tandy10.com/",
+  "score": 51,
+  "by": "pskisf",
+  "time": "2026-12-10T14:14:56.000Z"
+ },
+ {
+  "id": 50806711,
   "title": "Interoperable Context",
   "url": "https://interoperable-context.org/en/letter",
-  "score": 12,
-  "by": "Garbage",
-  "time": "2026-12-12T05:00:39.000Z"
+  "score": 19,
+  "by": "trueduke",
+  "time": "2026-12-08T11:00:19.000Z"
  },
  {
-  "id": 50856392,
-  "title": "Lean is cool, but have you heard of Dafny?",
-  "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-  "score": 203,
-  "by": "gavinray",
-  "time": "2026-12-11T17:42:32.000Z"
+  "id": 50863119,
+  "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+  "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+  "score": 59,
+  "by": "hzqtc",
+  "time": "2026-12-12T06:23:05.000Z"
  },
  {
-  "id": 50806671,
-  "title": "France's first electronic instrument library to open in Saint-Denis",
-  "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
-  "score": 54,
-  "by": "alberto-m",
-  "time": "2026-12-08T10:53:37.000Z"
+  "id": 50869920,
+  "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+  "score": 99,
+  "by": "ColinWright",
+  "time": "2026-12-12T21:35:37.000Z"
  },
  {
-  "id": 50850750,
-  "title": "Don McLean has died",
-  "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
-  "score": 263,
-  "by": "Bluestein",
-  "time": "2026-12-11T09:42:28.000Z"
+  "id": 50869295,
+  "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+  "url": "https://github.com/Pauli1Go/a12z-linux",
+  "score": 7,
+  "by": "walterbell",
+  "time": "2026-12-12T20:33:39.000Z"
  },
  {
-  "id": 50856761,
-  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-  "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-  "score": 557,
-  "by": "g-b-r",
-  "time": "2026-12-11T18:09:45.000Z"
+  "id": 50867684,
+  "title": "QEMU is wasting your time",
+  "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+  "score": 117,
+  "by": "ingve",
+  "time": "2026-12-12T17:52:08.000Z"
  },
  {
-  "id": 50860362,
-  "title": "PostHog got attacked and what we're doing about it",
-  "url": "https://posthog.com/blog/posthog-attack-dec-2026",
-  "score": 148,
-  "by": "amacneil",
-  "time": "2026-12-11T22:46:00.000Z"
- },
- {
-  "id": 50852005,
-  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-  "score": 1953,
-  "by": "theorchid",
-  "time": "2026-12-11T12:28:05.000Z"
- },
- {
-  "id": 50854365,
-  "title": "Drones that land on live power lines and recharge from the magnetic field",
-  "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-  "score": 149,
-  "by": "bookofjoe",
-  "time": "2026-12-11T15:26:35.000Z"
+  "id": 50869237,
+  "title": "Solid PODS – Open standard file system to solve Major Data Breaches",
+  "url": "https://solidcommunity.au/",
+  "score": 10,
+  "by": "evolve2k",
+  "time": "2026-12-12T20:27:23.000Z"
  }
 ]
