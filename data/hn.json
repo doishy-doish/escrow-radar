@@ -1,242 +1,242 @@
 [
  {
-  "id": 50883369,
-  "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-  "score": 62,
-  "by": "cyphar",
-  "time": "2026-12-14T00:31:21.000Z"
+  "id": 50889013,
+  "title": "DeepSeek-v4.1-Flash-1214",
+  "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "score": 963,
+  "by": "dares2573",
+  "time": "2026-12-14T12:40:17.000Z"
  },
  {
-  "id": 50882876,
-  "title": "Why I Am Leaving Canonical",
-  "url": "https://vurt.org/articles/leaving-canonical/",
-  "score": 127,
-  "by": "lumpa",
-  "time": "2026-12-13T23:31:19.000Z"
+  "id": 50888574,
+  "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+  "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+  "score": 1122,
+  "by": "tadhglewis",
+  "time": "2026-12-14T11:52:31.000Z"
  },
  {
-  "id": 50880229,
-  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-  "url": "https://gravitylinux.org/blog/m4-release/",
-  "score": 364,
-  "by": "ADevWithAnIdea",
-  "time": "2026-12-13T19:39:58.000Z"
+  "id": 50891230,
+  "title": "Algorithmic Wage Experiments Destabilize Nursing",
+  "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+  "score": 68,
+  "by": "50kIters",
+  "time": "2026-12-14T15:22:01.000Z"
  },
  {
-  "id": 50880426,
-  "title": "Ask HN: What are you working on? (December 2026)",
-  "url": null,
-  "score": 161,
-  "by": "david927",
-  "time": "2026-12-13T19:58:37.000Z"
+  "id": 50889233,
+  "title": "HashiCorp HCP Terraform is still down after the weekend",
+  "url": "https://status.hashicorp.com",
+  "score": 203,
+  "by": "Atreiden",
+  "time": "2026-12-14T12:58:59.000Z"
  },
  {
-  "id": 50851402,
-  "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-  "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-  "score": 89,
-  "by": "vintagedave",
-  "time": "2026-12-11T11:08:44.000Z"
+  "id": 50891222,
+  "title": "Service Degradation on Microsoft 365",
+  "url": "https://status.cloud.microsoft/#2026-12-14",
+  "score": 48,
+  "by": "rmedaer",
+  "time": "2026-12-14T15:21:29.000Z"
  },
  {
-  "id": 50881180,
-  "title": "Native macOS on OnePlus Pad 2 Pro",
-  "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-  "score": 112,
-  "by": "subtlemuffins",
-  "time": "2026-12-13T21:00:41.000Z"
+  "id": 50888073,
+  "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+  "score": 284,
+  "by": "paulgdp",
+  "time": "2026-12-14T10:40:24.000Z"
  },
  {
-  "id": 50839932,
-  "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-  "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-  "score": 232,
-  "by": "leephillips",
-  "time": "2026-12-10T15:54:36.000Z"
+  "id": 50891739,
+  "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+  "url": "https://agentjam.com",
+  "score": 10,
+  "by": "4architmehta",
+  "time": "2026-12-14T15:50:47.000Z"
  },
  {
-  "id": 50883499,
-  "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-  "url": "https://colo.to/vtv.html",
-  "score": 11,
-  "by": "Eric_Gullichsen",
-  "time": "2026-12-14T00:45:48.000Z"
+  "id": 50890140,
+  "title": "GPUI Kit 1.0",
+  "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+  "score": 40,
+  "by": "twoquestions",
+  "time": "2026-12-14T14:04:36.000Z"
  },
  {
-  "id": 50879762,
-  "title": "Google Fi adds Verizon as a second 5G network",
-  "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-  "score": 177,
-  "by": "pcvetkovski",
-  "time": "2026-12-13T18:56:23.000Z"
+  "id": 50891531,
+  "title": "Recalculating How We Use WebAssembly",
+  "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+  "score": 19,
+  "by": "magoghm",
+  "time": "2026-12-14T15:39:14.000Z"
  },
  {
-  "id": 50876802,
-  "title": "First steps on a new server",
-  "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-  "score": 405,
-  "by": "dalvrosa",
-  "time": "2026-12-13T14:28:14.000Z"
- },
- {
-  "id": 50872748,
-  "title": "A guide through civil court for people who show up alone",
-  "url": "https://free.law/justice-initiatives/litigant-portal/",
-  "score": 97,
-  "by": "mooreds",
-  "time": "2026-12-13T04:08:35.000Z"
- },
- {
-  "id": 50883325,
-  "title": "MIT CADR Lisp Machine Emulator in the Browser",
-  "url": "https://stass.github.io/webcadr/",
-  "score": 13,
-  "by": "oumua_don17",
-  "time": "2026-12-14T00:25:12.000Z"
- },
- {
-  "id": 50869724,
-  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-  "score": 425,
-  "by": "xnx",
-  "time": "2026-12-12T21:18:38.000Z"
- },
- {
-  "id": 50876644,
-  "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-  "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-  "score": 301,
-  "by": "kotrys_bartas",
-  "time": "2026-12-13T14:14:38.000Z"
- },
- {
-  "id": 50879862,
-  "title": "AI is writing the equivalent of the public internet every 15 days",
-  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-  "score": 349,
-  "by": "theanonymousone",
-  "time": "2026-12-13T19:06:06.000Z"
- },
- {
-  "id": 50881178,
-  "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-  "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-  "score": 1,
-  "by": "rooppal",
-  "time": "2026-12-13T21:00:31.000Z"
- },
- {
-  "id": 50877748,
-  "title": "Rust Needs to Decentralize",
-  "url": "https://jyn.dev/rust-needs-to-decentralize/",
-  "score": 175,
-  "by": "emschwartz",
-  "time": "2026-12-13T15:46:35.000Z"
- },
- {
-  "id": 50876124,
-  "title": "Ask HN: Best podcasts of 2026?",
-  "url": null,
-  "score": 201,
-  "by": "adriancooney",
-  "time": "2026-12-13T13:22:22.000Z"
- },
- {
-  "id": 50879699,
-  "title": "Consider the Lobster (2004) [pdf]",
-  "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-  "score": 121,
-  "by": "Rygian",
-  "time": "2026-12-13T18:50:14.000Z"
- },
- {
-  "id": 50876782,
-  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-  "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-  "score": 253,
-  "by": "thepirateface",
-  "time": "2026-12-13T14:26:20.000Z"
- },
- {
-  "id": 50872798,
-  "title": "Ask HN: What are you optimistic about?",
-  "url": null,
-  "score": 605,
-  "by": "joddystreet",
-  "time": "2026-12-13T04:16:47.000Z"
- },
- {
-  "id": 50872677,
-  "title": "Opus and Sonnet keep breaking written rules in skills",
-  "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-  "score": 100,
-  "by": "romania1",
-  "time": "2026-12-13T03:53:26.000Z"
- },
- {
-  "id": 50880582,
-  "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-  "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-  "score": 78,
-  "by": "oever",
-  "time": "2026-12-13T20:14:45.000Z"
- },
- {
-  "id": 50883381,
-  "title": "Blood: A memory-safe systems language",
-  "url": "https://blood-lang.org/",
-  "score": 5,
-  "by": "ravenical",
-  "time": "2026-12-14T00:34:02.000Z"
- },
- {
-  "id": 50875205,
-  "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-  "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-  "score": 255,
-  "by": "giuliomagnifico",
-  "time": "2026-12-13T11:30:43.000Z"
- },
- {
-  "id": 50854081,
-  "title": "Show HN: Factorio-Like with Unreliable Components",
-  "url": "https://think-twice.me/public/rely/beta/",
+  "id": 50890881,
+  "title": "Force People to Form Models",
+  "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
   "score": 16,
-  "by": "zug_zug",
-  "time": "2026-12-11T15:08:53.000Z"
+  "by": "surprisetalk",
+  "time": "2026-12-14T15:00:08.000Z"
  },
  {
-  "id": 50874752,
-  "title": "Disappearing White Christmas",
-  "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-  "score": 390,
-  "by": "hubraumhugo",
-  "time": "2026-12-13T10:33:27.000Z"
+  "id": 50891618,
+  "title": "Politeness Is a Security Risk: Every Reply Feeds the Profiling Machine",
+  "url": "https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine",
+  "score": 7,
+  "by": "dxs",
+  "time": "2026-12-14T15:44:38.000Z"
  },
  {
-  "id": 50850086,
-  "title": "Reprogramming Kernels for Rubin",
-  "url": "https://modal.com/blog/reprogramming-rubin",
-  "score": 5,
-  "by": "matt_d",
-  "time": "2026-12-11T08:17:16.000Z"
+  "id": 50891170,
+  "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+  "url": "https://bbodi.github.io/pomarlang/",
+  "score": 12,
+  "by": "bbodi",
+  "time": "2026-12-14T15:18:16.000Z"
  },
  {
-  "id": 50878383,
-  "title": "A Language for Nobody",
-  "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-  "score": 71,
-  "by": "Tomte",
-  "time": "2026-12-13T16:38:05.000Z"
+  "id": 50891104,
+  "title": "If Lisp and C made a super-baby",
+  "url": "https://x2c-lang.dev/",
+  "score": 34,
+  "by": "gwf",
+  "time": "2026-12-14T15:14:48.000Z"
  },
  {
-  "id": 50810823,
-  "title": "TldrTLS: TLS in Plain English",
-  "url": "https://tldrtls.com/",
-  "score": 29,
-  "by": "vinhnx",
-  "time": "2026-12-08T16:54:49.000Z"
+  "id": 50890071,
+  "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+  "url": "https://github.com/rafaelfranca/rails-formal",
+  "score": 19,
+  "by": "torutofu",
+  "time": "2026-12-14T14:00:42.000Z"
+ },
+ {
+  "id": 50806872,
+  "title": "Strudel Flow: a flow-based musical sequencer",
+  "url": "https://xyflow.com/strudel-flow",
+  "score": 65,
+  "by": "mustardgreen",
+  "time": "2026-12-08T11:23:48.000Z"
+ },
+ {
+  "id": 50890044,
+  "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+  "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+  "score": 23,
+  "by": "adamisnotroman",
+  "time": "2026-12-14T13:59:18.000Z"
+ },
+ {
+  "id": 50890715,
+  "title": "An O(N) implicit representation for the Koch Snowflake",
+  "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+  "score": 15,
+  "by": "mkeeter",
+  "time": "2026-12-14T14:47:50.000Z"
+ },
+ {
+  "id": 50888828,
+  "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+  "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+  "score": 46,
+  "by": "surprisetalk",
+  "time": "2026-12-14T12:20:10.000Z"
+ },
+ {
+  "id": 50890747,
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "url": null,
+  "score": 143,
+  "by": "JacquesLRB",
+  "time": "2026-12-14T14:50:12.000Z"
+ },
+ {
+  "id": 50890206,
+  "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+  "url": "https://github.com/gnawbit/tabretake",
+  "score": 12,
+  "by": "gnawbit",
+  "time": "2026-12-14T14:10:09.000Z"
+ },
+ {
+  "id": 50854813,
+  "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+  "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+  "score": 31,
+  "by": "zdw",
+  "time": "2026-12-11T15:56:12.000Z"
+ },
+ {
+  "id": 50888384,
+  "title": "Advent of NT4",
+  "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+  "score": 80,
+  "by": "PortableCode",
+  "time": "2026-12-14T11:23:15.000Z"
+ },
+ {
+  "id": 50845839,
+  "title": "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
+  "url": "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html",
+  "score": 21,
+  "by": "denismenace",
+  "time": "2026-12-10T22:46:59.000Z"
+ },
+ {
+  "id": 50890802,
+  "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+  "url": "https://p3dk.com/",
+  "score": 10,
+  "by": "jonhinman",
+  "time": "2026-12-14T14:54:06.000Z"
+ },
+ {
+  "id": 50891117,
+  "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+  "url": "https://www.mjanssen.nl/devbeacon/",
+  "score": 7,
+  "by": "marc0janssen",
+  "time": "2026-12-14T15:15:28.000Z"
+ },
+ {
+  "id": 50816768,
+  "title": "Live Imitation: Robot Learning in Minutes",
+  "url": "https://aneeshers.github.io/live-imitation/",
+  "score": 27,
+  "by": "gmays",
+  "time": "2026-12-09T00:29:28.000Z"
+ },
+ {
+  "id": 50890845,
+  "title": "The Abdication",
+  "url": "https://svgraves.com/essays/the-abdication/",
+  "score": 9,
+  "by": "malformed-agend",
+  "time": "2026-12-14T14:57:23.000Z"
+ },
+ {
+  "id": 50889685,
+  "title": "AI Wealth Is Transforming Philanthropy",
+  "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+  "score": 21,
+  "by": "FinnLobsien",
+  "time": "2026-12-14T13:32:39.000Z"
+ },
+ {
+  "id": 50852820,
+  "title": "Soddy's Hexlet",
+  "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
+  "score": 54,
+  "by": "surprisetalk",
+  "time": "2026-12-11T13:40:14.000Z"
+ },
+ {
+  "id": 50848756,
+  "title": "New Written Message from Helen Keller Found in Montana",
+  "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
+  "score": 55,
+  "by": "DANmode",
+  "time": "2026-12-11T04:56:28.000Z"
  }
 ]
