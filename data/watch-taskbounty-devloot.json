@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T10:09:35.210Z",
+ "checked_at": "2026-12-14T01:53:16.470Z",
  "taskbounty": {
   "ok": true,
   "count": 0,
@@ -28,7 +28,6 @@
     "status": "OPEN",
     "difficulty": "intermediate"
    }
-  ],
-  "error": "Error: dl fb 503"
+  ]
  }
 }
