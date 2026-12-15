@@ -1,242 +1,242 @@
 [
  {
+  "id": 50903585,
+  "title": "Principles of Loop Engineering",
+  "url": "https://jonathannen.com/principles-of-loop-engineering/",
+  "score": 76,
+  "by": "goatley",
+  "time": "2026-12-15T11:35:41.000Z"
+ },
+ {
+  "id": 50899404,
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "score": 706,
+  "by": "bigwheels",
+  "time": "2026-12-15T00:41:50.000Z"
+ },
+ {
+  "id": 50895017,
+  "title": "Skydive",
+  "url": "https://openai.com/index/meet-skydive/",
+  "score": 1500,
+  "by": "amima",
+  "time": "2026-12-14T19:02:44.000Z"
+ },
+ {
   "id": 50889013,
   "title": "DeepSeek-v4.1-Flash-1214",
   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-  "score": 963,
+  "score": 2229,
   "by": "dares2573",
   "time": "2026-12-14T12:40:17.000Z"
  },
  {
-  "id": 50888574,
-  "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-  "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-  "score": 1122,
-  "by": "tadhglewis",
-  "time": "2026-12-14T11:52:31.000Z"
+  "id": 50854178,
+  "title": "How to get P-384 certificates from Let's Encrypt",
+  "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+  "score": 178,
+  "by": "weddpros",
+  "time": "2026-12-11T15:14:40.000Z"
  },
  {
-  "id": 50891230,
-  "title": "Algorithmic Wage Experiments Destabilize Nursing",
-  "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-  "score": 68,
-  "by": "50kIters",
-  "time": "2026-12-14T15:22:01.000Z"
+  "id": 50895419,
+  "title": "Technical Review at Oxide",
+  "url": "https://rfd.shared.oxide.computer/rfd/0801",
+  "score": 412,
+  "by": "steveklabnik",
+  "time": "2026-12-14T19:25:33.000Z"
+ },
+ {
+  "id": 50896804,
+  "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+  "url": "https://github.com/ds-kimi/keytremor",
+  "score": 365,
+  "by": "daRealDodo",
+  "time": "2026-12-14T20:43:21.000Z"
+ },
+ {
+  "id": 50865952,
+  "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+  "url": "https://google.github.io/mecari/",
+  "score": 61,
+  "by": "glebm",
+  "time": "2026-12-12T14:41:20.000Z"
+ },
+ {
+  "id": 50899866,
+  "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+  "url": "https://taggart-tech.com/edge/",
+  "score": 140,
+  "by": "renehsz",
+  "time": "2026-12-15T01:44:10.000Z"
+ },
+ {
+  "id": 50893169,
+  "title": "Gemini Agent",
+  "url": "https://gemini.google/overview/agent/",
+  "score": 565,
+  "by": "asdfologist",
+  "time": "2026-12-14T17:12:31.000Z"
+ },
+ {
+  "id": 50894248,
+  "title": "No home",
+  "url": "https://ethanmarcotte.com/wrote/no-home/",
+  "score": 475,
+  "by": "mikhael",
+  "time": "2026-12-14T18:15:13.000Z"
  },
  {
   "id": 50889233,
   "title": "HashiCorp HCP Terraform is still down after the weekend",
   "url": "https://status.hashicorp.com",
-  "score": 203,
+  "score": 660,
   "by": "Atreiden",
   "time": "2026-12-14T12:58:59.000Z"
+ },
+ {
+  "id": 50897197,
+  "title": "Unauthorized access to the information system of France's Ministry of Finance",
+  "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+  "score": 255,
+  "by": "LelouBil",
+  "time": "2026-12-14T21:12:33.000Z"
+ },
+ {
+  "id": 50888309,
+  "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+  "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+  "score": 23,
+  "by": "erdosjr",
+  "time": "2026-12-14T11:12:09.000Z"
+ },
+ {
+  "id": 50895210,
+  "title": "I got hacked and now treat local security with more care",
+  "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+  "score": 343,
+  "by": "MrLokans",
+  "time": "2026-12-14T19:14:50.000Z"
+ },
+ {
+  "id": 50894420,
+  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "url": "https://twitter.com/paulg/status/2132515722815316160",
+  "score": 220,
+  "by": "ilamont",
+  "time": "2026-12-14T18:25:33.000Z"
+ },
+ {
+  "id": 50893962,
+  "title": "I cut GTA Online loading times by 70% (2021)",
+  "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+  "score": 370,
+  "by": "ohy",
+  "time": "2026-12-14T18:00:33.000Z"
+ },
+ {
+  "id": 50894458,
+  "title": "Permission received from Arm to keep running this site",
+  "url": "https://arm.jonpalmisc.com/?date=20261214",
+  "score": 852,
+  "by": "tech234a",
+  "time": "2026-12-14T18:28:49.000Z"
+ },
+ {
+  "id": 50870037,
+  "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+  "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+  "score": 4,
+  "by": "1659447091",
+  "time": "2026-12-12T21:46:23.000Z"
+ },
+ {
+  "id": 50872717,
+  "title": "Puffin: A deterministic deflate re-compressor (for patching purposes)",
+  "url": "https://chromium.googlesource.com/chromium/src/third_party/puffin/",
+  "score": 8,
+  "by": "jzebedee",
+  "time": "2026-12-13T04:01:36.000Z"
+ },
+ {
+  "id": 50872804,
+  "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+  "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+  "score": 80,
+  "by": "thunderbong",
+  "time": "2026-12-13T04:18:08.000Z"
+ },
+ {
+  "id": 50893491,
+  "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+  "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+  "score": 268,
+  "by": "bhrlady",
+  "time": "2026-12-14T17:30:31.000Z"
+ },
+ {
+  "id": 50867084,
+  "title": "Relativistic Ringworlds (2019)",
+  "url": "https://oikofuge.com/relativistic-ringworlds/",
+  "score": 26,
+  "by": "srean",
+  "time": "2026-12-12T16:49:21.000Z"
+ },
+ {
+  "id": 50899093,
+  "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+  "score": 120,
+  "by": "slopinthebag",
+  "time": "2026-12-15T00:05:28.000Z"
  },
  {
   "id": 50891222,
   "title": "Service Degradation on Microsoft 365",
   "url": "https://status.cloud.microsoft/#2026-12-14",
-  "score": 48,
+  "score": 304,
   "by": "rmedaer",
   "time": "2026-12-14T15:21:29.000Z"
  },
  {
-  "id": 50888073,
-  "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-  "score": 284,
-  "by": "paulgdp",
-  "time": "2026-12-14T10:40:24.000Z"
+  "id": 50899849,
+  "title": "Haiku Activity and Contract Report, November 2026",
+  "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+  "score": 90,
+  "by": "renehsz",
+  "time": "2026-12-15T01:41:33.000Z"
  },
  {
-  "id": 50891739,
-  "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-  "url": "https://agentjam.com",
-  "score": 10,
-  "by": "4architmehta",
-  "time": "2026-12-14T15:50:47.000Z"
+  "id": 50902382,
+  "title": "Beal's Conjecture Solved [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+  "score": 85,
+  "by": "bananaflag",
+  "time": "2026-12-15T08:37:12.000Z"
  },
  {
-  "id": 50890140,
-  "title": "GPUI Kit 1.0",
-  "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-  "score": 40,
-  "by": "twoquestions",
-  "time": "2026-12-14T14:04:36.000Z"
+  "id": 50892557,
+  "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+  "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+  "score": 206,
+  "by": "rbanffy",
+  "time": "2026-12-14T16:41:25.000Z"
  },
  {
-  "id": 50891531,
-  "title": "Recalculating How We Use WebAssembly",
-  "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-  "score": 19,
-  "by": "magoghm",
-  "time": "2026-12-14T15:39:14.000Z"
+  "id": 50891904,
+  "title": "LLM Memory Calculator",
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+  "score": 129,
+  "by": "sonabinu",
+  "time": "2026-12-14T16:01:18.000Z"
  },
  {
-  "id": 50890881,
-  "title": "Force People to Form Models",
-  "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
-  "score": 16,
-  "by": "surprisetalk",
-  "time": "2026-12-14T15:00:08.000Z"
- },
- {
-  "id": 50891618,
-  "title": "Politeness Is a Security Risk: Every Reply Feeds the Profiling Machine",
-  "url": "https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine",
-  "score": 7,
-  "by": "dxs",
-  "time": "2026-12-14T15:44:38.000Z"
- },
- {
-  "id": 50891170,
-  "title": "Show HN: Pomar – Small, fast compiling, system programming language",
-  "url": "https://bbodi.github.io/pomarlang/",
-  "score": 12,
-  "by": "bbodi",
-  "time": "2026-12-14T15:18:16.000Z"
- },
- {
-  "id": 50891104,
-  "title": "If Lisp and C made a super-baby",
-  "url": "https://x2c-lang.dev/",
-  "score": 34,
-  "by": "gwf",
-  "time": "2026-12-14T15:14:48.000Z"
- },
- {
-  "id": 50890071,
-  "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-  "url": "https://github.com/rafaelfranca/rails-formal",
-  "score": 19,
-  "by": "torutofu",
-  "time": "2026-12-14T14:00:42.000Z"
- },
- {
-  "id": 50806872,
-  "title": "Strudel Flow: a flow-based musical sequencer",
-  "url": "https://xyflow.com/strudel-flow",
-  "score": 65,
-  "by": "mustardgreen",
-  "time": "2026-12-08T11:23:48.000Z"
- },
- {
-  "id": 50890044,
-  "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-  "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-  "score": 23,
-  "by": "adamisnotroman",
-  "time": "2026-12-14T13:59:18.000Z"
- },
- {
-  "id": 50890715,
-  "title": "An O(N) implicit representation for the Koch Snowflake",
-  "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
-  "score": 15,
-  "by": "mkeeter",
-  "time": "2026-12-14T14:47:50.000Z"
- },
- {
-  "id": 50888828,
-  "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-  "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-  "score": 46,
-  "by": "surprisetalk",
-  "time": "2026-12-14T12:20:10.000Z"
- },
- {
-  "id": 50890747,
-  "title": "Ask HN: How do you deal with AI anxiety?",
-  "url": null,
-  "score": 143,
-  "by": "JacquesLRB",
-  "time": "2026-12-14T14:50:12.000Z"
- },
- {
-  "id": 50890206,
-  "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-  "url": "https://github.com/gnawbit/tabretake",
-  "score": 12,
-  "by": "gnawbit",
-  "time": "2026-12-14T14:10:09.000Z"
- },
- {
-  "id": 50854813,
-  "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-  "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-  "score": 31,
-  "by": "zdw",
-  "time": "2026-12-11T15:56:12.000Z"
- },
- {
-  "id": 50888384,
-  "title": "Advent of NT4",
-  "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-  "score": 80,
-  "by": "PortableCode",
-  "time": "2026-12-14T11:23:15.000Z"
- },
- {
-  "id": 50845839,
-  "title": "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
-  "url": "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html",
-  "score": 21,
-  "by": "denismenace",
-  "time": "2026-12-10T22:46:59.000Z"
- },
- {
-  "id": 50890802,
-  "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
-  "url": "https://p3dk.com/",
-  "score": 10,
-  "by": "jonhinman",
-  "time": "2026-12-14T14:54:06.000Z"
- },
- {
-  "id": 50891117,
-  "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-  "url": "https://www.mjanssen.nl/devbeacon/",
-  "score": 7,
-  "by": "marc0janssen",
-  "time": "2026-12-14T15:15:28.000Z"
- },
- {
-  "id": 50816768,
-  "title": "Live Imitation: Robot Learning in Minutes",
-  "url": "https://aneeshers.github.io/live-imitation/",
-  "score": 27,
-  "by": "gmays",
-  "time": "2026-12-09T00:29:28.000Z"
- },
- {
-  "id": 50890845,
-  "title": "The Abdication",
-  "url": "https://svgraves.com/essays/the-abdication/",
-  "score": 9,
-  "by": "malformed-agend",
-  "time": "2026-12-14T14:57:23.000Z"
- },
- {
-  "id": 50889685,
-  "title": "AI Wealth Is Transforming Philanthropy",
-  "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-  "score": 21,
-  "by": "FinnLobsien",
-  "time": "2026-12-14T13:32:39.000Z"
- },
- {
-  "id": 50852820,
-  "title": "Soddy's Hexlet",
-  "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
-  "score": 54,
-  "by": "surprisetalk",
-  "time": "2026-12-11T13:40:14.000Z"
- },
- {
-  "id": 50848756,
-  "title": "New Written Message from Helen Keller Found in Montana",
-  "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
-  "score": 55,
-  "by": "DANmode",
-  "time": "2026-12-11T04:56:28.000Z"
+  "id": 50899739,
+  "title": "Brazil's Nubank will provide an MCP server for AI agents",
+  "url": "https://nu-mcp.nubank.com.br/?lang=en",
+  "score": 74,
+  "by": "vilasa",
+  "time": "2026-12-15T01:24:02.000Z"
  }
 ]

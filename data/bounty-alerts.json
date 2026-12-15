@@ -1,6 +1,11 @@
 {
- "ts": "2026-12-14T16:28:33.309Z",
+ "ts": "2026-12-15T12:56:12.572Z",
  "count": 0,
  "alerts": [],
- "demoted": []
+ "demoted": [
+  {
+   "id": "paraloom-core#1831",
+   "stale_reason": "repo_mismatch:wallet/lib/prover/index.ts"
+  }
+ ]
 }
