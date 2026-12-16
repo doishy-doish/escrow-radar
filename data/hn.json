@@ -1,51 +1,147 @@
 [
  {
-  "id": 50921547,
-  "title": "Gemini Titanium",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "score": 227,
+  "id": 50924202,
+  "title": "The end of Anna's Archive",
+  "url": "https://annas-archive.gl/",
+  "score": 1937,
+  "by": "jarboot",
+  "time": "2026-12-16T18:58:40.000Z"
+ },
+ {
+  "id": 50925154,
+  "title": "Own Your Phone Initiative",
+  "url": "https://www.ownyourphone.org/",
+  "score": 507,
+  "by": "todsacerdoti",
+  "time": "2026-12-16T19:58:25.000Z"
+ },
+ {
+  "id": 50925298,
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "score": 189,
   "by": "acossta",
-  "time": "2026-12-16T16:03:28.000Z"
+  "time": "2026-12-16T20:07:25.000Z"
+ },
+ {
+  "id": 50924548,
+  "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "score": 273,
+  "by": "MrFinch",
+  "time": "2026-12-16T19:19:40.000Z"
+ },
+ {
+  "id": 50923985,
+  "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "score": 214,
+  "by": "wondersky",
+  "time": "2026-12-16T18:45:47.000Z"
+ },
+ {
+  "id": 50925118,
+  "title": "Xorg-Server 26.1.0",
+  "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+  "score": 116,
+  "by": "marmight",
+  "time": "2026-12-16T19:55:58.000Z"
+ },
+ {
+  "id": 50921804,
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "score": 324,
+  "by": "eigenBasis",
+  "time": "2026-12-16T16:23:17.000Z"
+ },
+ {
+  "id": 50925648,
+  "title": "Muse Ember 1.1",
+  "url": "https://dev.meta.ai/models/muse-ember",
+  "score": 89,
+  "by": "nthypes",
+  "time": "2026-12-16T20:31:53.000Z"
+ },
+ {
+  "id": 50924467,
+  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+  "score": 118,
+  "by": "throwway262515",
+  "time": "2026-12-16T19:15:05.000Z"
  },
  {
   "id": 50920167,
   "title": "Micron and Apple expand partnership with American-made memory",
   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-  "score": 195,
+  "score": 394,
   "by": "frizlab",
   "time": "2026-12-16T14:29:14.000Z"
- },
- {
-  "id": 50921788,
-  "title": "Allstate has been attacked almost continuously by AI tools",
-  "url": "https://www.allstate.com/serviceupdate",
-  "score": 72,
-  "by": "deroe",
-  "time": "2026-12-16T16:22:03.000Z"
  },
  {
   "id": 50920909,
   "title": "Opensky – Open-source alternative to OpenAI Skydive",
   "url": "https://github.com/saadkamal/opensky",
-  "score": 144,
+  "score": 397,
   "by": "alfanick",
   "time": "2026-12-16T15:19:06.000Z"
  },
  {
-  "id": 50919789,
-  "title": "Decoupling the Unix Dynamic Linker from the C Library",
-  "url": "https://arxiv.org/abs/2612.23815",
-  "score": 131,
-  "by": "mfrw",
-  "time": "2026-12-16T14:01:47.000Z"
+  "id": 50925121,
+  "title": "Upcoming Critical PHP Security Release",
+  "url": "https://www.php.net/archive/2026.php",
+  "score": 12,
+  "by": "xd",
+  "time": "2026-12-16T19:56:01.000Z"
  },
  {
-  "id": 50921426,
-  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-  "score": 188,
-  "by": "malshe",
-  "time": "2026-12-16T15:54:59.000Z"
+  "id": 50919927,
+  "title": "Finding Shakespeare in a Haystack",
+  "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+  "score": 20,
+  "by": "benbreen",
+  "time": "2026-12-16T14:11:47.000Z"
+ },
+ {
+  "id": 50921547,
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "score": 608,
+  "by": "acossta",
+  "time": "2026-12-16T16:03:28.000Z"
+ },
+ {
+  "id": 50921788,
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "score": 385,
+  "by": "deroe",
+  "time": "2026-12-16T16:22:03.000Z"
+ },
+ {
+  "id": 50924795,
+  "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+  "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+  "score": 31,
+  "by": "tosh",
+  "time": "2026-12-16T19:34:37.000Z"
+ },
+ {
+  "id": 50921498,
+  "title": "What's using all my System Data on iOS?",
+  "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+  "score": 62,
+  "by": "skimberk1",
+  "time": "2026-12-16T16:00:10.000Z"
+ },
+ {
+  "id": 50923155,
+  "title": "SDR32 – A Modern RTL-SDR Alternative",
+  "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+  "score": 100,
+  "by": "zdw",
+  "time": "2026-12-16T17:54:12.000Z"
  },
  {
   "id": 50922351,
@@ -56,187 +152,91 @@
   "time": "2026-12-16T17:00:27.000Z"
  },
  {
+  "id": 50897442,
+  "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+  "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+  "score": 106,
+  "by": "xavdid",
+  "time": "2026-12-14T21:31:35.000Z"
+ },
+ {
+  "id": 50872453,
+  "title": "PGPony: Real PGP encryption, in your pocket",
+  "url": "https://pgpony.app/",
+  "score": 28,
+  "by": "jonbaer",
+  "time": "2026-12-13T03:06:42.000Z"
+ },
+ {
+  "id": 50926021,
+  "title": "OpenCode – Degraded Performance",
+  "url": "https://opencode.ai/status/",
+  "score": 20,
+  "by": "skram",
+  "time": "2026-12-16T20:58:30.000Z"
+ },
+ {
+  "id": 50869337,
+  "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+  "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+  "score": 37,
+  "by": "thunderbong",
+  "time": "2026-12-12T20:38:14.000Z"
+ },
+ {
+  "id": 50919789,
+  "title": "Decoupling the Unix Dynamic Linker from the C Library",
+  "url": "https://arxiv.org/abs/2612.23815",
+  "score": 205,
+  "by": "mfrw",
+  "time": "2026-12-16T14:01:47.000Z"
+ },
+ {
   "id": 50918356,
   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
   "url": "https://blog.ui.com/article/introducing-unifi-remote",
-  "score": 186,
+  "score": 269,
   "by": "reimertz",
   "time": "2026-12-16T12:02:30.000Z"
+ },
+ {
+  "id": 50921426,
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "score": 540,
+  "by": "malshe",
+  "time": "2026-12-16T15:54:59.000Z"
+ },
+ {
+  "id": 50922922,
+  "title": "LoomNano: Three tiny transformers you can train from scratch",
+  "url": "https://github.com/kaicianflone/LoomNano",
+  "score": 78,
+  "by": "kfrancesco1",
+  "time": "2026-12-16T17:40:07.000Z"
  },
  {
   "id": 50917360,
   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
   "url": "https://cloud-lab-lovis.vercel.app",
-  "score": 351,
+  "score": 429,
   "by": "Ericuka",
   "time": "2026-12-16T10:14:21.000Z"
  },
  {
-  "id": 50912948,
-  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-  "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-  "score": 938,
-  "by": "zdw",
-  "time": "2026-12-16T00:26:59.000Z"
+  "id": 50927560,
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "url": "https://wisdomtable.ai/",
+  "score": 4,
+  "by": "pmandelstein",
+  "time": "2026-12-16T23:02:25.000Z"
  },
  {
-  "id": 50906571,
-  "title": "Researcher releases iOS zero-day after no response from Apple",
-  "url": "https://github.com/lostfnm/hotd0g",
-  "score": 2434,
-  "by": "edent",
-  "time": "2026-12-15T16:03:32.000Z"
- },
- {
-  "id": 50919046,
-  "title": "OpenAI: Dynamic Weird Machine Programming",
-  "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-  "score": 57,
-  "by": "notfried",
-  "time": "2026-12-16T13:05:07.000Z"
- },
- {
-  "id": 50914441,
-  "title": "AI attack tools are making margin calls on tech debt",
-  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-  "score": 407,
-  "by": "notfried",
-  "time": "2026-12-16T03:26:39.000Z"
- },
- {
-  "id": 50874729,
-  "title": "Path to Flying FPV Quads",
-  "url": "https://spaq.in/blog/pov-fpv-path",
-  "score": 26,
-  "by": "jgrodziski",
-  "time": "2026-12-13T10:30:27.000Z"
- },
- {
-  "id": 50890734,
-  "title": "Wiki-numbers: Every number in English Wikipedia",
-  "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
-  "score": 27,
-  "by": "helsinkiandrew",
-  "time": "2026-12-14T14:49:08.000Z"
- },
- {
-  "id": 50909348,
-  "title": "OpenPilot 1.0",
-  "url": "https://blog.comma.ai/openpilot1.0/",
-  "score": 1051,
-  "by": "aghuang",
-  "time": "2026-12-15T19:14:36.000Z"
- },
- {
-  "id": 50873515,
-  "title": "Myths of Maths: The Golden Ratio",
-  "url": "https://plus.maths.org/myths-maths-golden-ratio",
-  "score": 172,
-  "by": "vismit2000",
-  "time": "2026-12-13T07:04:43.000Z"
- },
- {
-  "id": 50921838,
-  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-  "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-  "score": 44,
-  "by": "speckx",
-  "time": "2026-12-16T16:24:50.000Z"
- },
- {
-  "id": 50887950,
-  "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-  "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-  "score": 27,
-  "by": "rbanffy",
-  "time": "2026-12-14T10:22:52.000Z"
- },
- {
-  "id": 50917420,
-  "title": "Pwned Rewind: Your Data Breach History in Review",
-  "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-  "score": 90,
-  "by": "meysamazad",
-  "time": "2026-12-16T10:19:51.000Z"
- },
- {
-  "id": 50911482,
-  "title": "Gemini Decision 2",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-  "score": 561,
-  "by": "ravenical",
-  "time": "2026-12-15T22:07:20.000Z"
- },
- {
-  "id": 50914594,
-  "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-  "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-  "score": 214,
-  "by": "vedanshbhartia",
-  "time": "2026-12-16T03:48:24.000Z"
- },
- {
-  "id": 50910525,
-  "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-  "url": "https://www.health100.com/phr_privacy_policy",
-  "score": 396,
-  "by": "sklargh",
-  "time": "2026-12-15T20:48:44.000Z"
- },
- {
-  "id": 50916849,
-  "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-  "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-  "score": 277,
-  "by": "nephihaha",
-  "time": "2026-12-16T09:09:48.000Z"
- },
- {
-  "id": 50874877,
-  "title": "Mapping my living room with a toy drone",
-  "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-  "score": 65,
-  "by": "Marlinski",
-  "time": "2026-12-13T10:48:16.000Z"
- },
- {
-  "id": 50880194,
-  "title": "New Number Theory Results",
-  "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-  "score": 115,
-  "by": "mathgenius",
-  "time": "2026-12-13T19:37:06.000Z"
- },
- {
-  "id": 50912733,
-  "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-  "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-  "score": 192,
-  "by": "brandonb",
-  "time": "2026-12-16T00:03:43.000Z"
- },
- {
-  "id": 50910889,
-  "title": "Computing an inverse modulo a power of two",
-  "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-  "score": 22,
-  "by": "g0xA52A2A",
-  "time": "2026-12-15T21:20:18.000Z"
- },
- {
-  "id": 50918608,
-  "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-  "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-  "score": 352,
-  "by": "haebom",
-  "time": "2026-12-16T12:26:54.000Z"
- },
- {
-  "id": 50922254,
-  "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-  "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-  "score": 9,
-  "by": "danvdb",
-  "time": "2026-12-16T16:53:55.000Z"
+  "id": 50924255,
+  "title": "Show HN: A relief map you can pour water on",
+  "url": "https://tactile.earth/cloudburst/",
+  "score": 62,
+  "by": "andyszy",
+  "time": "2026-12-16T19:01:09.000Z"
  }
 ]
