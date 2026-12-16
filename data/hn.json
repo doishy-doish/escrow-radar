@@ -1,9 +1,81 @@
 [
  {
+  "id": 50921547,
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "score": 227,
+  "by": "acossta",
+  "time": "2026-12-16T16:03:28.000Z"
+ },
+ {
+  "id": 50920167,
+  "title": "Micron and Apple expand partnership with American-made memory",
+  "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+  "score": 195,
+  "by": "frizlab",
+  "time": "2026-12-16T14:29:14.000Z"
+ },
+ {
+  "id": 50921788,
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "score": 72,
+  "by": "deroe",
+  "time": "2026-12-16T16:22:03.000Z"
+ },
+ {
+  "id": 50920909,
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "url": "https://github.com/saadkamal/opensky",
+  "score": 144,
+  "by": "alfanick",
+  "time": "2026-12-16T15:19:06.000Z"
+ },
+ {
+  "id": 50919789,
+  "title": "Decoupling the Unix Dynamic Linker from the C Library",
+  "url": "https://arxiv.org/abs/2612.23815",
+  "score": 131,
+  "by": "mfrw",
+  "time": "2026-12-16T14:01:47.000Z"
+ },
+ {
+  "id": 50921426,
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "score": 188,
+  "by": "malshe",
+  "time": "2026-12-16T15:54:59.000Z"
+ },
+ {
+  "id": 50922351,
+  "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+  "url": "https://www.workatastartup.com/jobs/130698",
+  "score": 1,
+  "by": "brianjkim21",
+  "time": "2026-12-16T17:00:27.000Z"
+ },
+ {
+  "id": 50918356,
+  "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+  "url": "https://blog.ui.com/article/introducing-unifi-remote",
+  "score": 186,
+  "by": "reimertz",
+  "time": "2026-12-16T12:02:30.000Z"
+ },
+ {
+  "id": 50917360,
+  "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "url": "https://cloud-lab-lovis.vercel.app",
+  "score": 351,
+  "by": "Ericuka",
+  "time": "2026-12-16T10:14:21.000Z"
+ },
+ {
   "id": 50912948,
   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-  "score": 464,
+  "score": 938,
   "by": "zdw",
   "time": "2026-12-16T00:26:59.000Z"
  },
@@ -11,232 +83,160 @@
   "id": 50906571,
   "title": "Researcher releases iOS zero-day after no response from Apple",
   "url": "https://github.com/lostfnm/hotd0g",
-  "score": 1998,
+  "score": 2434,
   "by": "edent",
   "time": "2026-12-15T16:03:32.000Z"
  },
  {
-  "id": 50909348,
-  "title": "OpenPilot 1.0",
-  "url": "https://blog.comma.ai/openpilot1.0/",
-  "score": 741,
-  "by": "aghuang",
-  "time": "2026-12-15T19:14:36.000Z"
+  "id": 50919046,
+  "title": "OpenAI: Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+  "score": 57,
+  "by": "notfried",
+  "time": "2026-12-16T13:05:07.000Z"
  },
  {
   "id": 50914441,
   "title": "AI attack tools are making margin calls on tech debt",
   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-  "score": 108,
+  "score": 407,
   "by": "notfried",
   "time": "2026-12-16T03:26:39.000Z"
  },
  {
-  "id": 50910525,
-  "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-  "url": "https://www.health100.com/phr_privacy_policy",
-  "score": 360,
-  "by": "sklargh",
-  "time": "2026-12-15T20:48:44.000Z"
+  "id": 50874729,
+  "title": "Path to Flying FPV Quads",
+  "url": "https://spaq.in/blog/pov-fpv-path",
+  "score": 26,
+  "by": "jgrodziski",
+  "time": "2026-12-13T10:30:27.000Z"
+ },
+ {
+  "id": 50890734,
+  "title": "Wiki-numbers: Every number in English Wikipedia",
+  "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+  "score": 27,
+  "by": "helsinkiandrew",
+  "time": "2026-12-14T14:49:08.000Z"
+ },
+ {
+  "id": 50909348,
+  "title": "OpenPilot 1.0",
+  "url": "https://blog.comma.ai/openpilot1.0/",
+  "score": 1051,
+  "by": "aghuang",
+  "time": "2026-12-15T19:14:36.000Z"
+ },
+ {
+  "id": 50873515,
+  "title": "Myths of Maths: The Golden Ratio",
+  "url": "https://plus.maths.org/myths-maths-golden-ratio",
+  "score": 172,
+  "by": "vismit2000",
+  "time": "2026-12-13T07:04:43.000Z"
+ },
+ {
+  "id": 50921838,
+  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+  "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+  "score": 44,
+  "by": "speckx",
+  "time": "2026-12-16T16:24:50.000Z"
+ },
+ {
+  "id": 50887950,
+  "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+  "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+  "score": 27,
+  "by": "rbanffy",
+  "time": "2026-12-14T10:22:52.000Z"
+ },
+ {
+  "id": 50917420,
+  "title": "Pwned Rewind: Your Data Breach History in Review",
+  "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+  "score": 90,
+  "by": "meysamazad",
+  "time": "2026-12-16T10:19:51.000Z"
  },
  {
   "id": 50911482,
   "title": "Gemini Decision 2",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-  "score": 330,
+  "score": 561,
   "by": "ravenical",
   "time": "2026-12-15T22:07:20.000Z"
- },
- {
-  "id": 50913660,
-  "title": "Way faster lossless compression with LLMs",
-  "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-  "score": 89,
-  "by": "fzliu",
-  "time": "2026-12-16T01:42:12.000Z"
- },
- {
-  "id": 50900295,
-  "title": "The 'magical' Shell history: Atuin",
-  "url": "https://swissmakers.ch/en/shell-history-atuin/",
-  "score": 24,
-  "by": "ankitg12",
-  "time": "2026-12-15T02:48:19.000Z"
- },
- {
-  "id": 50913048,
-  "title": "We call upon Congress to protect open source and open-weight A.I.",
-  "url": "https://openintelligence.foundation/protect-open-models/",
-  "score": 621,
-  "by": "blueSky1989",
-  "time": "2026-12-16T00:36:57.000Z"
  },
  {
   "id": 50914594,
   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
   "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-  "score": 22,
+  "score": 214,
   "by": "vedanshbhartia",
   "time": "2026-12-16T03:48:24.000Z"
  },
  {
-  "id": 50914988,
-  "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-  "url": "https://sparkyniner.github.io/undertone/",
-  "score": 15,
-  "by": "1sairajbalaji",
-  "time": "2026-12-16T04:43:43.000Z"
+  "id": 50910525,
+  "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+  "url": "https://www.health100.com/phr_privacy_policy",
+  "score": 396,
+  "by": "sklargh",
+  "time": "2026-12-15T20:48:44.000Z"
+ },
+ {
+  "id": 50916849,
+  "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+  "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+  "score": 277,
+  "by": "nephihaha",
+  "time": "2026-12-16T09:09:48.000Z"
+ },
+ {
+  "id": 50874877,
+  "title": "Mapping my living room with a toy drone",
+  "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+  "score": 65,
+  "by": "Marlinski",
+  "time": "2026-12-13T10:48:16.000Z"
+ },
+ {
+  "id": 50880194,
+  "title": "New Number Theory Results",
+  "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+  "score": 115,
+  "by": "mathgenius",
+  "time": "2026-12-13T19:37:06.000Z"
  },
  {
   "id": 50912733,
   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-  "score": 87,
+  "score": 192,
   "by": "brandonb",
   "time": "2026-12-16T00:03:43.000Z"
  },
  {
-  "id": 50915069,
-  "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-  "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-  "score": 53,
-  "by": "SLHamlet",
-  "time": "2026-12-16T04:54:00.000Z"
+  "id": 50910889,
+  "title": "Computing an inverse modulo a power of two",
+  "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+  "score": 22,
+  "by": "g0xA52A2A",
+  "time": "2026-12-15T21:20:18.000Z"
  },
  {
-  "id": 50905666,
-  "title": "Go Contributions in the LLM Era",
-  "url": "https://go.dev/blog/llm-era",
-  "score": 384,
-  "by": "technics256",
-  "time": "2026-12-15T14:53:47.000Z"
+  "id": 50918608,
+  "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+  "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+  "score": 352,
+  "by": "haebom",
+  "time": "2026-12-16T12:26:54.000Z"
  },
  {
-  "id": 50869955,
-  "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-  "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
-  "score": 12,
-  "by": "canucker2016",
-  "time": "2026-12-12T21:38:17.000Z"
- },
- {
-  "id": 50914597,
-  "title": "MacKenzie Scott donates $1B to Feeding America",
-  "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-  "score": 89,
-  "by": "mooreds",
-  "time": "2026-12-16T03:48:44.000Z"
- },
- {
-  "id": 50873534,
-  "title": "Reverse Engineering an USB mouse (2024)",
-  "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
-  "score": 26,
-  "by": "germanrabbit",
-  "time": "2026-12-13T07:09:40.000Z"
- },
- {
-  "id": 50906767,
-  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-  "url": "https://jo3-l.dev/posts/chonky-sdk/",
-  "score": 193,
-  "by": "jo3_l",
-  "time": "2026-12-15T16:19:24.000Z"
- },
- {
-  "id": 50905886,
-  "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-  "url": null,
-  "score": 114,
-  "by": "windsor",
-  "time": "2026-12-15T15:10:39.000Z"
- },
- {
-  "id": 50908326,
-  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-  "url": null,
-  "score": 304,
-  "by": "ex-aws-dude",
-  "time": "2026-12-15T18:02:09.000Z"
- },
- {
-  "id": 50906148,
-  "title": "ZRuby: A Ruby Implementation in Zig",
-  "url": "https://github.com/tenderlove/zruby",
-  "score": 231,
-  "by": "ksec",
-  "time": "2026-12-15T15:31:05.000Z"
- },
- {
-  "id": 50911359,
-  "title": "AI was cheap until we couldn't work without it",
-  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-  "score": 164,
-  "by": "syntheticheart",
-  "time": "2026-12-15T21:57:34.000Z"
- },
- {
-  "id": 50907779,
-  "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-  "url": "https://github.com/rfgplk/fibmalloc",
-  "score": 162,
-  "by": "rfgplk",
-  "time": "2026-12-15T17:26:23.000Z"
- },
- {
-  "id": 50910904,
-  "title": "Statement on Blacklight Findings",
-  "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-  "score": 91,
-  "by": "nradov",
-  "time": "2026-12-15T21:21:36.000Z"
- },
- {
-  "id": 50908817,
-  "title": "Lyria 4: Evolving music generation into co-production",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-  "score": 94,
-  "by": "aanet",
-  "time": "2026-12-15T18:36:08.000Z"
- },
- {
-  "id": 50901760,
-  "title": "Why scientists can't recreate the sound of Stradivarius violins",
-  "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-  "score": 98,
-  "by": "1659447091",
-  "time": "2026-12-15T06:54:54.000Z"
- },
- {
-  "id": 50906026,
-  "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-  "url": "https://github.com/cleett/amda",
-  "score": 142,
-  "by": "cleett",
-  "time": "2026-12-15T15:21:50.000Z"
- },
- {
-  "id": 50877143,
-  "title": "I found a bird in Gaussian primes",
-  "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-  "score": 78,
-  "by": "garyrob",
-  "time": "2026-12-13T14:57:56.000Z"
- },
- {
-  "id": 50872035,
-  "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-  "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-  "score": 166,
-  "by": "bookofjoe",
-  "time": "2026-12-13T01:53:21.000Z"
- },
- {
-  "id": 50906969,
-  "title": "Sprites 2",
-  "url": "https://docs.fly.io/sprites/sprites-2/overview",
-  "score": 128,
-  "by": "tosh",
-  "time": "2026-12-15T16:32:53.000Z"
+  "id": 50922254,
+  "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+  "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+  "score": 9,
+  "by": "danvdb",
+  "time": "2026-12-16T16:53:55.000Z"
  }
 ]
