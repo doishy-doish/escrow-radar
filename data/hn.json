@@ -1,242 +1,242 @@
 [
  {
-  "id": 50903585,
-  "title": "Principles of Loop Engineering",
-  "url": "https://jonathannen.com/principles-of-loop-engineering/",
-  "score": 76,
-  "by": "goatley",
-  "time": "2026-12-15T11:35:41.000Z"
+  "id": 50912948,
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "score": 464,
+  "by": "zdw",
+  "time": "2026-12-16T00:26:59.000Z"
  },
  {
-  "id": 50899404,
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-  "score": 706,
-  "by": "bigwheels",
-  "time": "2026-12-15T00:41:50.000Z"
+  "id": 50906571,
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "score": 1998,
+  "by": "edent",
+  "time": "2026-12-15T16:03:32.000Z"
  },
  {
-  "id": 50895017,
-  "title": "Skydive",
-  "url": "https://openai.com/index/meet-skydive/",
-  "score": 1500,
-  "by": "amima",
-  "time": "2026-12-14T19:02:44.000Z"
+  "id": 50909348,
+  "title": "OpenPilot 1.0",
+  "url": "https://blog.comma.ai/openpilot1.0/",
+  "score": 741,
+  "by": "aghuang",
+  "time": "2026-12-15T19:14:36.000Z"
  },
  {
-  "id": 50889013,
-  "title": "DeepSeek-v4.1-Flash-1214",
-  "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-  "score": 2229,
-  "by": "dares2573",
-  "time": "2026-12-14T12:40:17.000Z"
+  "id": 50914441,
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "score": 108,
+  "by": "notfried",
+  "time": "2026-12-16T03:26:39.000Z"
  },
  {
-  "id": 50854178,
-  "title": "How to get P-384 certificates from Let's Encrypt",
-  "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-  "score": 178,
-  "by": "weddpros",
-  "time": "2026-12-11T15:14:40.000Z"
+  "id": 50910525,
+  "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+  "url": "https://www.health100.com/phr_privacy_policy",
+  "score": 360,
+  "by": "sklargh",
+  "time": "2026-12-15T20:48:44.000Z"
  },
  {
-  "id": 50895419,
-  "title": "Technical Review at Oxide",
-  "url": "https://rfd.shared.oxide.computer/rfd/0801",
-  "score": 412,
-  "by": "steveklabnik",
-  "time": "2026-12-14T19:25:33.000Z"
+  "id": 50911482,
+  "title": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "score": 330,
+  "by": "ravenical",
+  "time": "2026-12-15T22:07:20.000Z"
  },
  {
-  "id": 50896804,
-  "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-  "url": "https://github.com/ds-kimi/keytremor",
-  "score": 365,
-  "by": "daRealDodo",
-  "time": "2026-12-14T20:43:21.000Z"
+  "id": 50913660,
+  "title": "Way faster lossless compression with LLMs",
+  "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "score": 89,
+  "by": "fzliu",
+  "time": "2026-12-16T01:42:12.000Z"
  },
  {
-  "id": 50865952,
-  "title": "Mecari – Japanese pronunciation and pitch accent predictor",
-  "url": "https://google.github.io/mecari/",
-  "score": 61,
-  "by": "glebm",
-  "time": "2026-12-12T14:41:20.000Z"
+  "id": 50900295,
+  "title": "The 'magical' Shell history: Atuin",
+  "url": "https://swissmakers.ch/en/shell-history-atuin/",
+  "score": 24,
+  "by": "ankitg12",
+  "time": "2026-12-15T02:48:19.000Z"
  },
  {
-  "id": 50899866,
-  "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-  "url": "https://taggart-tech.com/edge/",
-  "score": 140,
-  "by": "renehsz",
-  "time": "2026-12-15T01:44:10.000Z"
+  "id": 50913048,
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "url": "https://openintelligence.foundation/protect-open-models/",
+  "score": 621,
+  "by": "blueSky1989",
+  "time": "2026-12-16T00:36:57.000Z"
  },
  {
-  "id": 50893169,
-  "title": "Gemini Agent",
-  "url": "https://gemini.google/overview/agent/",
-  "score": 565,
-  "by": "asdfologist",
-  "time": "2026-12-14T17:12:31.000Z"
+  "id": 50914594,
+  "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+  "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+  "score": 22,
+  "by": "vedanshbhartia",
+  "time": "2026-12-16T03:48:24.000Z"
  },
  {
-  "id": 50894248,
-  "title": "No home",
-  "url": "https://ethanmarcotte.com/wrote/no-home/",
-  "score": 475,
-  "by": "mikhael",
-  "time": "2026-12-14T18:15:13.000Z"
+  "id": 50914988,
+  "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+  "url": "https://sparkyniner.github.io/undertone/",
+  "score": 15,
+  "by": "1sairajbalaji",
+  "time": "2026-12-16T04:43:43.000Z"
  },
  {
-  "id": 50889233,
-  "title": "HashiCorp HCP Terraform is still down after the weekend",
-  "url": "https://status.hashicorp.com",
-  "score": 660,
-  "by": "Atreiden",
-  "time": "2026-12-14T12:58:59.000Z"
+  "id": 50912733,
+  "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+  "score": 87,
+  "by": "brandonb",
+  "time": "2026-12-16T00:03:43.000Z"
  },
  {
-  "id": 50897197,
-  "title": "Unauthorized access to the information system of France's Ministry of Finance",
-  "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-  "score": 255,
-  "by": "LelouBil",
-  "time": "2026-12-14T21:12:33.000Z"
+  "id": 50915069,
+  "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+  "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+  "score": 53,
+  "by": "SLHamlet",
+  "time": "2026-12-16T04:54:00.000Z"
  },
  {
-  "id": 50888309,
-  "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
-  "url": "https://erdos.dev/polyhedra/#cuboctahedron",
-  "score": 23,
-  "by": "erdosjr",
-  "time": "2026-12-14T11:12:09.000Z"
+  "id": 50905666,
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "score": 384,
+  "by": "technics256",
+  "time": "2026-12-15T14:53:47.000Z"
  },
  {
-  "id": 50895210,
-  "title": "I got hacked and now treat local security with more care",
-  "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-  "score": 343,
-  "by": "MrLokans",
-  "time": "2026-12-14T19:14:50.000Z"
+  "id": 50869955,
+  "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+  "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+  "score": 12,
+  "by": "canucker2016",
+  "time": "2026-12-12T21:38:17.000Z"
  },
  {
-  "id": 50894420,
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-  "url": "https://twitter.com/paulg/status/2132515722815316160",
-  "score": 220,
-  "by": "ilamont",
-  "time": "2026-12-14T18:25:33.000Z"
+  "id": 50914597,
+  "title": "MacKenzie Scott donates $1B to Feeding America",
+  "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+  "score": 89,
+  "by": "mooreds",
+  "time": "2026-12-16T03:48:44.000Z"
  },
  {
-  "id": 50893962,
-  "title": "I cut GTA Online loading times by 70% (2021)",
-  "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-  "score": 370,
-  "by": "ohy",
-  "time": "2026-12-14T18:00:33.000Z"
- },
- {
-  "id": 50894458,
-  "title": "Permission received from Arm to keep running this site",
-  "url": "https://arm.jonpalmisc.com/?date=20261214",
-  "score": 852,
-  "by": "tech234a",
-  "time": "2026-12-14T18:28:49.000Z"
- },
- {
-  "id": 50870037,
-  "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-  "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-  "score": 4,
-  "by": "1659447091",
-  "time": "2026-12-12T21:46:23.000Z"
- },
- {
-  "id": 50872717,
-  "title": "Puffin: A deterministic deflate re-compressor (for patching purposes)",
-  "url": "https://chromium.googlesource.com/chromium/src/third_party/puffin/",
-  "score": 8,
-  "by": "jzebedee",
-  "time": "2026-12-13T04:01:36.000Z"
- },
- {
-  "id": 50872804,
-  "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-  "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-  "score": 80,
-  "by": "thunderbong",
-  "time": "2026-12-13T04:18:08.000Z"
- },
- {
-  "id": 50893491,
-  "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-  "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-  "score": 268,
-  "by": "bhrlady",
-  "time": "2026-12-14T17:30:31.000Z"
- },
- {
-  "id": 50867084,
-  "title": "Relativistic Ringworlds (2019)",
-  "url": "https://oikofuge.com/relativistic-ringworlds/",
+  "id": 50873534,
+  "title": "Reverse Engineering an USB mouse (2024)",
+  "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
   "score": 26,
-  "by": "srean",
-  "time": "2026-12-12T16:49:21.000Z"
+  "by": "germanrabbit",
+  "time": "2026-12-13T07:09:40.000Z"
  },
  {
-  "id": 50899093,
-  "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-  "score": 120,
-  "by": "slopinthebag",
-  "time": "2026-12-15T00:05:28.000Z"
+  "id": 50906767,
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "score": 193,
+  "by": "jo3_l",
+  "time": "2026-12-15T16:19:24.000Z"
  },
  {
-  "id": 50891222,
-  "title": "Service Degradation on Microsoft 365",
-  "url": "https://status.cloud.microsoft/#2026-12-14",
+  "id": 50905886,
+  "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+  "url": null,
+  "score": 114,
+  "by": "windsor",
+  "time": "2026-12-15T15:10:39.000Z"
+ },
+ {
+  "id": 50908326,
+  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+  "url": null,
   "score": 304,
-  "by": "rmedaer",
-  "time": "2026-12-14T15:21:29.000Z"
+  "by": "ex-aws-dude",
+  "time": "2026-12-15T18:02:09.000Z"
  },
  {
-  "id": 50899849,
-  "title": "Haiku Activity and Contract Report, November 2026",
-  "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-  "score": 90,
-  "by": "renehsz",
-  "time": "2026-12-15T01:41:33.000Z"
+  "id": 50906148,
+  "title": "ZRuby: A Ruby Implementation in Zig",
+  "url": "https://github.com/tenderlove/zruby",
+  "score": 231,
+  "by": "ksec",
+  "time": "2026-12-15T15:31:05.000Z"
  },
  {
-  "id": 50902382,
-  "title": "Beal's Conjecture Solved [pdf]",
-  "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-  "score": 85,
-  "by": "bananaflag",
-  "time": "2026-12-15T08:37:12.000Z"
+  "id": 50911359,
+  "title": "AI was cheap until we couldn't work without it",
+  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "score": 164,
+  "by": "syntheticheart",
+  "time": "2026-12-15T21:57:34.000Z"
  },
  {
-  "id": 50892557,
-  "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-  "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-  "score": 206,
-  "by": "rbanffy",
-  "time": "2026-12-14T16:41:25.000Z"
+  "id": 50907779,
+  "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+  "url": "https://github.com/rfgplk/fibmalloc",
+  "score": 162,
+  "by": "rfgplk",
+  "time": "2026-12-15T17:26:23.000Z"
  },
  {
-  "id": 50891904,
-  "title": "LLM Memory Calculator",
-  "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-  "score": 129,
-  "by": "sonabinu",
-  "time": "2026-12-14T16:01:18.000Z"
+  "id": 50910904,
+  "title": "Statement on Blacklight Findings",
+  "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+  "score": 91,
+  "by": "nradov",
+  "time": "2026-12-15T21:21:36.000Z"
  },
  {
-  "id": 50899739,
-  "title": "Brazil's Nubank will provide an MCP server for AI agents",
-  "url": "https://nu-mcp.nubank.com.br/?lang=en",
-  "score": 74,
-  "by": "vilasa",
-  "time": "2026-12-15T01:24:02.000Z"
+  "id": 50908817,
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "score": 94,
+  "by": "aanet",
+  "time": "2026-12-15T18:36:08.000Z"
+ },
+ {
+  "id": 50901760,
+  "title": "Why scientists can't recreate the sound of Stradivarius violins",
+  "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+  "score": 98,
+  "by": "1659447091",
+  "time": "2026-12-15T06:54:54.000Z"
+ },
+ {
+  "id": 50906026,
+  "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+  "url": "https://github.com/cleett/amda",
+  "score": 142,
+  "by": "cleett",
+  "time": "2026-12-15T15:21:50.000Z"
+ },
+ {
+  "id": 50877143,
+  "title": "I found a bird in Gaussian primes",
+  "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+  "score": 78,
+  "by": "garyrob",
+  "time": "2026-12-13T14:57:56.000Z"
+ },
+ {
+  "id": 50872035,
+  "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+  "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+  "score": 166,
+  "by": "bookofjoe",
+  "time": "2026-12-13T01:53:21.000Z"
+ },
+ {
+  "id": 50906969,
+  "title": "Sprites 2",
+  "url": "https://docs.fly.io/sprites/sprites-2/overview",
+  "score": 128,
+  "by": "tosh",
+  "time": "2026-12-15T16:32:53.000Z"
  }
 ]
