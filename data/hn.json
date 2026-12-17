@@ -3,7 +3,7 @@
   "id": 50927980,
   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
   "url": null,
-  "score": 546,
+  "score": 1582,
   "by": "slopinthebag",
   "time": "2026-12-16T23:44:46.000Z"
  },
@@ -11,31 +11,71 @@
   "id": 50924202,
   "title": "The end of Anna's Archive",
   "url": "https://annas-archive.gl/",
-  "score": 2517,
+  "score": 3229,
   "by": "jarboot",
   "time": "2026-12-16T18:58:40.000Z"
+ },
+ {
+  "id": 50932572,
+  "title": "Our buildings have grown uglier",
+  "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+  "score": 53,
+  "by": "ersinesen",
+  "time": "2026-12-17T08:09:41.000Z"
  },
  {
   "id": 50925154,
   "title": "Own Your Phone",
   "url": "https://www.ownyourphone.org/",
-  "score": 782,
+  "score": 1248,
   "by": "todsacerdoti",
   "time": "2026-12-16T19:58:25.000Z"
+ },
+ {
+  "id": 50877720,
+  "title": "2027 is prime year",
+  "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+  "score": 95,
+  "by": "antononcube",
+  "time": "2026-12-13T15:43:51.000Z"
  },
  {
   "id": 50928210,
   "title": "Linux privilege escalation on every kernel from v4.20",
   "url": "https://seclists.org/oss-sec/2026/q4/1214",
-  "score": 161,
+  "score": 431,
   "by": "MarcScott",
   "time": "2026-12-17T00:04:32.000Z"
+ },
+ {
+  "id": 50926931,
+  "title": "Windscribe Is Leaving Canada",
+  "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+  "score": 458,
+  "by": "sdko",
+  "time": "2026-12-16T22:05:48.000Z"
+ },
+ {
+  "id": 50866380,
+  "title": "Typography of Neon Genesis Evangelion (2019)",
+  "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+  "score": 78,
+  "by": "Ariarule",
+  "time": "2026-12-12T15:31:38.000Z"
+ },
+ {
+  "id": 50900902,
+  "title": "FreeBSD 15.2",
+  "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+  "score": 106,
+  "by": "kev009",
+  "time": "2026-12-15T04:20:48.000Z"
  },
  {
   "id": 50928992,
   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-  "score": 55,
+  "score": 194,
   "by": "wondersky",
   "time": "2026-12-17T01:12:08.000Z"
  },
@@ -43,31 +83,39 @@
   "id": 50924548,
   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-  "score": 361,
+  "score": 477,
   "by": "MrFinch",
   "time": "2026-12-16T19:19:40.000Z"
+ },
+ {
+  "id": 50933107,
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "url": null,
+  "score": 17,
+  "by": "busssard",
+  "time": "2026-12-17T09:18:12.000Z"
  },
  {
   "id": 50925121,
   "title": "Upcoming Critical PHP Security Release",
   "url": "https://www.php.net/archive/2026.php",
-  "score": 160,
+  "score": 281,
   "by": "xd",
   "time": "2026-12-16T19:56:01.000Z"
  },
  {
-  "id": 50925298,
-  "title": "Gemini Live 1 and Gemini Live Duplex 1",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-  "score": 247,
-  "by": "acossta",
-  "time": "2026-12-16T20:07:25.000Z"
+  "id": 50901811,
+  "title": "Bach and the Musical Möbius Strip",
+  "url": "https://plus.maths.org/topology-music-m-bius-strip",
+  "score": 18,
+  "by": "vismit2000",
+  "time": "2026-12-15T07:01:50.000Z"
  },
  {
   "id": 50927560,
   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
   "url": "https://wisdomtable.ai/",
-  "score": 150,
+  "score": 305,
   "by": "pmandelstein",
   "time": "2026-12-16T23:02:25.000Z"
  },
@@ -75,23 +123,23 @@
   "id": 50923985,
   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-  "score": 291,
+  "score": 367,
   "by": "wondersky",
   "time": "2026-12-16T18:45:47.000Z"
  },
  {
-  "id": 50867238,
-  "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
-  "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-  "score": 18,
-  "by": "neom",
-  "time": "2026-12-12T17:07:58.000Z"
+  "id": 50925298,
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "score": 315,
+  "by": "acossta",
+  "time": "2026-12-16T20:07:25.000Z"
  },
  {
   "id": 50921804,
   "title": "AI undermines decades of research on effective problem solving",
   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-  "score": 396,
+  "score": 519,
   "by": "eigenBasis",
   "time": "2026-12-16T16:23:17.000Z"
  },
@@ -99,144 +147,96 @@
   "id": 50920167,
   "title": "Micron and Apple expand partnership with American-made memory",
   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-  "score": 441,
+  "score": 479,
   "by": "frizlab",
   "time": "2026-12-16T14:29:14.000Z"
- },
- {
-  "id": 50927987,
-  "title": "CU scientists discover first new land mammal from the US in 8 decades",
-  "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-  "score": 51,
-  "by": "caminanteblanco",
-  "time": "2026-12-16T23:45:36.000Z"
  },
  {
   "id": 50920909,
   "title": "Opensky – Open-source alternative to OpenAI Skydive",
   "url": "https://github.com/saadkamal/opensky",
-  "score": 451,
+  "score": 524,
   "by": "alfanick",
   "time": "2026-12-16T15:19:06.000Z"
  },
  {
-  "id": 50926931,
-  "title": "Windscribe Is Leaving Canada",
-  "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-  "score": 103,
-  "by": "sdko",
-  "time": "2026-12-16T22:05:48.000Z"
- },
- {
-  "id": 50925118,
-  "title": "Xorg-Server 26.1.0",
-  "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-  "score": 143,
-  "by": "marmight",
-  "time": "2026-12-16T19:55:58.000Z"
- },
- {
-  "id": 50925648,
-  "title": "Muse Ember 1.1",
-  "url": "https://dev.meta.ai/models/muse-ember",
-  "score": 137,
-  "by": "nthypes",
-  "time": "2026-12-16T20:31:53.000Z"
- },
- {
-  "id": 50924467,
-  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-  "score": 136,
-  "by": "throwway262515",
-  "time": "2026-12-16T19:15:05.000Z"
- },
- {
   "id": 50929378,
-  "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+  "title": "A woman buried in France 23k years ago carried Siberian DNA",
   "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-  "score": 5,
+  "score": 89,
   "by": "zeristor",
   "time": "2026-12-17T01:49:38.000Z"
- },
- {
-  "id": 50885457,
-  "title": "Rilke in Spain and the Spirit World",
-  "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-  "score": 14,
-  "by": "Letterui",
-  "time": "2026-12-14T04:59:19.000Z"
- },
- {
-  "id": 50921498,
-  "title": "What's using all my System Data on iOS?",
-  "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-  "score": 126,
-  "by": "skimberk1",
-  "time": "2026-12-16T16:00:10.000Z"
  },
  {
   "id": 50921788,
   "title": "Allstate has been attacked almost continuously by AI tools",
   "url": "https://www.allstate.com/serviceupdate",
-  "score": 437,
+  "score": 503,
   "by": "deroe",
   "time": "2026-12-16T16:22:03.000Z"
+ },
+ {
+  "id": 50873453,
+  "title": "An Olive Harvest in England",
+  "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
+  "score": 6,
+  "by": "helsinkiandrew",
+  "time": "2026-12-13T06:53:53.000Z"
+ },
+ {
+  "id": 50925648,
+  "title": "Muse Ember 1.1",
+  "url": "https://dev.meta.ai/models/muse-ember",
+  "score": 188,
+  "by": "nthypes",
+  "time": "2026-12-16T20:31:53.000Z"
+ },
+ {
+  "id": 50925118,
+  "title": "Xorg-Server 26.1.0",
+  "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+  "score": 190,
+  "by": "marmight",
+  "time": "2026-12-16T19:55:58.000Z"
+ },
+ {
+  "id": 50921498,
+  "title": "What's using all my System Data on iOS?",
+  "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+  "score": 220,
+  "by": "skimberk1",
+  "time": "2026-12-16T16:00:10.000Z"
  },
  {
   "id": 50921547,
   "title": "Gemini Titanium",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "score": 653,
+  "score": 709,
   "by": "acossta",
   "time": "2026-12-16T16:03:28.000Z"
  },
  {
-  "id": 50927814,
-  "title": "I don't want your goddamn Claude output",
-  "url": null,
-  "score": 1074,
-  "by": "pupppet",
-  "time": "2026-12-16T23:28:40.000Z"
- },
- {
-  "id": 50923155,
-  "title": "SDR32 – A Modern RTL-SDR Alternative",
-  "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-  "score": 138,
-  "by": "zdw",
-  "time": "2026-12-16T17:54:12.000Z"
- },
- {
-  "id": 50922351,
-  "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-  "url": "https://www.workatastartup.com/jobs/130698",
-  "score": 1,
-  "by": "brianjkim21",
-  "time": "2026-12-16T17:00:27.000Z"
+  "id": 50867238,
+  "title": "One of the largest crab aggregations ever recorded [video]",
+  "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+  "score": 90,
+  "by": "neom",
+  "time": "2026-12-12T17:07:58.000Z"
  },
  {
   "id": 50873899,
   "title": "What Is Entropy? A Measure of Just How Little We Know",
   "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
-  "score": 51,
+  "score": 111,
   "by": "yeetosaurusrex",
   "time": "2026-12-13T08:16:41.000Z"
  },
  {
-  "id": 50897442,
-  "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-  "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-  "score": 145,
-  "by": "xavdid",
-  "time": "2026-12-14T21:31:35.000Z"
- },
- {
-  "id": 50918356,
-  "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-  "url": "https://blog.ui.com/article/introducing-unifi-remote",
-  "score": 285,
-  "by": "reimertz",
-  "time": "2026-12-16T12:02:30.000Z"
+  "id": 50917360,
+  "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "url": "https://cloud-lab-lovis.vercel.app",
+  "score": 470,
+  "by": "Ericuka",
+  "time": "2026-12-16T10:14:21.000Z"
  }
 ]
