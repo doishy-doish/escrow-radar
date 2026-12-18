@@ -1,73 +1,81 @@
 [
  {
-  "id": 50951237,
-  "title": "Long Live Anna's Archive",
-  "url": "https://murugappan.com/long-live-annas-archive/",
-  "score": 422,
-  "by": "illo",
-  "time": "2026-12-18T13:33:32.000Z"
- },
- {
-  "id": 50951711,
-  "title": "Contabo got pwned. How bad is it? They'd like to know too",
-  "url": "https://chalmovsky.com/posts/contabo",
-  "score": 127,
-  "by": "chalmovsky",
-  "time": "2026-12-18T14:10:45.000Z"
+  "id": 50955002,
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "url": "https://project-elyx.github.io/ATor/",
+  "score": 473,
+  "by": "rendx",
+  "time": "2026-12-18T18:06:01.000Z"
  },
  {
   "id": 50953208,
   "title": "GPT‑Live‑1.2 with full-duplex video",
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-  "score": 12,
+  "score": 307,
   "by": "ilkkao",
   "time": "2026-12-18T16:04:39.000Z"
+ },
+ {
+  "id": 50954980,
+  "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+  "url": "https://github.com/emberian/swarmholler",
+  "score": 69,
+  "by": "rendx",
+  "time": "2026-12-18T18:04:36.000Z"
+ },
+ {
+  "id": 50953587,
+  "title": "Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "score": 433,
+  "by": "_hmj",
+  "time": "2026-12-18T16:33:12.000Z"
+ },
+ {
+  "id": 50952346,
+  "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+  "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+  "score": 105,
+  "by": "xnx",
+  "time": "2026-12-18T14:57:47.000Z"
+ },
+ {
+  "id": 50955223,
+  "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+  "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "score": 147,
+  "by": "dp-hackernews",
+  "time": "2026-12-18T18:20:59.000Z"
+ },
+ {
+  "id": 50953345,
+  "title": "Anthropic's Rattle Language",
+  "url": "https://github.com/anthropics/rattle",
+  "score": 395,
+  "by": "guybedo",
+  "time": "2026-12-18T16:15:01.000Z"
  },
  {
   "id": 50951802,
   "title": "The Future of Libjpeg-Turbo",
   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-  "score": 32,
+  "score": 170,
   "by": "Y-bar",
   "time": "2026-12-18T14:18:32.000Z"
  },
  {
-  "id": 50952582,
-  "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
-  "url": "https://jessewaites.com/blog/post/robert-johnson",
-  "score": 50,
-  "by": "piratebroadcast",
-  "time": "2026-12-18T15:15:43.000Z"
- },
- {
-  "id": 50951473,
-  "title": "Using Apple's foundation models in Wolfram Language sessions",
-  "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-  "score": 39,
-  "by": "antononcube",
-  "time": "2026-12-18T13:52:56.000Z"
- },
- {
-  "id": 50948647,
-  "title": "Lies, Damned Lies, and AI Benchmarks",
-  "url": "https://hamel.dev/blog/posts/benchmarks/",
-  "score": 291,
-  "by": "matt_d",
-  "time": "2026-12-18T08:44:07.000Z"
- },
- {
-  "id": 50950000,
-  "title": "IP address retention by ISPs approved in Germany",
-  "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-  "score": 340,
-  "by": "ratio53",
-  "time": "2026-12-18T11:30:32.000Z"
+  "id": 50955630,
+  "title": "M 7.1 – East of Hokkaido, Japan",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+  "score": 102,
+  "by": "mikhael",
+  "time": "2026-12-18T18:48:12.000Z"
  },
  {
   "id": 50947153,
   "title": "The Hacker News community in your city",
   "url": "https://meet.hn",
-  "score": 654,
+  "score": 778,
   "by": "so-cal-schemer",
   "time": "2026-12-18T04:55:30.000Z"
  },
@@ -75,33 +83,97 @@
   "id": 50947421,
   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
   "url": "https://github.com/jonathanmuller/NoModem",
-  "score": 465,
+  "score": 613,
   "by": "goodburb",
   "time": "2026-12-18T05:40:48.000Z"
+ },
+ {
+  "id": 50948647,
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "score": 406,
+  "by": "matt_d",
+  "time": "2026-12-18T08:44:07.000Z"
+ },
+ {
+  "id": 50951237,
+  "title": "Long Live Anna's Archive",
+  "url": "https://murugappan.com/long-live-annas-archive/",
+  "score": 1008,
+  "by": "illo",
+  "time": "2026-12-18T13:33:32.000Z"
+ },
+ {
+  "id": 50951711,
+  "title": "Contabo got pwned. How bad is it? They'd like to know too",
+  "url": "https://chalmovsky.com/posts/contabo",
+  "score": 281,
+  "by": "chalmovsky",
+  "time": "2026-12-18T14:10:45.000Z"
+ },
+ {
+  "id": 50953837,
+  "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+  "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+  "score": 26,
+  "by": "jruohonen",
+  "time": "2026-12-18T16:48:29.000Z"
  },
  {
   "id": 50950472,
   "title": "Ask HN: Should HN have its own /meet page?",
   "url": null,
-  "score": 165,
+  "score": 262,
   "by": "sirobg",
   "time": "2026-12-18T12:25:18.000Z"
  },
  {
-  "id": 50940325,
-  "title": "Mistral 5 Nano and Flash",
-  "url": "https://mistral.ai/news/mistral-5/",
-  "score": 1546,
-  "by": "terramex",
-  "time": "2026-12-17T18:33:57.000Z"
+  "id": 50956530,
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+  "url": "https://github.com/V3sr/chonk.cpp",
+  "score": 3,
+  "by": "V3sr",
+  "time": "2026-12-18T19:57:18.000Z"
  },
  {
   "id": 50942995,
   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
   "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-  "score": 24,
+  "score": 67,
   "by": "NaOH",
   "time": "2026-12-17T21:25:56.000Z"
+ },
+ {
+  "id": 50951473,
+  "title": "Using Apple's foundation models in Wolfram Language sessions",
+  "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+  "score": 71,
+  "by": "antononcube",
+  "time": "2026-12-18T13:52:56.000Z"
+ },
+ {
+  "id": 50950000,
+  "title": "IP address retention by ISPs approved in Germany",
+  "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+  "score": 419,
+  "by": "ratio53",
+  "time": "2026-12-18T11:30:32.000Z"
+ },
+ {
+  "id": 50955160,
+  "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+  "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+  "score": 60,
+  "by": "us-merul",
+  "time": "2026-12-18T18:16:57.000Z"
+ },
+ {
+  "id": 50931799,
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "url": "https://support.google.com/mail/answer/17101213?hl=en",
+  "score": 477,
+  "by": "nreece",
+  "time": "2026-12-17T06:42:36.000Z"
  },
  {
   "id": 50950255,
@@ -112,131 +184,59 @@
   "time": "2026-12-18T12:01:11.000Z"
  },
  {
-  "id": 50936183,
-  "title": "Bill C-22's passage is a generational mistake",
-  "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-  "score": 1587,
-  "by": "laurex",
-  "time": "2026-12-17T14:24:52.000Z"
- },
- {
-  "id": 50936608,
-  "title": "Surprise find of pristine galaxy promises insights into first star formation",
-  "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
-  "score": 20,
-  "by": "preethamrangu",
-  "time": "2026-12-17T14:52:32.000Z"
- },
- {
   "id": 50947359,
   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
   "url": "https://github.com/web-casa/divemakeup",
-  "score": 208,
+  "score": 256,
   "by": "bigwhite",
   "time": "2026-12-18T05:30:04.000Z"
- },
- {
-  "id": 50931799,
-  "title": "Gmail \"Send as\" for third-party accounts is staying",
-  "url": "https://support.google.com/mail/answer/17101213?hl=en",
-  "score": 419,
-  "by": "nreece",
-  "time": "2026-12-17T06:42:36.000Z"
- },
- {
-  "id": 50936753,
-  "title": "Goodbye Electron: Native desktop and web on Rune",
-  "url": "https://opencode.ai/changelog/v2.6.0",
-  "score": 992,
-  "by": "wondersky",
-  "time": "2026-12-17T15:01:06.000Z"
  },
  {
   "id": 50946561,
   "title": "My first hardware project in Shenzhen",
   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-  "score": 203,
+  "score": 287,
   "by": "meixg",
   "time": "2026-12-18T03:26:32.000Z"
  },
  {
-  "id": 50950493,
-  "title": "The irony behind Anna's Archive shutdown",
-  "url": "https://carette.xyz/posts/money_vs_justice/",
-  "score": 144,
-  "by": "LucidLynx",
-  "time": "2026-12-18T12:27:33.000Z"
+  "id": 50936608,
+  "title": "Surprise find of pristine galaxy promises insights into first star formation",
+  "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+  "score": 46,
+  "by": "preethamrangu",
+  "time": "2026-12-17T14:52:32.000Z"
  },
  {
   "id": 50942394,
   "title": "Keycloak authentication bypass/account takeover vulnerability",
   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-  "score": 436,
+  "score": 456,
   "by": "mahmoudimus",
   "time": "2026-12-17T20:44:55.000Z"
- },
- {
-  "id": 50930817,
-  "title": "Unshredding the Epstein Files",
-  "url": "https://thijs.net/posts/epstein-files-unshredded",
-  "score": 838,
-  "by": "dvrp",
-  "time": "2026-12-17T04:44:07.000Z"
  },
  {
   "id": 50942178,
   "title": "Magnolia, a free post-quantum CA operated in Europe",
   "url": "https://blog.magnolia-ca.eu/hello/",
-  "score": 453,
+  "score": 509,
   "by": "toomuchtodo",
   "time": "2026-12-17T20:30:57.000Z"
  },
  {
-  "id": 50946331,
-  "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-  "url": "https://arxiv.org/abs/2612.26424",
-  "score": 168,
-  "by": "matt_d",
-  "time": "2026-12-18T02:53:49.000Z"
+  "id": 50940325,
+  "title": "Mistral 5 Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "score": 1628,
+  "by": "terramex",
+  "time": "2026-12-17T18:33:57.000Z"
  },
  {
   "id": 50939439,
   "title": "1Password autofill leaked name, email and partial card numbers",
   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-  "score": 542,
+  "score": 563,
   "by": "mkmk",
   "time": "2026-12-17T17:43:42.000Z"
- },
- {
-  "id": 50946994,
-  "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-  "url": "https://www.gr.inc/releases/relic",
-  "score": 115,
-  "by": "Philpax",
-  "time": "2026-12-18T04:32:10.000Z"
- },
- {
-  "id": 50952722,
-  "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-  "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-  "score": 9,
-  "by": "JumpCrisscross",
-  "time": "2026-12-18T15:26:17.000Z"
- },
- {
-  "id": 50950460,
-  "title": "Everything Is Shit Now",
-  "url": "https://enshittification.peng.ly/",
-  "score": 721,
-  "by": "pengly",
-  "time": "2026-12-18T12:24:05.000Z"
- },
- {
-  "id": 50925154,
-  "title": "Own Your Phone",
-  "url": "https://www.ownyourphone.org/",
-  "score": 1903,
-  "by": "todsacerdoti",
-  "time": "2026-12-16T19:58:25.000Z"
  }
 ]
