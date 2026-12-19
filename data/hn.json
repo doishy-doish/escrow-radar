@@ -1,9 +1,17 @@
 [
  {
+  "id": 50958822,
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "score": 286,
+  "by": "modulovalue",
+  "time": "2026-12-18T23:17:24.000Z"
+ },
+ {
   "id": 50955002,
   "title": "Anna's Archive Torrent Swarm Triage",
   "url": "https://project-elyx.github.io/ATor/",
-  "score": 803,
+  "score": 913,
   "by": "rendx",
   "time": "2026-12-18T18:06:01.000Z"
  },
@@ -11,119 +19,143 @@
   "id": 50957517,
   "title": "Muse Glimmer 1.5",
   "url": "https://dev.meta.ai/models/muse-glimmer",
-  "score": 209,
+  "score": 331,
   "by": "giancarlostoro",
   "time": "2026-12-18T21:24:54.000Z"
+ },
+ {
+  "id": 50960160,
+  "title": "Muse Video 2",
+  "url": "https://dev.meta.ai/models/muse-video",
+  "score": 44,
+  "by": "handfuloflight",
+  "time": "2026-12-19T01:23:13.000Z"
+ },
+ {
+  "id": 50960211,
+  "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+  "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+  "score": 41,
+  "by": "cwaffles",
+  "time": "2026-12-19T01:31:44.000Z"
  },
  {
   "id": 50957204,
   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-  "score": 130,
+  "score": 188,
   "by": "MadrasThorn",
   "time": "2026-12-18T20:56:56.000Z"
  },
  {
-  "id": 50958822,
-  "title": "Three bugs in Anthropic's verified Rattle parser",
-  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-  "score": 33,
-  "by": "modulovalue",
-  "time": "2026-12-18T23:17:24.000Z"
- },
- {
-  "id": 50957123,
-  "title": "New versions of CockroachDB are going to be closed source",
-  "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-  "score": 159,
-  "by": "aghuang",
-  "time": "2026-12-18T20:50:26.000Z"
+  "id": 50960304,
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "score": 45,
+  "by": "surprisetalk",
+  "time": "2026-12-19T01:45:19.000Z"
  },
  {
   "id": 50956530,
   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
   "url": "https://github.com/V3sr/chonk.cpp",
-  "score": 165,
+  "score": 217,
   "by": "V3sr",
   "time": "2026-12-18T19:57:18.000Z"
  },
  {
-  "id": 50957790,
-  "title": "GTA VI Now Playable at 30 FPS on Linux",
-  "url": "https://portwatch-vi.xyz/",
-  "score": 119,
-  "by": "notfried",
-  "time": "2026-12-18T21:47:17.000Z"
+  "id": 50957123,
+  "title": "New versions of CockroachDB are going to be closed source",
+  "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "score": 233,
+  "by": "aghuang",
+  "time": "2026-12-18T20:50:26.000Z"
  },
  {
   "id": 50954980,
   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
   "url": "https://github.com/emberian/swarmholler",
-  "score": 179,
+  "score": 216,
   "by": "rendx",
   "time": "2026-12-18T18:04:36.000Z"
- },
- {
-  "id": 50957554,
-  "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-  "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-  "score": 175,
-  "by": "aghuang",
-  "time": "2026-12-18T21:27:37.000Z"
- },
- {
-  "id": 50953208,
-  "title": "GPT‑Live‑1.2 with full-duplex video",
-  "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-  "score": 373,
-  "by": "ilkkao",
-  "time": "2026-12-18T16:04:39.000Z"
- },
- {
-  "id": 50953587,
-  "title": "Gemini Helium",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-  "score": 575,
-  "by": "_hmj",
-  "time": "2026-12-18T16:33:12.000Z"
- },
- {
-  "id": 50957839,
-  "title": "Immich v4.0",
-  "url": "https://immich.app/blog/v4.0.0-release",
-  "score": 87,
-  "by": "crtasm",
-  "time": "2026-12-18T21:51:46.000Z"
- },
- {
-  "id": 50953345,
-  "title": "Anthropic's Rattle Language",
-  "url": "https://github.com/anthropics/rattle",
-  "score": 535,
-  "by": "guybedo",
-  "time": "2026-12-18T16:15:01.000Z"
  },
  {
   "id": 50956647,
   "title": "Bongo Cat",
   "url": "https://bongo.cat/",
-  "score": 76,
+  "score": 165,
   "by": "colejohnson66",
   "time": "2026-12-18T20:06:49.000Z"
+ },
+ {
+  "id": 50915620,
+  "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+  "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+  "score": 20,
+  "by": "_Microft",
+  "time": "2026-12-16T06:12:51.000Z"
+ },
+ {
+  "id": 50953208,
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "score": 407,
+  "by": "ilkkao",
+  "time": "2026-12-18T16:04:39.000Z"
+ },
+ {
+  "id": 50910889,
+  "title": "Computing an inverse modulo a power of two",
+  "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+  "score": 32,
+  "by": "g0xA52A2A",
+  "time": "2026-12-15T21:20:18.000Z"
+ },
+ {
+  "id": 50958326,
+  "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+  "url": "https://arxiv.org/abs/2612.28930",
+  "score": 44,
+  "by": "Betelbuddy",
+  "time": "2026-12-18T22:32:29.000Z"
+ },
+ {
+  "id": 50957790,
+  "title": "GTA VI Now Playable at 30 FPS on Linux",
+  "url": "https://portwatch-vi.xyz/",
+  "score": 250,
+  "by": "notfried",
+  "time": "2026-12-18T21:47:17.000Z"
+ },
+ {
+  "id": 50953587,
+  "title": "Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "score": 627,
+  "by": "_hmj",
+  "time": "2026-12-18T16:33:12.000Z"
  },
  {
   "id": 50952346,
   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-  "score": 160,
+  "score": 181,
   "by": "xnx",
   "time": "2026-12-18T14:57:47.000Z"
+ },
+ {
+  "id": 50953345,
+  "title": "Anthropic's Rattle Language",
+  "url": "https://github.com/anthropics/rattle",
+  "score": 586,
+  "by": "guybedo",
+  "time": "2026-12-18T16:15:01.000Z"
  },
  {
   "id": 50919657,
   "title": "Solution for Noita's eye messages puzzle",
   "url": "https://github.com/Amon0x/noita-eyes",
-  "score": 9,
+  "score": 34,
   "by": "danso",
   "time": "2026-12-16T13:52:53.000Z"
  },
@@ -131,112 +163,80 @@
   "id": 50951802,
   "title": "The Future of Libjpeg-Turbo",
   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-  "score": 238,
+  "score": 258,
   "by": "Y-bar",
   "time": "2026-12-18T14:18:32.000Z"
- },
- {
-  "id": 50955223,
-  "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-  "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-  "score": 314,
-  "by": "dp-hackernews",
-  "time": "2026-12-18T18:20:59.000Z"
- },
- {
-  "id": 50948647,
-  "title": "Lies, Damned Lies, and AI Benchmarks",
-  "url": "https://hamel.dev/blog/posts/benchmarks/",
-  "score": 454,
-  "by": "matt_d",
-  "time": "2026-12-18T08:44:07.000Z"
- },
- {
-  "id": 50957129,
-  "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-  "url": "https://subjective.work/blog/piskuit/en.html",
-  "score": 20,
-  "by": "hyproxia",
-  "time": "2026-12-18T20:51:03.000Z"
- },
- {
-  "id": 50903730,
-  "title": "I Love APL and Tacit Programming [video]",
-  "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-  "score": 34,
-  "by": "surprisetalk",
-  "time": "2026-12-15T12:00:26.000Z"
  },
  {
   "id": 50958793,
   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
   "url": "https://arxiv.org/abs/2612.14168",
-  "score": 3,
+  "score": 20,
   "by": "matt_d",
   "time": "2026-12-18T23:14:46.000Z"
  },
  {
-  "id": 50931992,
-  "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
-  "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
-  "score": 8,
-  "by": "1659447091",
-  "time": "2026-12-17T07:04:24.000Z"
+  "id": 50957839,
+  "title": "Immich v4.0",
+  "url": "https://immich.app/blog/v4.0.0-release",
+  "score": 177,
+  "by": "crtasm",
+  "time": "2026-12-18T21:51:46.000Z"
+ },
+ {
+  "id": 50948647,
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "score": 494,
+  "by": "matt_d",
+  "time": "2026-12-18T08:44:07.000Z"
  },
  {
   "id": 50953837,
   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-  "score": 74,
+  "score": 104,
   "by": "jruohonen",
   "time": "2026-12-18T16:48:29.000Z"
  },
  {
-  "id": 50953555,
-  "title": "Ask HN: Intentional Typos on HN?",
-  "url": null,
-  "score": 50,
-  "by": "dw1014",
-  "time": "2026-12-18T16:31:04.000Z"
+  "id": 50955223,
+  "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+  "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "score": 375,
+  "by": "dp-hackernews",
+  "time": "2026-12-18T18:20:59.000Z"
  },
  {
-  "id": 50951237,
-  "title": "Long Live Anna's Archive",
-  "url": "https://murugappan.com/long-live-annas-archive/",
-  "score": 1097,
-  "by": "illo",
-  "time": "2026-12-18T13:33:32.000Z"
+  "id": 50931992,
+  "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+  "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+  "score": 24,
+  "by": "1659447091",
+  "time": "2026-12-17T07:04:24.000Z"
  },
  {
-  "id": 50955630,
-  "title": "M 7.1 – East of Hokkaido, Japan",
-  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-  "score": 144,
-  "by": "mikhael",
-  "time": "2026-12-18T18:48:12.000Z"
+  "id": 50957129,
+  "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+  "url": "https://subjective.work/blog/piskuit/en.html",
+  "score": 38,
+  "by": "hyproxia",
+  "time": "2026-12-18T20:51:03.000Z"
  },
  {
-  "id": 50954030,
-  "title": "Ask HN: What is the point of LICENCE in the AI age?",
-  "url": null,
-  "score": 124,
-  "by": "p-o",
-  "time": "2026-12-18T16:59:32.000Z"
+  "id": 50921806,
+  "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+  "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+  "score": 14,
+  "by": "eismcc",
+  "time": "2026-12-16T16:23:24.000Z"
  },
  {
-  "id": 50950255,
-  "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-  "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-  "score": 1,
-  "by": "louis_w_gk",
-  "time": "2026-12-18T12:01:11.000Z"
- },
- {
-  "id": 50950472,
-  "title": "Ask HN: Should HN have its own /meet page?",
-  "url": null,
-  "score": 307,
-  "by": "sirobg",
-  "time": "2026-12-18T12:25:18.000Z"
+  "id": 50903730,
+  "title": "I Love APL and Tacit Programming [video]",
+  "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+  "score": 46,
+  "by": "surprisetalk",
+  "time": "2026-12-15T12:00:26.000Z"
  }
 ]
