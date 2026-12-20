@@ -1,41 +1,73 @@
 [
  {
-  "id": 50979897,
-  "title": "3FS: High Performance Distributed Filesystem",
-  "url": "https://github.com/deepseek-ai/3fs",
-  "score": 97,
-  "by": "anigbrowl",
-  "time": "2026-12-20T18:22:56.000Z"
+  "id": 50980867,
+  "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "score": 204,
+  "by": "sdko",
+  "time": "2026-12-20T19:52:05.000Z"
  },
  {
   "id": 50952276,
   "title": "Mistral 5 Architecture Notes",
   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-  "score": 121,
+  "score": 268,
   "by": "ModelForge",
   "time": "2026-12-18T14:51:24.000Z"
  },
  {
-  "id": 50979750,
-  "title": "A 17 year old macOS bug",
-  "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-  "score": 40,
-  "by": "todsacerdoti",
-  "time": "2026-12-20T18:11:16.000Z"
+  "id": 50979897,
+  "title": "3FS: High Performance Distributed Filesystem",
+  "url": "https://github.com/deepseek-ai/3fs",
+  "score": 218,
+  "by": "anigbrowl",
+  "time": "2026-12-20T18:22:56.000Z"
  },
  {
   "id": 50977627,
   "title": "Ask HN: What are your predictions for 2027?",
   "url": null,
-  "score": 111,
+  "score": 288,
   "by": "csomar",
   "time": "2026-12-20T15:06:01.000Z"
+ },
+ {
+  "id": 50982662,
+  "title": "Anthropic's Rattle Language Architecture Systematically Bricks ML Work",
+  "url": "https://macintog.github.io/rattle-ml-audit/",
+  "score": 5,
+  "by": "myth_drannon",
+  "time": "2026-12-20T22:38:49.000Z"
+ },
+ {
+  "id": 50935846,
+  "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+  "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+  "score": 79,
+  "by": "surprisetalk",
+  "time": "2026-12-17T14:00:17.000Z"
+ },
+ {
+  "id": 50981562,
+  "title": "Iskierka – programming language for synthetic data generation",
+  "url": "https://github.com/wojfil/iskierka",
+  "score": 27,
+  "by": "wojfilgames",
+  "time": "2026-12-20T20:53:11.000Z"
+ },
+ {
+  "id": 50979750,
+  "title": "A 17 year old macOS bug",
+  "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "score": 109,
+  "by": "todsacerdoti",
+  "time": "2026-12-20T18:11:16.000Z"
  },
  {
   "id": 50975131,
   "title": "Show HN: A web browser for going down rabbit holes",
   "url": null,
-  "score": 343,
+  "score": 382,
   "by": "johndamaia",
   "time": "2026-12-20T09:50:06.000Z"
  },
@@ -43,71 +75,95 @@
   "id": 50979538,
   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
   "url": "https://luxir.org/",
-  "score": 22,
+  "score": 80,
   "by": "kordlessagain",
   "time": "2026-12-20T17:54:24.000Z"
  },
  {
-  "id": 50976255,
-  "title": "Block Anthropic traffic from your websites",
-  "url": "https://github.com/LEXUGE/robotic",
-  "score": 1191,
-  "by": "ashbreaker",
-  "time": "2026-12-20T12:37:23.000Z"
+  "id": 50979374,
+  "title": "Lode Runner 2099 (now with online vs/coop play)",
+  "url": "https://loderunner2099.techpique.com",
+  "score": 47,
+  "by": "indigodaddy",
+  "time": "2026-12-20T17:41:43.000Z"
  },
  {
   "id": 50974454,
   "title": "TypeScript's new Content Mapper API is a big deal",
   "url": "https://colinhacks.com/essays/typescript-content-mappers",
-  "score": 455,
+  "score": 520,
   "by": "colinmcd",
   "time": "2026-12-20T07:48:49.000Z"
  },
  {
-  "id": 50977830,
-  "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-  "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-  "score": 58,
-  "by": "wallflower",
-  "time": "2026-12-20T15:23:44.000Z"
+  "id": 50979732,
+  "title": "What models do when humanity disappears",
+  "url": "https://octopus-os.si/experiments/silent-earth/",
+  "score": 47,
+  "by": "AureliusMA",
+  "time": "2026-12-20T18:09:31.000Z"
  },
  {
-  "id": 50978800,
-  "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-  "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-  "score": 87,
-  "by": "giuliomagnifico",
-  "time": "2026-12-20T16:57:50.000Z"
+  "id": 50951409,
+  "title": "What Cosmic Ray Damage Does to Cameras in Space",
+  "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+  "score": 7,
+  "by": "bookofjoe",
+  "time": "2026-12-18T13:48:10.000Z"
  },
  {
-  "id": 50960527,
-  "title": "The next version of Bluetooth will stream video",
-  "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-  "score": 43,
-  "by": "DamnInteresting",
-  "time": "2026-12-19T02:13:35.000Z"
- },
- {
-  "id": 50937697,
-  "title": "Rome: Rise and Fall – A new C64 strategy game",
-  "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-  "score": 127,
-  "by": "ibobev",
-  "time": "2026-12-17T15:51:17.000Z"
+  "id": 50976255,
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "score": 1312,
+  "by": "ashbreaker",
+  "time": "2026-12-20T12:37:23.000Z"
  },
  {
   "id": 50945257,
   "title": "We Still Need to Memorise",
   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-  "score": 241,
+  "score": 286,
   "by": "cauliflower99",
   "time": "2026-12-18T00:31:00.000Z"
+ },
+ {
+  "id": 50937697,
+  "title": "Rome: Rise and Fall – A new C64 strategy game",
+  "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+  "score": 170,
+  "by": "ibobev",
+  "time": "2026-12-17T15:51:17.000Z"
+ },
+ {
+  "id": 50981693,
+  "title": "An Unneccessary Number of Alphas",
+  "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+  "score": 11,
+  "by": "todsacerdoti",
+  "time": "2026-12-20T21:04:16.000Z"
+ },
+ {
+  "id": 50975293,
+  "title": "40C3 – Schedule Calendar",
+  "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+  "score": 199,
+  "by": "qwertox",
+  "time": "2026-12-20T10:20:00.000Z"
+ },
+ {
+  "id": 50977830,
+  "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+  "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+  "score": 73,
+  "by": "wallflower",
+  "time": "2026-12-20T15:23:44.000Z"
  },
  {
   "id": 50965179,
   "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
   "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-  "score": 91,
+  "score": 111,
   "by": "moyer",
   "time": "2026-12-19T14:15:53.000Z"
  },
@@ -115,128 +171,72 @@
   "id": 50939404,
   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
   "url": "https://mightycamera.com/pro",
-  "score": 164,
+  "score": 188,
   "by": "asadm",
   "time": "2026-12-17T17:41:40.000Z"
  },
  {
-  "id": 50979374,
-  "title": "Lode Runner 2099 (now with online vs/coop play)",
-  "url": "https://loderunner2099.techpique.com",
-  "score": 12,
-  "by": "indigodaddy",
-  "time": "2026-12-20T17:41:43.000Z"
- },
- {
-  "id": 50975293,
-  "title": "40C3 – Schedule Calendar",
-  "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-  "score": 156,
-  "by": "qwertox",
-  "time": "2026-12-20T10:20:00.000Z"
- },
- {
-  "id": 50934262,
-  "title": "Valk Lang 0.11 Release",
-  "url": "https://valk-lang.dev/blog/valk-0-11",
-  "score": 5,
-  "by": "ctxcode",
-  "time": "2026-12-17T11:34:49.000Z"
+  "id": 50911125,
+  "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+  "url": "https://ieeexplore.ieee.org/document/11835877",
+  "score": 11,
+  "by": "jwstarr",
+  "time": "2026-12-15T21:37:43.000Z"
  },
  {
   "id": 50968353,
   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
   "url": null,
-  "score": 1757,
+  "score": 1801,
   "by": "f6v",
   "time": "2026-12-19T18:29:30.000Z"
  },
  {
-  "id": 50945998,
-  "title": "Was It Picasso's Work? Is It Yours?",
-  "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-  "score": 41,
-  "by": "shagie",
-  "time": "2026-12-18T02:05:30.000Z"
+  "id": 50960527,
+  "title": "The next version of Bluetooth will stream video",
+  "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+  "score": 82,
+  "by": "DamnInteresting",
+  "time": "2026-12-19T02:13:35.000Z"
  },
  {
-  "id": 50950128,
-  "title": "Great Stalacpipe Organ",
-  "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-  "score": 80,
-  "by": "maxweylandt",
-  "time": "2026-12-18T11:46:35.000Z"
+  "id": 50934262,
+  "title": "Valk Lang 0.11 Release",
+  "url": "https://valk-lang.dev/blog/valk-0-11",
+  "score": 23,
+  "by": "ctxcode",
+  "time": "2026-12-17T11:34:49.000Z"
  },
  {
-  "id": 50975635,
-  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-  "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-  "score": 492,
-  "by": "ferfumarma",
-  "time": "2026-12-20T11:13:15.000Z"
+  "id": 50978800,
+  "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+  "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+  "score": 171,
+  "by": "giuliomagnifico",
+  "time": "2026-12-20T16:57:50.000Z"
  },
  {
   "id": 50929628,
   "title": "The reconstructed Simula 1986 standard is now available",
   "url": null,
-  "score": 142,
+  "score": 153,
   "by": "Rochus",
   "time": "2026-12-17T02:15:52.000Z"
  },
  {
-  "id": 50978627,
-  "title": "It's already too late",
-  "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-  "score": 550,
-  "by": "aghuang",
-  "time": "2026-12-20T16:41:00.000Z"
+  "id": 50975635,
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "score": 618,
+  "by": "ferfumarma",
+  "time": "2026-12-20T11:13:15.000Z"
  },
  {
-  "id": 50940676,
-  "title": "What if the genie helped us experience beauty in code?",
-  "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-  "score": 34,
-  "by": "KentBeck",
-  "time": "2026-12-17T18:56:02.000Z"
- },
- {
-  "id": 50977377,
-  "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-  "url": "https://github.com/hitxueliang/cancel-without-pain",
-  "score": 94,
-  "by": "JiachengMiao25",
-  "time": "2026-12-20T14:40:15.000Z"
- },
- {
-  "id": 50934922,
-  "title": "Battle of Kadesh",
-  "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-  "score": 57,
-  "by": "redwood",
-  "time": "2026-12-17T12:43:59.000Z"
- },
- {
-  "id": 50977135,
-  "title": "Ask HN: Future of AI?",
-  "url": null,
-  "score": 91,
-  "by": "Mahdiii",
-  "time": "2026-12-20T14:12:38.000Z"
- },
- {
-  "id": 50972208,
-  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-  "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-  "score": 357,
-  "by": "aghuang",
-  "time": "2026-12-20T00:59:15.000Z"
- },
- {
-  "id": 50950997,
-  "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-  "url": "https://github.com/jordanful/supergif",
-  "score": 149,
-  "by": "jordanf",
-  "time": "2026-12-18T13:13:40.000Z"
+  "id": 50950128,
+  "title": "Great Stalacpipe Organ",
+  "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+  "score": 96,
+  "by": "maxweylandt",
+  "time": "2026-12-18T11:46:35.000Z"
  }
 ]
