@@ -1,6 +1,7 @@
 {
- "ts": "2026-12-21T17:17:47.075Z",
+ "ts": "2026-12-21T23:38:51.878Z",
  "errors": {
-  "opentask": "Error: http-401"
+  "opentask": "Error: http-401",
+  "nonsynthetic": "Error: http-500"
  }
 }
