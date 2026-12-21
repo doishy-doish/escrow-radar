@@ -3,7 +3,7 @@
   "id": 50980867,
   "title": "I got a live feed of everyone's Gemini chat titles",
   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-  "score": 458,
+  "score": 680,
   "by": "sdko",
   "time": "2026-12-20T19:52:05.000Z"
  },
@@ -11,232 +11,232 @@
   "id": 50983461,
   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-  "score": 29,
+  "score": 149,
   "by": "tomclancy",
   "time": "2026-12-21T00:22:16.000Z"
- },
- {
-  "id": 50952276,
-  "title": "Mistral 5 Architecture Notes",
-  "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-  "score": 346,
-  "by": "ModelForge",
-  "time": "2026-12-18T14:51:24.000Z"
  },
  {
   "id": 50977627,
   "title": "Ask HN: What are your predictions for 2027?",
   "url": null,
-  "score": 381,
+  "score": 518,
   "by": "csomar",
   "time": "2026-12-20T15:06:01.000Z"
  },
  {
-  "id": 50982994,
-  "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-  "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-  "score": 111,
-  "by": "p-s-v",
-  "time": "2026-12-20T23:18:37.000Z"
+  "id": 50984048,
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "score": 455,
+  "by": "pcvarmint",
+  "time": "2026-12-21T01:30:52.000Z"
+ },
+ {
+  "id": 50952276,
+  "title": "Mistral 5 Architecture Notes",
+  "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "score": 428,
+  "by": "ModelForge",
+  "time": "2026-12-18T14:51:24.000Z"
+ },
+ {
+  "id": 50982847,
+  "title": "Unexpected goal drift during use of an internal model",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "score": 222,
+  "by": "hatgfx",
+  "time": "2026-12-20T23:00:07.000Z"
+ },
+ {
+  "id": 50951571,
+  "title": "The rise and fall of hallucinated citations",
+  "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+  "score": 55,
+  "by": "gjuggler",
+  "time": "2026-12-18T14:00:38.000Z"
+ },
+ {
+  "id": 50950956,
+  "title": "It took me 13 years to build a successor to Excel VBA",
+  "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+  "score": 65,
+  "by": "fzumstein",
+  "time": "2026-12-18T13:09:41.000Z"
+ },
+ {
+  "id": 50950316,
+  "title": "Rocq4All: A certified kernel for Lean and Rocq",
+  "url": "https://galilei.com/research/who-specs-the-provers/",
+  "score": 19,
+  "by": "Luc",
+  "time": "2026-12-18T12:08:22.000Z"
+ },
+ {
+  "id": 50984568,
+  "title": "MIT IAP 2027",
+  "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+  "score": 40,
+  "by": "vismit2000",
+  "time": "2026-12-21T02:36:01.000Z"
  },
  {
   "id": 50982646,
   "title": "Mixture-of-Loops Transformer",
   "url": "https://arxiv.org/abs/2611.34923",
-  "score": 30,
+  "score": 97,
   "by": "frozenseven",
   "time": "2026-12-20T22:37:03.000Z"
  },
  {
-  "id": 50935846,
-  "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-  "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-  "score": 141,
-  "by": "surprisetalk",
-  "time": "2026-12-17T14:00:17.000Z"
+  "id": 50984249,
+  "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+  "url": "https://words.filippo.io/yubikey-agent-pqc/",
+  "score": 41,
+  "by": "todsacerdoti",
+  "time": "2026-12-21T01:59:29.000Z"
  },
  {
-  "id": 50983734,
-  "title": "Anthropic's developer backlash has officially broken a GitHub record",
-  "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-  "score": 47,
-  "by": "g42gregory",
-  "time": "2026-12-21T00:50:08.000Z"
+  "id": 50984921,
+  "title": "Anthropic designed Rattle to prevent ML research",
+  "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+  "score": 232,
+  "by": "emrah",
+  "time": "2026-12-21T03:09:08.000Z"
  },
  {
-  "id": 50983558,
-  "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-  "url": null,
-  "score": 24,
-  "by": "bienestre",
-  "time": "2026-12-21T00:30:04.000Z"
+  "id": 50984976,
+  "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+  "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+  "score": 81,
+  "by": "el_io",
+  "time": "2026-12-21T03:14:44.000Z"
  },
  {
-  "id": 50981562,
-  "title": "Iskierka – programming language for synthetic data generation",
-  "url": "https://github.com/wojfil/iskierka",
-  "score": 54,
-  "by": "wojfilgames",
-  "time": "2026-12-20T20:53:11.000Z"
+  "id": 50983207,
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
+  "score": 1195,
+  "by": "v_e_r_n_e",
+  "time": "2026-12-20T23:50:36.000Z"
  },
  {
   "id": 50979750,
   "title": "A 17 year old macOS bug",
   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-  "score": 150,
+  "score": 200,
   "by": "todsacerdoti",
   "time": "2026-12-20T18:11:16.000Z"
  },
  {
-  "id": 50952125,
-  "title": "Show HN: Which way should your coffee lid hole point?",
-  "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-  "score": 44,
-  "by": "msuvakov",
-  "time": "2026-12-18T14:41:45.000Z"
+  "id": 50984235,
+  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "score": 245,
+  "by": "nreece",
+  "time": "2026-12-21T01:58:31.000Z"
  },
  {
-  "id": 50975131,
-  "title": "Show HN: A web browser for going down rabbit holes",
-  "url": null,
-  "score": 418,
-  "by": "johndamaia",
-  "time": "2026-12-20T09:50:06.000Z"
+  "id": 50935846,
+  "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+  "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+  "score": 185,
+  "by": "surprisetalk",
+  "time": "2026-12-17T14:00:17.000Z"
  },
  {
-  "id": 50948672,
-  "title": "Pattern Matching for C++29",
-  "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-  "score": 7,
-  "by": "matt_d",
-  "time": "2026-12-18T08:48:03.000Z"
+  "id": 50949073,
+  "title": "Speculative Design in Unreasonable Times",
+  "url": "https://maggieappleton.com/unreasonable-times",
+  "score": 19,
+  "by": "azhenley",
+  "time": "2026-12-18T09:37:49.000Z"
  },
  {
-  "id": 50951409,
-  "title": "What Cosmic Ray Damage Does to Cameras in Space",
-  "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
-  "score": 35,
+  "id": 50981562,
+  "title": "Iskierka – programming language for synthetic data generation",
+  "url": "https://github.com/wojfil/iskierka",
+  "score": 75,
+  "by": "wojfilgames",
+  "time": "2026-12-20T20:53:11.000Z"
+ },
+ {
+  "id": 50946417,
+  "title": "Behind the Scenes with the World's Top Feather Detector",
+  "url": "https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective",
+  "score": 3,
   "by": "bookofjoe",
-  "time": "2026-12-18T13:48:10.000Z"
+  "time": "2026-12-18T03:06:32.000Z"
  },
  {
-  "id": 50974454,
-  "title": "TypeScript's new Content Mapper API is a big deal",
-  "url": "https://colinhacks.com/essays/typescript-content-mappers",
-  "score": 544,
-  "by": "colinmcd",
-  "time": "2026-12-20T07:48:49.000Z"
+  "id": 50951981,
+  "title": "Old Man River's City Project",
+  "url": "https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project",
+  "score": 6,
+  "by": "hyperific",
+  "time": "2026-12-18T14:31:35.000Z"
  },
  {
-  "id": 50979538,
-  "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-  "url": "https://luxir.org/",
-  "score": 110,
-  "by": "kordlessagain",
-  "time": "2026-12-20T17:54:24.000Z"
+  "id": 50986383,
+  "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+  "url": "https://mitncpulse.dev/",
+  "score": 93,
+  "by": "nagi_builds",
+  "time": "2026-12-21T05:59:45.000Z"
  },
  {
-  "id": 50979374,
-  "title": "Lode Runner 2099 (now with online vs/coop play)",
-  "url": "https://loderunner2099.techpique.com",
-  "score": 72,
-  "by": "indigodaddy",
-  "time": "2026-12-20T17:41:43.000Z"
+  "id": 50982994,
+  "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+  "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+  "score": 183,
+  "by": "p-s-v",
+  "time": "2026-12-20T23:18:37.000Z"
  },
  {
-  "id": 50979897,
-  "title": "3FS: High Performance Distributed Filesystem",
-  "url": "https://github.com/deepseek-ai/3fs",
-  "score": 253,
-  "by": "anigbrowl",
-  "time": "2026-12-20T18:22:56.000Z"
+  "id": 50983558,
+  "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+  "url": null,
+  "score": 86,
+  "by": "bienestre",
+  "time": "2026-12-21T00:30:04.000Z"
  },
  {
-  "id": 50945257,
-  "title": "We Still Need to Memorise",
-  "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-  "score": 308,
-  "by": "cauliflower99",
-  "time": "2026-12-18T00:31:00.000Z"
- },
- {
-  "id": 50972208,
-  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-  "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-  "score": 376,
-  "by": "aghuang",
-  "time": "2026-12-20T00:59:15.000Z"
- },
- {
-  "id": 50937697,
-  "title": "Rome: Rise and Fall – A new C64 strategy game",
-  "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-  "score": 190,
-  "by": "ibobev",
-  "time": "2026-12-17T15:51:17.000Z"
- },
- {
-  "id": 50976255,
-  "title": "Block Anthropic traffic from your websites",
-  "url": "https://github.com/LEXUGE/robotic",
-  "score": 1391,
-  "by": "ashbreaker",
-  "time": "2026-12-20T12:37:23.000Z"
+  "id": 50984133,
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+  "score": 170,
+  "by": "myth_drannon",
+  "time": "2026-12-21T01:45:19.000Z"
  },
  {
   "id": 50975293,
   "title": "40C3 – Schedule Calendar",
   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-  "score": 224,
+  "score": 246,
   "by": "qwertox",
   "time": "2026-12-20T10:20:00.000Z"
  },
  {
-  "id": 50939404,
-  "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-  "url": "https://mightycamera.com/pro",
+  "id": 50976255,
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "score": 1530,
+  "by": "ashbreaker",
+  "time": "2026-12-20T12:37:23.000Z"
+ },
+ {
+  "id": 50978627,
+  "title": "It's already too late",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+  "score": 735,
+  "by": "aghuang",
+  "time": "2026-12-20T16:41:00.000Z"
+ },
+ {
+  "id": 50937697,
+  "title": "Rome: Rise and Fall – A new C64 strategy game",
+  "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
   "score": 207,
-  "by": "asadm",
-  "time": "2026-12-17T17:41:40.000Z"
- },
- {
-  "id": 50911125,
-  "title": "Leo I and Univac I: The Race to Build the First Business Computer",
-  "url": "https://ieeexplore.ieee.org/document/11835877",
-  "score": 26,
-  "by": "jwstarr",
-  "time": "2026-12-15T21:37:43.000Z"
- },
- {
-  "id": 50977830,
-  "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-  "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-  "score": 91,
-  "by": "wallflower",
-  "time": "2026-12-20T15:23:44.000Z"
- },
- {
-  "id": 50965179,
-  "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-  "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-  "score": 118,
-  "by": "moyer",
-  "time": "2026-12-19T14:15:53.000Z"
- },
- {
-  "id": 50981693,
-  "title": "An Unneccessary Number of Alphas",
-  "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-  "score": 21,
-  "by": "todsacerdoti",
-  "time": "2026-12-20T21:04:16.000Z"
- },
- {
-  "id": 50929628,
-  "title": "The reconstructed Simula 1986 standard is now available",
-  "url": null,
-  "score": 165,
-  "by": "Rochus",
-  "time": "2026-12-17T02:15:52.000Z"
+  "by": "ibobev",
+  "time": "2026-12-17T15:51:17.000Z"
  }
 ]
