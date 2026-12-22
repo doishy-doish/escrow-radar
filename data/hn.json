@@ -1,129 +1,209 @@
 [
  {
-  "id": 50995718,
-  "title": "Opus 5.6 and Sonnet 5.6",
-  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-  "score": 847,
-  "by": "_hmj",
-  "time": "2026-12-21T19:36:02.000Z"
+  "id": 50999227,
+  "title": "\"I can't give you that tokenizer\"",
+  "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "score": 1166,
+  "by": "ubutler",
+  "time": "2026-12-21T23:34:20.000Z"
+ },
+ {
+  "id": 51000756,
+  "title": "Kimi K3.2 Flash",
+  "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "score": 242,
+  "by": "tocariimaa",
+  "time": "2026-12-22T02:10:43.000Z"
+ },
+ {
+  "id": 51000839,
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "score": 165,
+  "by": "0xbadcafebee",
+  "time": "2026-12-22T02:18:16.000Z"
  },
  {
   "id": 50997088,
   "title": "Don't cancel your subscriptions, open-source your traces",
   "url": "https://www.jonat.li/writing/share-your-traces",
-  "score": 424,
+  "score": 762,
   "by": "davidyli",
   "time": "2026-12-21T20:45:25.000Z"
+ },
+ {
+  "id": 50995718,
+  "title": "Opus 5.6 and Sonnet 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "score": 1055,
+  "by": "_hmj",
+  "time": "2026-12-21T19:36:02.000Z"
+ },
+ {
+  "id": 50999634,
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "score": 187,
+  "by": "acossta",
+  "time": "2026-12-22T00:09:39.000Z"
+ },
+ {
+  "id": 51001448,
+  "title": "Sitting Congress members have ties to Anthropic",
+  "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+  "score": 21,
+  "by": "Lockal",
+  "time": "2026-12-22T03:33:41.000Z"
  },
  {
   "id": 50996047,
   "title": "Upload your agent logs to accelerate open-source LLM research",
   "url": "https://commontraces.org/",
-  "score": 254,
+  "score": 542,
   "by": "MonLiH",
   "time": "2026-12-21T19:52:37.000Z"
  },
  {
-  "id": 50997270,
-  "title": "Portugal's largest bank shuts website and app after cyberattack",
-  "url": "https://www.cgd.pt/",
-  "score": 142,
-  "by": "pranshuchittora",
-  "time": "2026-12-21T20:57:27.000Z"
+  "id": 50999318,
+  "title": "Apple Container (2025)",
+  "url": "https://github.com/apple/container",
+  "score": 153,
+  "by": "based2",
+  "time": "2026-12-21T23:42:42.000Z"
  },
  {
   "id": 50993391,
   "title": "Pi Roam",
   "url": "https://pi.dev/roam",
-  "score": 632,
+  "score": 739,
   "by": "warthog",
   "time": "2026-12-21T17:05:56.000Z"
  },
  {
-  "id": 50997451,
-  "title": "Starship Flight 16",
-  "url": "https://www.spacex.com/launches/starship-flight-16",
-  "score": 184,
-  "by": "runningmike",
-  "time": "2026-12-21T21:10:34.000Z"
+  "id": 50987780,
+  "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+  "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+  "score": 33,
+  "by": "janmo",
+  "time": "2026-12-21T08:55:01.000Z"
+ },
+ {
+  "id": 51000025,
+  "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+  "url": "https://mesmer.tools/free-tools/tts-generator",
+  "score": 65,
+  "by": "mesmertech",
+  "time": "2026-12-22T00:48:53.000Z"
  },
  {
   "id": 50994007,
   "title": "Google Antigravity on Android and iOS",
   "url": "https://antigravity.google/blog/antigravity-mobile/",
-  "score": 321,
+  "score": 409,
   "by": "xnx",
   "time": "2026-12-21T17:48:14.000Z"
  },
  {
-  "id": 50995231,
-  "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-  "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-  "score": 92,
-  "by": "antimora",
-  "time": "2026-12-21T19:10:16.000Z"
+  "id": 51000903,
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "url": null,
+  "score": 37,
+  "by": "epsteingpt",
+  "time": "2026-12-22T02:25:42.000Z"
  },
  {
-  "id": 50997263,
-  "title": "macOS Golden Gate 27.3.1 Released",
-  "url": "https://support.apple.com/en-us/150285",
-  "score": 54,
-  "by": "screenact-app",
-  "time": "2026-12-21T20:56:46.000Z"
+  "id": 50960488,
+  "title": "Vending-Bench 3",
+  "url": "https://andonlabs.com/evals/vending-bench-3",
+  "score": 106,
+  "by": "lukaspetersson",
+  "time": "2026-12-19T02:07:57.000Z"
  },
  {
-  "id": 50992330,
-  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-  "score": 252,
-  "by": "acossta",
-  "time": "2026-12-21T15:50:02.000Z"
+  "id": 50982424,
+  "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+  "url": "https://github.com/vjeux/slean",
+  "score": 22,
+  "by": "bpierre",
+  "time": "2026-12-20T22:13:35.000Z"
+ },
+ {
+  "id": 50999499,
+  "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+  "url": "https://twitter.com/littmath/status/2135122318204526837",
+  "score": 240,
+  "by": "yearoftherabbit",
+  "time": "2026-12-21T23:59:00.000Z"
  },
  {
   "id": 50990681,
   "title": "OpenAI Voyager",
   "url": "https://openai.com/index/voyager/",
-  "score": 501,
+  "score": 573,
   "by": "thm",
   "time": "2026-12-21T13:58:01.000Z"
+ },
+ {
+  "id": 50997263,
+  "title": "macOS Golden Gate 27.3.1 Released",
+  "url": "https://support.apple.com/en-us/150285",
+  "score": 125,
+  "by": "screenact-app",
+  "time": "2026-12-21T20:56:46.000Z"
+ },
+ {
+  "id": 50974172,
+  "title": "Quanta: Interactive platform for exploring quantum physics, math and science",
+  "url": "https://quanta.moonlabs.one/",
+  "score": 7,
+  "by": "jonbaer",
+  "time": "2026-12-20T07:02:06.000Z"
+ },
+ {
+  "id": 50992330,
+  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "score": 286,
+  "by": "acossta",
+  "time": "2026-12-21T15:50:02.000Z"
+ },
+ {
+  "id": 50995231,
+  "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+  "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+  "score": 139,
+  "by": "antimora",
+  "time": "2026-12-21T19:10:16.000Z"
  },
  {
   "id": 50998800,
   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
   "url": "https://iacr.org/policy/ai_statement.html",
-  "score": 11,
+  "score": 57,
   "by": "aburan28",
   "time": "2026-12-21T22:56:11.000Z"
  },
  {
-  "id": 50994499,
-  "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-  "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-  "score": 89,
-  "by": "benbreen",
-  "time": "2026-12-21T18:23:27.000Z"
+  "id": 50994523,
+  "title": "Git 2.98",
+  "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "score": 147,
+  "by": "ndr",
+  "time": "2026-12-21T18:24:44.000Z"
  },
  {
-  "id": 50969929,
-  "title": "Old Intel Datasheets Are a Mess",
-  "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-  "score": 20,
-  "by": "ingve",
-  "time": "2026-12-19T20:42:17.000Z"
- },
- {
-  "id": 50997945,
-  "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-  "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-  "score": 39,
-  "by": "acossta",
-  "time": "2026-12-21T21:46:34.000Z"
+  "id": 50919057,
+  "title": "A cheating scandal at the world stone skimming championship",
+  "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+  "score": 59,
+  "by": "filleokus",
+  "time": "2026-12-16T13:05:58.000Z"
  },
  {
   "id": 50990663,
   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
   "url": "https://openai.com/index/gpt-ada-physics/",
-  "score": 315,
+  "score": 349,
   "by": "chaos_emergent",
   "time": "2026-12-21T13:56:21.000Z"
  },
@@ -131,112 +211,32 @@
   "id": 50997015,
   "title": "GNM – Google's new open-source 3D digital human head engine",
   "url": "https://google.github.io/GNM/",
-  "score": 37,
+  "score": 84,
   "by": "unitpriceindex",
   "time": "2026-12-21T20:41:55.000Z"
  },
  {
-  "id": 50960488,
-  "title": "Vending-Bench 3",
-  "url": "https://andonlabs.com/evals/vending-bench-3",
-  "score": 73,
-  "by": "lukaspetersson",
-  "time": "2026-12-19T02:07:57.000Z"
- },
- {
-  "id": 50919057,
-  "title": "A cheating scandal at the world stone skimming championship",
-  "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
-  "score": 10,
-  "by": "filleokus",
-  "time": "2026-12-16T13:05:58.000Z"
- },
- {
-  "id": 50983680,
-  "title": "Show HN: I built an HTML tool that decodes HN comment history",
-  "url": "https://abixb.github.io/hindsight/",
-  "score": 21,
-  "by": "abixb",
-  "time": "2026-12-21T00:43:56.000Z"
+  "id": 50994499,
+  "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+  "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+  "score": 120,
+  "by": "benbreen",
+  "time": "2026-12-21T18:23:27.000Z"
  },
  {
   "id": 50989948,
   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-  "score": 302,
+  "score": 338,
   "by": "frostbyte7",
   "time": "2026-12-21T12:54:46.000Z"
  },
  {
-  "id": 50998337,
-  "title": "The unreasonable effectiveness of affine transformations",
-  "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-  "score": 14,
-  "by": "nradov",
-  "time": "2026-12-21T22:14:26.000Z"
- },
- {
-  "id": 50991037,
-  "title": "Darktable 5.8",
-  "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-  "score": 255,
-  "by": "xiaoyu2006",
-  "time": "2026-12-21T14:25:54.000Z"
- },
- {
-  "id": 50994523,
-  "title": "Git 2.98",
-  "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-  "score": 71,
-  "by": "ndr",
-  "time": "2026-12-21T18:24:44.000Z"
- },
- {
-  "id": 50972899,
-  "title": "Computing matmul with exponent 9/4",
-  "url": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
-  "score": 31,
-  "by": "JonChesterfield",
-  "time": "2026-12-20T02:48:30.000Z"
- },
- {
-  "id": 50991112,
-  "title": "A protein-folding expert would like a word with mathematicians",
-  "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-  "score": 205,
-  "by": "ourmandave",
-  "time": "2026-12-21T14:31:34.000Z"
- },
- {
-  "id": 50998128,
-  "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-  "score": 66,
-  "by": "latein",
-  "time": "2026-12-21T22:00:36.000Z"
- },
- {
-  "id": 50988234,
-  "title": "Working on Servo and improving the web platform for everyone",
-  "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-  "score": 413,
-  "by": "robin_reala",
-  "time": "2026-12-21T09:47:28.000Z"
- },
- {
-  "id": 50993159,
-  "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-  "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-  "score": 64,
-  "by": "giuliomagnifico",
-  "time": "2026-12-21T16:49:21.000Z"
- },
- {
-  "id": 50989626,
-  "title": "I am not afraid for the future of mathematics",
-  "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-  "score": 208,
-  "by": "fcse",
-  "time": "2026-12-21T12:25:03.000Z"
+  "id": 51001491,
+  "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+  "url": "https://github.com/day50-dev/unrefuse",
+  "score": 5,
+  "by": "kristopolous",
+  "time": "2026-12-22T03:39:25.000Z"
  }
 ]
