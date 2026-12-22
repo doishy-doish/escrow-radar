@@ -1,16 +1,16 @@
 [
  {
   "chain": "base",
-  "gasPriceWei": "6000000",
+  "gasPriceWei": "6380471",
   "gasPriceGwei": "0.01",
   "rpc": "https://mainnet.base.org",
-  "ts": "2026-12-22T18:14:50.201Z"
+  "ts": "2026-12-22T23:11:12.160Z"
  },
  {
   "chain": "ethereum",
-  "gasPriceWei": "195312718",
-  "gasPriceGwei": "0.20",
+  "gasPriceWei": "239012139",
+  "gasPriceGwei": "0.24",
   "rpc": "https://ethereum-rpc.publicnode.com",
-  "ts": "2026-12-22T18:14:50.343Z"
+  "ts": "2026-12-22T23:11:12.296Z"
  }
 ]
