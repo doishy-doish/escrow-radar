@@ -1,242 +1,242 @@
 [
  {
-  "id": 51019176,
-  "title": "Moonshot Kimi 3.2 Flash",
-  "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-  "score": 155,
-  "by": "ma2kx",
-  "time": "2026-12-23T06:27:34.000Z"
+  "id": 51025885,
+  "title": "Shellvetica",
+  "url": "https://eieio.games/shellvetica/",
+  "score": 41,
+  "by": "samwho",
+  "time": "2026-12-23T17:13:48.000Z"
  },
  {
-  "id": 51012156,
-  "title": "Starship Caught",
-  "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-  "score": 1514,
-  "by": "iamronaldo",
-  "time": "2026-12-22T19:46:26.000Z"
+  "id": 51022963,
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "url": "https://github.com/erfanzar/inferrex",
+  "score": 205,
+  "by": "erfanzar",
+  "time": "2026-12-23T13:43:24.000Z"
+ },
+ {
+  "id": 51025260,
+  "title": "Beating optimized CUDA with ordinary Rust",
+  "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "score": 53,
+  "by": "solaarphunk",
+  "time": "2026-12-23T16:29:20.000Z"
  },
  {
   "id": 51019938,
   "title": "Tell HN: Claude Is Stopping My Everything",
   "url": null,
-  "score": 129,
+  "score": 1329,
   "by": "cik",
   "time": "2026-12-23T08:07:08.000Z"
  },
  {
-  "id": 51018472,
-  "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-  "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-  "score": 197,
-  "by": "BOOSTERHIDROGEN",
-  "time": "2026-12-23T04:44:21.000Z"
+  "id": 51025439,
+  "title": "OSS Scanner: Early results and updates",
+  "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "score": 14,
+  "by": "dataking",
+  "time": "2026-12-23T16:41:44.000Z"
  },
  {
-  "id": 51008888,
-  "title": "Tell HN: Upvote interesting stories on /newest",
-  "url": null,
-  "score": 848,
-  "by": "surprisetalk",
-  "time": "2026-12-22T16:16:01.000Z"
+  "id": 51022690,
+  "title": "Undocumented Hacker News Features",
+  "url": "https://github.com/minimaxir/hacker-news-undocumented",
+  "score": 370,
+  "by": "matheusmoreira",
+  "time": "2026-12-23T13:18:34.000Z"
  },
  {
-  "id": 51019482,
-  "title": "Baldur's Gate II",
-  "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-  "score": 88,
-  "by": "doppp",
-  "time": "2026-12-23T07:10:24.000Z"
+  "id": 51022703,
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "score": 354,
+  "by": "cromka",
+  "time": "2026-12-23T13:19:20.000Z"
  },
  {
-  "id": 51019777,
-  "title": "Microsoft's 1.4B Buildings",
-  "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-  "score": 59,
-  "by": "marklit",
-  "time": "2026-12-23T07:44:01.000Z"
+  "id": 51022194,
+  "title": "The UK Web Archive: continuing our work behind the scenes",
+  "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+  "score": 80,
+  "by": "latein",
+  "time": "2026-12-23T12:33:51.000Z"
+ },
+ {
+  "id": 51022222,
+  "title": "Companies Race to Make Their Cochlear Implants Invisible",
+  "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+  "score": 67,
+  "by": "sohkamyung",
+  "time": "2026-12-23T12:36:47.000Z"
  },
  {
   "id": 51020354,
   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
   "url": null,
-  "score": 58,
+  "score": 421,
   "by": "fouc",
   "time": "2026-12-23T08:57:45.000Z"
  },
  {
+  "id": 51019176,
+  "title": "Moonshot Kimi 3.2 Flash",
+  "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+  "score": 365,
+  "by": "ma2kx",
+  "time": "2026-12-23T06:27:34.000Z"
+ },
+ {
+  "id": 51001215,
+  "title": "C Appreciation: Curl",
+  "url": "https://aartaka.me/curl.html",
+  "score": 84,
+  "by": "todsacerdoti",
+  "time": "2026-12-22T03:05:33.000Z"
+ },
+ {
+  "id": 51023585,
+  "title": "Calgary Compression Challenge",
+  "url": "https://mattmahoney.net/dc/calgary.html",
+  "score": 30,
+  "by": "palaiologos",
+  "time": "2026-12-23T14:32:22.000Z"
+ },
+ {
+  "id": 51023153,
+  "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+  "url": "https://yle.fi/a/74-20263893",
+  "score": 111,
+  "by": "robotswantdata",
+  "time": "2026-12-23T14:00:19.000Z"
+ },
+ {
+  "id": 51019482,
+  "title": "Baldur's Gate II",
+  "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+  "score": 252,
+  "by": "doppp",
+  "time": "2026-12-23T07:10:24.000Z"
+ },
+ {
+  "id": 51018472,
+  "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+  "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+  "score": 312,
+  "by": "BOOSTERHIDROGEN",
+  "time": "2026-12-23T04:44:21.000Z"
+ },
+ {
+  "id": 50919927,
+  "title": "Finding Shakespeare in a Haystack",
+  "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+  "score": 54,
+  "by": "benbreen",
+  "time": "2026-12-16T14:11:47.000Z"
+ },
+ {
+  "id": 51002059,
+  "title": "Learn You Galois Fields for Great Good",
+  "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+  "score": 105,
+  "by": "signa11",
+  "time": "2026-12-22T05:10:47.000Z"
+ },
+ {
+  "id": 51021542,
+  "title": "Ask HN: What is your experience with DeepSeek harness?",
+  "url": null,
+  "score": 126,
+  "by": "SweetSoftPillow",
+  "time": "2026-12-23T11:29:39.000Z"
+ },
+ {
+  "id": 51002242,
+  "title": "Rust Tokio Mutex vs. Std Mutex",
+  "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+  "score": 61,
+  "by": "dhruv_ahuja",
+  "time": "2026-12-22T05:37:13.000Z"
+ },
+ {
+  "id": 51019777,
+  "title": "Microsoft's 1.4B Buildings",
+  "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+  "score": 168,
+  "by": "marklit",
+  "time": "2026-12-23T07:44:01.000Z"
+ },
+ {
   "id": 51020661,
-  "title": "The PhD System in Mathematics",
+  "title": "The Langlands Lab",
   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-  "score": 16,
+  "score": 130,
   "by": "mathgenius",
   "time": "2026-12-23T09:36:47.000Z"
  },
  {
-  "id": 51019417,
-  "title": "Using GitHub from IPv6-only hosts",
-  "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-  "score": 60,
-  "by": "mohaera",
-  "time": "2026-12-23T07:02:00.000Z"
- },
- {
-  "id": 51012951,
-  "title": "Verified ZDR",
-  "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-  "score": 483,
-  "by": "Seattle3503",
-  "time": "2026-12-22T20:33:31.000Z"
- },
- {
-  "id": 51019266,
-  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-  "score": 142,
-  "by": "myhandleisbest",
-  "time": "2026-12-23T06:40:37.000Z"
+  "id": 51022771,
+  "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+  "url": "https://sunfield.dev/alexandria",
+  "score": 24,
+  "by": "protortyp_3d",
+  "time": "2026-12-23T13:25:58.000Z"
  },
  {
   "id": 51016411,
   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
   "url": null,
-  "score": 532,
+  "score": 752,
   "by": "brushfoot",
   "time": "2026-12-23T00:28:03.000Z"
  },
  {
-  "id": 51019239,
-  "title": "Targeted model compression leads to compute multipliers",
-  "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-  "score": 51,
-  "by": "ifiamyourllm",
-  "time": "2026-12-23T06:36:28.000Z"
+  "id": 51024575,
+  "title": "The Economics of Shitposting",
+  "url": "https://artificialconfidence.com/p/the-economics-of-shitposting",
+  "score": 8,
+  "by": "mooreds",
+  "time": "2026-12-23T15:42:18.000Z"
  },
  {
-  "id": 51014479,
-  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-  "url": "https://mistral.ai/pricing/",
-  "score": 334,
-  "by": "perks_12",
-  "time": "2026-12-22T22:02:33.000Z"
+  "id": 51023701,
+  "title": "GLM-5.4 Weights Released",
+  "url": "https://huggingface.co/zai-org/GLM-5.4",
+  "score": 241,
+  "by": "leumon",
+  "time": "2026-12-23T14:42:01.000Z"
  },
  {
-  "id": 51019090,
-  "title": "Happy Birthday, London Underground",
-  "url": "https://plus.maths.org/happy-birthday-london-underground",
-  "score": 51,
-  "by": "vismit2000",
-  "time": "2026-12-23T06:14:19.000Z"
+  "id": 51019417,
+  "title": "Using GitHub from IPv6-only hosts",
+  "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+  "score": 147,
+  "by": "mohaera",
+  "time": "2026-12-23T07:02:00.000Z"
  },
  {
-  "id": 51012173,
-  "title": "Google got Gemini back to the frontier",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-  "score": 427,
-  "by": "xnx",
-  "time": "2026-12-22T19:47:35.000Z"
- },
- {
-  "id": 50998293,
-  "title": "New York governor vetoes threat to the open web",
-  "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-  "score": 452,
-  "by": "hn_acker",
-  "time": "2026-12-21T22:11:36.000Z"
- },
- {
-  "id": 51008513,
-  "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-  "url": "https://random.earth/",
-  "score": 23,
-  "by": "kirchhoff",
-  "time": "2026-12-22T15:53:07.000Z"
- },
- {
-  "id": 51017768,
-  "title": "The bitter lesson is still upon us",
-  "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-  "score": 182,
-  "by": "gmays",
-  "time": "2026-12-23T02:59:09.000Z"
- },
- {
-  "id": 51004801,
-  "title": "WebAssembly components define a canonical ABI for cross-language values",
-  "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
-  "score": 40,
-  "by": "vexel2951",
-  "time": "2026-12-22T10:58:09.000Z"
- },
- {
-  "id": 51008021,
-  "title": "Ask HN: Best book you read in 2026?",
-  "url": null,
-  "score": 404,
-  "by": "Insanity",
-  "time": "2026-12-22T15:24:53.000Z"
- },
- {
-  "id": 51017091,
-  "title": "Clint Eastwood has died",
-  "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-  "score": 731,
+  "id": 51012156,
+  "title": "Starship Caught",
+  "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+  "score": 1638,
   "by": "iamronaldo",
-  "time": "2026-12-23T01:42:43.000Z"
+  "time": "2026-12-22T19:46:26.000Z"
  },
  {
-  "id": 50984879,
-  "title": "We're probably looking at the end of running “stable versions”",
-  "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-  "score": 88,
-  "by": "todsacerdoti",
-  "time": "2026-12-21T03:05:02.000Z"
+  "id": 51023248,
+  "title": "What Claude 3D Builds produces",
+  "url": "https://compilecad.com/claude-3d-builds",
+  "score": 29,
+  "by": "nallana",
+  "time": "2026-12-23T14:08:29.000Z"
  },
  {
-  "id": 51020168,
-  "title": "Show HN: Rarewords – How rare is your voacbulary?",
-  "url": "https://pzlgames.com/games/rarewords/",
-  "score": 20,
-  "by": "pompomsheep",
-  "time": "2026-12-23T08:34:17.000Z"
- },
- {
-  "id": 51008586,
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "score": 1503,
-  "by": "notfried",
-  "time": "2026-12-22T15:58:09.000Z"
- },
- {
-  "id": 51013015,
-  "title": "The Blood programming language",
-  "url": "https://github.com/anomalyco/blood",
-  "score": 497,
-  "by": "closetheloopdev",
-  "time": "2026-12-22T20:37:35.000Z"
- },
- {
-  "id": 51016173,
-  "title": "A woman who mapped the moon",
-  "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-  "score": 123,
-  "by": "unpredict",
-  "time": "2026-12-23T00:08:06.000Z"
- },
- {
-  "id": 51019509,
-  "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-  "url": "https://github.com/otthe/elda",
-  "score": 24,
-  "by": "makes",
-  "time": "2026-12-23T07:13:13.000Z"
- },
- {
-  "id": 51016887,
-  "title": "Tiny Hat Linux – the new distro for old computers",
-  "url": "https://github.com/xyproto/tinyhat",
-  "score": 91,
-  "by": "Gronnfalk",
-  "time": "2026-12-23T01:16:36.000Z"
+  "id": 50990518,
+  "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+  "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+  "score": 61,
+  "by": "crispweed",
+  "time": "2026-12-21T13:45:26.000Z"
  }
 ]
