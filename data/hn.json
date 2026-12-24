@@ -1,242 +1,242 @@
 [
  {
-  "id": 50999769,
-  "title": "We are entering the software singularity",
-  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-  "score": 427,
-  "by": "carnevalem",
-  "time": "2026-12-22T00:22:44.000Z"
+  "id": 51033885,
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "url": "https://www.fermionresearch.com/research/neutrino-2/",
+  "score": 244,
+  "by": "thrtythreeforty",
+  "time": "2026-12-24T06:01:58.000Z"
+ },
+ {
+  "id": 51034665,
+  "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+  "url": "https://martinfowler.com/fragments/2026-12-21.html",
+  "score": 40,
+  "by": "ambre222",
+  "time": "2026-12-24T07:52:25.000Z"
  },
  {
   "id": 51025885,
   "title": "Shellvetica",
   "url": "https://eieio.games/shellvetica/",
-  "score": 947,
+  "score": 1101,
   "by": "samwho",
   "time": "2026-12-23T17:13:48.000Z"
  },
  {
-  "id": 51030873,
-  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-  "score": 233,
-  "by": "seizethecheese",
-  "time": "2026-12-23T23:53:32.000Z"
+  "id": 50999769,
+  "title": "We are entering the software singularity",
+  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "score": 683,
+  "by": "carnevalem",
+  "time": "2026-12-22T00:22:44.000Z"
  },
  {
-  "id": 51030446,
-  "title": "I Stand with ASML",
-  "url": "https://lithowar.com/stand-with-asml/",
-  "score": 90,
-  "by": "anigbrowl",
-  "time": "2026-12-23T23:10:10.000Z"
+  "id": 51010247,
+  "title": "The PalmPilot was a software wonderland–no app store required",
+  "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+  "score": 139,
+  "by": "rbanffy",
+  "time": "2026-12-22T17:40:08.000Z"
+ },
+ {
+  "id": 51011477,
+  "title": "New Inkling Interaction Model",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "score": 55,
+  "by": "maxall4",
+  "time": "2026-12-22T19:03:56.000Z"
  },
  {
   "id": 51030851,
   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
   "url": "https://devin.ai/blog/neon-vs-opus",
-  "score": 107,
+  "score": 321,
   "by": "gmays",
   "time": "2026-12-23T23:51:07.000Z"
+ },
+ {
+  "id": 51014394,
+  "title": "Ugly (But Fast) Dot Product",
+  "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+  "score": 30,
+  "by": "goshtasb",
+  "time": "2026-12-22T21:57:43.000Z"
+ },
+ {
+  "id": 51030873,
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "score": 451,
+  "by": "seizethecheese",
+  "time": "2026-12-23T23:53:32.000Z"
+ },
+ {
+  "id": 51034329,
+  "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+  "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+  "score": 1,
+  "by": "bluepnume",
+  "time": "2026-12-24T07:01:01.000Z"
  },
  {
   "id": 51026332,
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-  "score": 352,
+  "score": 433,
   "by": "hubraumhugo",
   "time": "2026-12-23T17:46:50.000Z"
+ },
+ {
+  "id": 51016384,
+  "title": "ChromaType: Syntax Highlighting Baked into the Font",
+  "url": "https://paulirish.github.io/chromatype/",
+  "score": 52,
+  "by": "paulirish",
+  "time": "2026-12-23T00:25:44.000Z"
+ },
+ {
+  "id": 51032133,
+  "title": "A sonnet for another machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "score": 366,
+  "by": "frabjoused",
+  "time": "2026-12-24T02:13:48.000Z"
  },
  {
   "id": 51029028,
   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-  "score": 117,
+  "score": 205,
   "by": "pavel_lishin",
   "time": "2026-12-23T21:18:15.000Z"
- },
- {
-  "id": 51028154,
-  "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-  "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-  "score": 136,
-  "by": "hasheddan",
-  "time": "2026-12-23T20:02:11.000Z"
- },
- {
-  "id": 51028780,
-  "title": "Paged Out Issue #10 [pdf]",
-  "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-  "score": 146,
-  "by": "todsacerdoti",
-  "time": "2026-12-23T20:57:30.000Z"
- },
- {
-  "id": 51027707,
-  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-  "url": null,
-  "score": 441,
-  "by": "stackghost",
-  "time": "2026-12-23T19:26:21.000Z"
- },
- {
-  "id": 51032133,
-  "title": "A Sonnet for Another Machine",
-  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-  "score": 8,
-  "by": "frabjoused",
-  "time": "2026-12-24T02:13:48.000Z"
  },
  {
   "id": 51025260,
   "title": "Beating optimized CUDA with ordinary Rust",
   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-  "score": 305,
+  "score": 360,
   "by": "solaarphunk",
   "time": "2026-12-23T16:29:20.000Z"
  },
  {
-  "id": 51028871,
-  "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-  "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-  "score": 73,
-  "by": "PaulHoule",
-  "time": "2026-12-23T21:04:41.000Z"
- },
- {
-  "id": 51028083,
-  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-  "score": 118,
-  "by": "rtam07",
-  "time": "2026-12-23T19:56:25.000Z"
- },
- {
-  "id": 51028661,
-  "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-  "url": "https://hexagonmath.org/2612.06298v1",
-  "score": 70,
-  "by": "csheehan10",
-  "time": "2026-12-23T20:45:35.000Z"
- },
- {
-  "id": 51030392,
-  "title": "Ono-Sendai Model 7",
-  "url": "https://runbeyondreality.com/",
-  "score": 29,
-  "by": "adrianhon",
-  "time": "2026-12-23T23:06:06.000Z"
- },
- {
-  "id": 51031398,
-  "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-  "url": "https://nissestyrelsen.dk/en/index.html",
-  "score": 8,
-  "by": "bryanrasmussen",
-  "time": "2026-12-24T00:50:46.000Z"
- },
- {
-  "id": 51007683,
-  "title": "Deterministic GPU training and inference with integers instead of floats",
-  "url": "https://github.com/dj-haley/nocklayer",
+  "id": 51034426,
+  "title": "Derek Lowe: A Clinical Trial Nightmare",
+  "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
   "score": 18,
-  "by": "sumbry",
-  "time": "2026-12-22T15:01:42.000Z"
+  "by": "400thecat",
+  "time": "2026-12-24T07:18:00.000Z"
  },
  {
   "id": 51031812,
   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
   "url": null,
-  "score": 9,
+  "score": 146,
   "by": "nojs",
   "time": "2026-12-24T01:38:28.000Z"
+ },
+ {
+  "id": 51028780,
+  "title": "Paged Out Issue #10 [pdf]",
+  "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+  "score": 228,
+  "by": "todsacerdoti",
+  "time": "2026-12-23T20:57:30.000Z"
+ },
+ {
+  "id": 51028871,
+  "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+  "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+  "score": 124,
+  "by": "PaulHoule",
+  "time": "2026-12-23T21:04:41.000Z"
+ },
+ {
+  "id": 51007596,
+  "title": "Coloring Call Stacks",
+  "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+  "score": 35,
+  "by": "kammerdiener",
+  "time": "2026-12-22T14:57:21.000Z"
+ },
+ {
+  "id": 51028154,
+  "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+  "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+  "score": 175,
+  "by": "hasheddan",
+  "time": "2026-12-23T20:02:11.000Z"
+ },
+ {
+  "id": 51018338,
+  "title": "Phantom of Heilbronn",
+  "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+  "score": 6,
+  "by": "gradus_ad",
+  "time": "2026-12-23T04:22:38.000Z"
+ },
+ {
+  "id": 51028083,
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "score": 168,
+  "by": "rtam07",
+  "time": "2026-12-23T19:56:25.000Z"
+ },
+ {
+  "id": 51033607,
+  "title": "Did OpenAI just ban Codex from composing music through code?",
+  "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+  "score": 91,
+  "by": "yawnxyz",
+  "time": "2026-12-24T05:23:39.000Z"
  },
  {
   "id": 51029680,
   "title": "The Tragedy of WebRTC",
   "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-  "score": 61,
+  "score": 123,
   "by": "Sean-Der",
   "time": "2026-12-23T22:12:22.000Z"
+ },
+ {
+  "id": 51028661,
+  "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+  "url": "https://hexagonmath.org/2612.06298v1",
+  "score": 110,
+  "by": "csheehan10",
+  "time": "2026-12-23T20:45:35.000Z"
+ },
+ {
+  "id": 51031398,
+  "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+  "url": "https://nissestyrelsen.dk/en/index.html",
+  "score": 35,
+  "by": "bryanrasmussen",
+  "time": "2026-12-24T00:50:46.000Z"
+ },
+ {
+  "id": 51030392,
+  "title": "Ono-Sendai Model 7",
+  "url": "https://runbeyondreality.com/",
+  "score": 65,
+  "by": "adrianhon",
+  "time": "2026-12-23T23:06:06.000Z"
  },
  {
   "id": 51026488,
   "title": "What happened to SkyMall's IP addresses?",
   "url": "https://quin.fyi/posts/skymall.html",
-  "score": 133,
+  "score": 169,
   "by": "todsacerdoti",
   "time": "2026-12-23T17:58:39.000Z"
  },
  {
-  "id": 51028620,
-  "title": "Perplexity for Engineering",
-  "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-  "score": 51,
-  "by": "gmays",
-  "time": "2026-12-23T20:41:53.000Z"
- },
- {
-  "id": 51008110,
-  "title": "Where the joules go in verified code: Rattle's zlib, measured",
-  "url": "https://chakibbelgaid.com/writing/rattle-zlib-energy/",
-  "score": 4,
-  "by": "chakibbelgaid",
-  "time": "2026-12-22T15:28:53.000Z"
- },
- {
-  "id": 51027650,
-  "title": "The Technobenedictine Way",
-  "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-  "score": 76,
-  "by": "magoghm",
-  "time": "2026-12-23T19:21:30.000Z"
- },
- {
-  "id": 51029408,
-  "title": "Ironies of Automation [pdf] (1983)",
-  "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-  "score": 47,
-  "by": "mavelikara",
-  "time": "2026-12-23T21:53:41.000Z"
- },
- {
-  "id": 51019176,
-  "title": "Moonshot Kimi 3.2 Flash",
-  "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-  "score": 484,
-  "by": "ma2kx",
-  "time": "2026-12-23T06:27:34.000Z"
- },
- {
-  "id": 51030561,
-  "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
-  "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-  "score": 12,
-  "by": "ibobev",
-  "time": "2026-12-23T23:22:17.000Z"
- },
- {
-  "id": 51011192,
-  "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-  "url": "https://github.com/manurueda/dardo",
-  "score": 73,
-  "by": "manurueda",
-  "time": "2026-12-22T18:44:32.000Z"
- },
- {
-  "id": 51022963,
-  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-  "url": "https://github.com/erfanzar/inferrex",
-  "score": 309,
-  "by": "erfanzar",
-  "time": "2026-12-23T13:43:24.000Z"
- },
- {
-  "id": 51019482,
-  "title": "Baldur's Gate II",
-  "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-  "score": 341,
-  "by": "doppp",
-  "time": "2026-12-23T07:10:24.000Z"
+  "id": 51010937,
+  "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+  "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+  "score": 28,
+  "by": "dverlaeckt80",
+  "time": "2026-12-22T18:25:40.000Z"
  }
 ]
