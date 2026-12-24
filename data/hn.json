@@ -1,49 +1,169 @@
 [
  {
+  "id": 51036197,
+  "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+  "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+  "score": 1019,
+  "by": "Vinnl",
+  "time": "2026-12-24T11:35:41.000Z"
+ },
+ {
+  "id": 51036170,
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "score": 621,
+  "by": "theanonymousone",
+  "time": "2026-12-24T11:33:09.000Z"
+ },
+ {
+  "id": 51039008,
+  "title": "The Hackintosh Is Back",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "score": 71,
+  "by": "trollied",
+  "time": "2026-12-24T15:42:51.000Z"
+ },
+ {
+  "id": 51036267,
+  "title": "Meta Glasses Banned in the Netherlands",
+  "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+  "score": 513,
+  "by": "dkams",
+  "time": "2026-12-24T11:45:46.000Z"
+ },
+ {
+  "id": 51039205,
+  "title": "Merry Christmas!",
+  "url": null,
+  "score": 59,
+  "by": "Bluestein",
+  "time": "2026-12-24T15:58:26.000Z"
+ },
+ {
+  "id": 51037432,
+  "title": "Loyal Puli 1.5",
+  "url": "https://loyal.ai/puli1.5",
+  "score": 98,
+  "by": "tosh",
+  "time": "2026-12-24T13:33:24.000Z"
+ },
+ {
   "id": 51033885,
   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-  "score": 244,
+  "score": 582,
   "by": "thrtythreeforty",
   "time": "2026-12-24T06:01:58.000Z"
  },
  {
-  "id": 51034665,
-  "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-  "url": "https://martinfowler.com/fragments/2026-12-21.html",
-  "score": 40,
-  "by": "ambre222",
-  "time": "2026-12-24T07:52:25.000Z"
+  "id": 51039208,
+  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+  "url": null,
+  "score": 22,
+  "by": "tabs_and_coffee",
+  "time": "2026-12-24T15:58:39.000Z"
  },
  {
   "id": 51025885,
   "title": "Shellvetica",
   "url": "https://eieio.games/shellvetica/",
-  "score": 1101,
+  "score": 1239,
   "by": "samwho",
   "time": "2026-12-23T17:13:48.000Z"
+ },
+ {
+  "id": 51035653,
+  "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+  "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+  "score": 129,
+  "by": "giuliomagnifico",
+  "time": "2026-12-24T10:20:46.000Z"
+ },
+ {
+  "id": 51034783,
+  "title": "Samsung moves SmartThings API access behind paywall",
+  "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+  "score": 201,
+  "by": "mnkypete",
+  "time": "2026-12-24T08:12:25.000Z"
+ },
+ {
+  "id": 51035998,
+  "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "url": "https://mackgrenfell.com/berlin-wall",
+  "score": 116,
+  "by": "mektrik",
+  "time": "2026-12-24T11:07:04.000Z"
+ },
+ {
+  "id": 51036911,
+  "title": "OpenAI has banned composing music in Codex",
+  "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+  "score": 224,
+  "by": "calebj0seph",
+  "time": "2026-12-24T12:47:51.000Z"
+ },
+ {
+  "id": 51010047,
+  "title": "White-tailed deer glow under UV light, generating photoluminescence",
+  "url": "https://news.uga.edu/glowing-deer/",
+  "score": 11,
+  "by": "giuliomagnifico",
+  "time": "2026-12-22T17:27:32.000Z"
  },
  {
   "id": 50999769,
   "title": "We are entering the software singularity",
   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-  "score": 683,
+  "score": 821,
   "by": "carnevalem",
   "time": "2026-12-22T00:22:44.000Z"
+ },
+ {
+  "id": 51022509,
+  "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+  "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+  "score": 21,
+  "by": "bryanrasmussen",
+  "time": "2026-12-23T13:03:36.000Z"
+ },
+ {
+  "id": 51037202,
+  "title": "Show HN: BUSE – Block Devices in Userspace",
+  "url": "https://github.com/guilt/buse",
+  "score": 27,
+  "by": "vkaku",
+  "time": "2026-12-24T13:12:45.000Z"
+ },
+ {
+  "id": 51037898,
+  "title": "Rust 1.101.0",
+  "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+  "score": 91,
+  "by": "torutofu",
+  "time": "2026-12-24T14:10:34.000Z"
  },
  {
   "id": 51010247,
   "title": "The PalmPilot was a software wonderland–no app store required",
   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-  "score": 139,
+  "score": 250,
   "by": "rbanffy",
   "time": "2026-12-22T17:40:08.000Z"
+ },
+ {
+  "id": 51016958,
+  "title": "Community Sans: an average of crowdsourced handwriting",
+  "url": "https://communitysans.com/",
+  "score": 52,
+  "by": "LorenDB",
+  "time": "2026-12-23T01:25:21.000Z"
  },
  {
   "id": 51011477,
   "title": "New Inkling Interaction Model",
   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-  "score": 55,
+  "score": 157,
   "by": "maxall4",
   "time": "2026-12-22T19:03:56.000Z"
  },
@@ -51,25 +171,25 @@
   "id": 51030851,
   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
   "url": "https://devin.ai/blog/neon-vs-opus",
-  "score": 321,
+  "score": 455,
   "by": "gmays",
   "time": "2026-12-23T23:51:07.000Z"
  },
  {
-  "id": 51014394,
-  "title": "Ugly (But Fast) Dot Product",
-  "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-  "score": 30,
-  "by": "goshtasb",
-  "time": "2026-12-22T21:57:43.000Z"
+  "id": 51036536,
+  "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+  "url": "https://mafrance.app/jugementOVMF.pdf",
+  "score": 28,
+  "by": "7moritz7",
+  "time": "2026-12-24T12:13:57.000Z"
  },
  {
-  "id": 51030873,
-  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-  "score": 451,
-  "by": "seizethecheese",
-  "time": "2026-12-23T23:53:32.000Z"
+  "id": 51036098,
+  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+  "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+  "score": 278,
+  "by": "jacquesm",
+  "time": "2026-12-24T11:23:22.000Z"
  },
  {
   "id": 51034329,
@@ -80,163 +200,43 @@
   "time": "2026-12-24T07:01:01.000Z"
  },
  {
+  "id": 51022204,
+  "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+  "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "score": 136,
+  "by": "ColinWright",
+  "time": "2026-12-23T12:35:09.000Z"
+ },
+ {
+  "id": 51036136,
+  "title": "Sale of Meta glasses banned in the Netherlands",
+  "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+  "score": 200,
+  "by": "jeroenhd",
+  "time": "2026-12-24T11:28:35.000Z"
+ },
+ {
   "id": 51026332,
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-  "score": 433,
+  "score": 474,
   "by": "hubraumhugo",
   "time": "2026-12-23T17:46:50.000Z"
  },
  {
-  "id": 51016384,
-  "title": "ChromaType: Syntax Highlighting Baked into the Font",
-  "url": "https://paulirish.github.io/chromatype/",
-  "score": 52,
-  "by": "paulirish",
-  "time": "2026-12-23T00:25:44.000Z"
+  "id": 51014394,
+  "title": "Ugly (But Fast) Dot Product",
+  "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+  "score": 95,
+  "by": "goshtasb",
+  "time": "2026-12-22T21:57:43.000Z"
  },
  {
-  "id": 51032133,
-  "title": "A sonnet for another machine",
-  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-  "score": 366,
-  "by": "frabjoused",
-  "time": "2026-12-24T02:13:48.000Z"
- },
- {
-  "id": 51029028,
-  "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-  "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-  "score": 205,
-  "by": "pavel_lishin",
-  "time": "2026-12-23T21:18:15.000Z"
- },
- {
-  "id": 51025260,
-  "title": "Beating optimized CUDA with ordinary Rust",
-  "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-  "score": 360,
-  "by": "solaarphunk",
-  "time": "2026-12-23T16:29:20.000Z"
- },
- {
-  "id": 51034426,
-  "title": "Derek Lowe: A Clinical Trial Nightmare",
-  "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-  "score": 18,
-  "by": "400thecat",
-  "time": "2026-12-24T07:18:00.000Z"
- },
- {
-  "id": 51031812,
-  "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-  "url": null,
-  "score": 146,
-  "by": "nojs",
-  "time": "2026-12-24T01:38:28.000Z"
- },
- {
-  "id": 51028780,
-  "title": "Paged Out Issue #10 [pdf]",
-  "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-  "score": 228,
-  "by": "todsacerdoti",
-  "time": "2026-12-23T20:57:30.000Z"
- },
- {
-  "id": 51028871,
-  "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-  "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-  "score": 124,
-  "by": "PaulHoule",
-  "time": "2026-12-23T21:04:41.000Z"
- },
- {
-  "id": 51007596,
-  "title": "Coloring Call Stacks",
-  "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
-  "score": 35,
-  "by": "kammerdiener",
-  "time": "2026-12-22T14:57:21.000Z"
- },
- {
-  "id": 51028154,
-  "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-  "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-  "score": 175,
-  "by": "hasheddan",
-  "time": "2026-12-23T20:02:11.000Z"
- },
- {
-  "id": 51018338,
-  "title": "Phantom of Heilbronn",
-  "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
-  "score": 6,
-  "by": "gradus_ad",
-  "time": "2026-12-23T04:22:38.000Z"
- },
- {
-  "id": 51028083,
-  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-  "score": 168,
-  "by": "rtam07",
-  "time": "2026-12-23T19:56:25.000Z"
- },
- {
-  "id": 51033607,
-  "title": "Did OpenAI just ban Codex from composing music through code?",
-  "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-  "score": 91,
-  "by": "yawnxyz",
-  "time": "2026-12-24T05:23:39.000Z"
- },
- {
-  "id": 51029680,
-  "title": "The Tragedy of WebRTC",
-  "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-  "score": 123,
-  "by": "Sean-Der",
-  "time": "2026-12-23T22:12:22.000Z"
- },
- {
-  "id": 51028661,
-  "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-  "url": "https://hexagonmath.org/2612.06298v1",
-  "score": 110,
-  "by": "csheehan10",
-  "time": "2026-12-23T20:45:35.000Z"
- },
- {
-  "id": 51031398,
-  "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-  "url": "https://nissestyrelsen.dk/en/index.html",
-  "score": 35,
-  "by": "bryanrasmussen",
-  "time": "2026-12-24T00:50:46.000Z"
- },
- {
-  "id": 51030392,
-  "title": "Ono-Sendai Model 7",
-  "url": "https://runbeyondreality.com/",
-  "score": 65,
-  "by": "adrianhon",
-  "time": "2026-12-23T23:06:06.000Z"
- },
- {
-  "id": 51026488,
-  "title": "What happened to SkyMall's IP addresses?",
-  "url": "https://quin.fyi/posts/skymall.html",
-  "score": 169,
-  "by": "todsacerdoti",
-  "time": "2026-12-23T17:58:39.000Z"
- },
- {
-  "id": 51010937,
-  "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
-  "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-  "score": 28,
-  "by": "dverlaeckt80",
-  "time": "2026-12-22T18:25:40.000Z"
+  "id": 51030873,
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "score": 579,
+  "by": "seizethecheese",
+  "time": "2026-12-23T23:53:32.000Z"
  }
 ]
