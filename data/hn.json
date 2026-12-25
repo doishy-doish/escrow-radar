@@ -1,242 +1,242 @@
 [
  {
-  "id": 51049398,
-  "title": "The Grug Brained Developer",
-  "url": "https://grugbrain.dev/",
-  "score": 231,
-  "by": "tosh",
-  "time": "2026-12-25T13:35:44.000Z"
+  "id": 51052051,
+  "title": "Freenet 1.0",
+  "url": "https://freenet.org/about/news/freenet-1-0/",
+  "score": 275,
+  "by": "theanonymousone",
+  "time": "2026-12-25T18:01:56.000Z"
+ },
+ {
+  "id": 51053272,
+  "title": "I Built a Ruby Compiler",
+  "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "score": 19,
+  "by": "azhenley",
+  "time": "2026-12-25T20:05:39.000Z"
+ },
+ {
+  "id": 51050669,
+  "title": "Inference Cooperative",
+  "url": "https://docs.inference.coop/",
+  "score": 199,
+  "by": "ntnsndr",
+  "time": "2026-12-25T15:49:54.000Z"
  },
  {
   "id": 51050196,
   "title": "Found a backdoor on my NixOS laptop",
   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-  "score": 54,
+  "score": 426,
   "by": "aendruk",
   "time": "2026-12-25T14:59:10.000Z"
  },
  {
-  "id": 51049178,
-  "title": "Ruby 4.1.0 Released",
-  "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-  "score": 117,
-  "by": "pmdr",
-  "time": "2026-12-25T13:10:21.000Z"
+  "id": 51052363,
+  "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+  "score": 25,
+  "by": "tosh",
+  "time": "2026-12-25T18:32:19.000Z"
  },
  {
-  "id": 51048325,
-  "title": "KFC Japan breach exposes up to 17.45M app accounts",
-  "url": "https://japan.kfc.co.jp/news_release/8208",
-  "score": 111,
-  "by": "frostbyte64",
-  "time": "2026-12-25T11:12:12.000Z"
+  "id": 51052301,
+  "title": "Challenging projects every programmer should try (2019)",
+  "url": "https://austinhenley.com/blog/challengingprojects.html",
+  "score": 52,
+  "by": "azhenley",
+  "time": "2026-12-25T18:26:27.000Z"
  },
  {
-  "id": 51048937,
-  "title": "Opus disagreed with my decisions changed my project and lied about it",
-  "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-  "score": 359,
-  "by": "kyzo",
-  "time": "2026-12-25T12:45:18.000Z"
+  "id": 51049398,
+  "title": "The Grug Brained Developer (2022)",
+  "url": "https://grugbrain.dev/",
+  "score": 497,
+  "by": "tosh",
+  "time": "2026-12-25T13:35:44.000Z"
  },
  {
-  "id": 51027595,
-  "title": "Open-source AI backers are organizing for a Washington fight",
-  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-  "score": 1788,
-  "by": "jorispeeters",
-  "time": "2026-12-23T19:17:45.000Z"
+  "id": 51050528,
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": null,
+  "score": 197,
+  "by": "dmitriisn",
+  "time": "2026-12-25T15:34:21.000Z"
  },
  {
-  "id": 51049653,
-  "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-  "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-  "score": 11,
-  "by": "drchiu",
-  "time": "2026-12-25T14:00:12.000Z"
+  "id": 51051890,
+  "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+  "url": "https://github.com/italianconcerto/roguelm",
+  "score": 27,
+  "by": "johnnysilicio",
+  "time": "2026-12-25T17:48:18.000Z"
  },
  {
-  "id": 50991550,
-  "title": "Getting Started with Open Models",
-  "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-  "score": 1290,
-  "by": "abalashov",
-  "time": "2026-12-21T14:59:51.000Z"
+  "id": 51052017,
+  "title": "What makes a quantum programming language?",
+  "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+  "score": 21,
+  "by": "todsacerdoti",
+  "time": "2026-12-25T17:59:16.000Z"
  },
  {
-  "id": 51046440,
-  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-  "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-  "score": 1123,
-  "by": "pr337h4m",
-  "time": "2026-12-25T05:34:38.000Z"
+  "id": 51052794,
+  "title": "Jev 1.16",
+  "url": "https://typesafe.ai/blog/jev-1-16",
+  "score": 70,
+  "by": "solatic",
+  "time": "2026-12-25T19:15:02.000Z"
+ },
+ {
+  "id": 51051252,
+  "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+  "url": "https://rejigged.app/",
+  "score": 42,
+  "by": "watersb1323",
+  "time": "2026-12-25T16:49:28.000Z"
+ },
+ {
+  "id": 51053188,
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "score": 52,
+  "by": "enraged_camel",
+  "time": "2026-12-25T19:58:31.000Z"
+ },
+ {
+  "id": 51053113,
+  "title": "Hy4.1 Flash",
+  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "score": 24,
+  "by": "tosh",
+  "time": "2026-12-25T19:50:33.000Z"
+ },
+ {
+  "id": 51049698,
+  "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+  "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+  "score": 84,
+  "by": "vegetable",
+  "time": "2026-12-25T14:05:26.000Z"
+ },
+ {
+  "id": 51051727,
+  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+  "score": 16,
+  "by": "saikatsg",
+  "time": "2026-12-25T17:35:19.000Z"
+ },
+ {
+  "id": 51050983,
+  "title": "Ask HN: Christmas HN Edition?",
+  "url": null,
+  "score": 107,
+  "by": "hmokiguess",
+  "time": "2026-12-25T16:21:43.000Z"
  },
  {
   "id": 51049880,
   "title": "Coinbase Hack – $80M+ Stolen",
   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-  "score": 42,
+  "score": 234,
   "by": "frostbyte64",
   "time": "2026-12-25T14:24:43.000Z"
+ },
+ {
+  "id": 51051388,
+  "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+  "url": "https://microsprite.com/",
+  "score": 35,
+  "by": "mighil",
+  "time": "2026-12-25T17:03:56.000Z"
+ },
+ {
+  "id": 51050386,
+  "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+  "url": null,
+  "score": 80,
+  "by": "fandorin",
+  "time": "2026-12-25T15:19:36.000Z"
+ },
+ {
+  "id": 51046440,
+  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+  "score": 1373,
+  "by": "pr337h4m",
+  "time": "2026-12-25T05:34:38.000Z"
+ },
+ {
+  "id": 51052117,
+  "title": "LiveWhere: What is it like to live there?",
+  "url": "https://livewhere.ilias.in/",
+  "score": 14,
+  "by": "theanonymousone",
+  "time": "2026-12-25T18:06:58.000Z"
+ },
+ {
+  "id": 51048325,
+  "title": "KFC Japan breach exposes up to 17.45M app accounts",
+  "url": "https://japan.kfc.co.jp/news_release/8208",
+  "score": 221,
+  "by": "frostbyte64",
+  "time": "2026-12-25T11:12:12.000Z"
+ },
+ {
+  "id": 51027595,
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "score": 1885,
+  "by": "jorispeeters",
+  "time": "2026-12-23T19:17:45.000Z"
  },
  {
   "id": 51048999,
   "title": "France suspends online fine payments after ANSSI confirms compromise",
   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-  "score": 19,
+  "score": 143,
   "by": "Michael_Kantor",
   "time": "2026-12-25T12:52:34.000Z"
- },
- {
-  "id": 51041924,
-  "title": "Backdoor in upstream anacron since Dec 2025",
-  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-  "score": 644,
-  "by": "amlweems",
-  "time": "2026-12-24T19:48:05.000Z"
- },
- {
-  "id": 51049676,
-  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-  "url": "https://github.com/cl3m/swift-native",
-  "score": 18,
-  "by": "cl3m",
-  "time": "2026-12-25T14:02:29.000Z"
- },
- {
-  "id": 51045612,
-  "title": "What's New in Ruby 4.1",
-  "url": "https://nithinbekal.com/posts/ruby-4-1/",
-  "score": 234,
-  "by": "nithinbekal",
-  "time": "2026-12-25T02:58:54.000Z"
- },
- {
-  "id": 51048870,
-  "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-  "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-  "score": 36,
-  "by": "YeGoblynQueenne",
-  "time": "2026-12-25T12:36:02.000Z"
- },
- {
-  "id": 51048822,
-  "title": "How Perplexity made sessions faster",
-  "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-  "score": 20,
-  "by": "frostbyte7",
-  "time": "2026-12-25T12:30:48.000Z"
- },
- {
-  "id": 51039205,
-  "title": "Tell HN: Merry Christmas",
-  "url": null,
-  "score": 1543,
-  "by": "Bluestein",
-  "time": "2026-12-24T15:58:26.000Z"
- },
- {
-  "id": 51043148,
-  "title": "A full 0-click AirDrop chain from a TLS bug",
-  "url": "https://calif.io/research/airdrop",
-  "score": 390,
-  "by": "tech234a",
-  "time": "2026-12-24T21:42:31.000Z"
- },
- {
-  "id": 51036098,
-  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-  "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-  "score": 933,
-  "by": "jacquesm",
-  "time": "2026-12-24T11:23:22.000Z"
  },
  {
   "id": 51045657,
   "title": "Anacron was backdoored, what now",
   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-  "score": 159,
+  "score": 243,
   "by": "todsacerdoti",
   "time": "2026-12-25T03:05:17.000Z"
  },
  {
-  "id": 51039008,
-  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-  "score": 528,
-  "by": "trollied",
-  "time": "2026-12-24T15:42:51.000Z"
- },
- {
-  "id": 51048950,
-  "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-  "url": null,
-  "score": 26,
-  "by": "wg0",
-  "time": "2026-12-25T12:47:03.000Z"
- },
- {
-  "id": 51046929,
-  "title": "CollectWise (YC F24) Is Hiring",
-  "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-  "score": 1,
-  "by": "OBrien_1107",
-  "time": "2026-12-25T07:01:20.000Z"
- },
- {
-  "id": 51045551,
-  "title": "Zerotier Data Security Incident",
-  "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-  "score": 158,
-  "by": "deepspace",
-  "time": "2026-12-25T02:49:27.000Z"
+  "id": 51053047,
+  "title": "Dune: The Worm Turns",
+  "url": "https://www.oreilly.com/tim/herbert/ch07.html",
+  "score": 10,
+  "by": "brandonb",
+  "time": "2026-12-25T19:43:09.000Z"
  },
  {
   "id": 51025885,
   "title": "Shellvetica",
   "url": "https://eieio.games/shellvetica/",
-  "score": 1420,
+  "score": 1440,
   "by": "samwho",
   "time": "2026-12-23T17:13:48.000Z"
  },
  {
-  "id": 51046539,
-  "title": "Evenlab, a new color space",
-  "url": "https://meetevenlab.vercel.app/",
-  "score": 89,
-  "by": "hn-aarvin",
-  "time": "2026-12-25T05:54:30.000Z"
+  "id": 51049676,
+  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+  "url": "https://github.com/cl3m/swift-native",
+  "score": 38,
+  "by": "cl3m",
+  "time": "2026-12-25T14:02:29.000Z"
  },
  {
-  "id": 51030842,
-  "title": "The hard problem of consciousness doesn't correlate with anything",
-  "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-  "score": 303,
-  "by": "paulpauper",
-  "time": "2026-12-23T23:50:16.000Z"
- },
- {
-  "id": 51048483,
-  "title": "Trying Nuance Audio's Glasses",
-  "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
-  "score": 12,
-  "by": "edent",
-  "time": "2026-12-25T11:39:20.000Z"
- },
- {
-  "id": 51040075,
-  "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-  "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-  "score": 280,
-  "by": "Jimmc414",
-  "time": "2026-12-24T17:05:01.000Z"
- },
- {
-  "id": 51032936,
-  "title": "The IBM mainframe: How it runs and why it survives (2023)",
-  "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-  "score": 215,
-  "by": "abixb",
-  "time": "2026-12-24T03:58:11.000Z"
+  "id": 51048937,
+  "title": "Opus disagreed with my decisions changed my project and lied about it",
+  "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+  "score": 764,
+  "by": "kyzo",
+  "time": "2026-12-25T12:45:18.000Z"
  }
 ]
