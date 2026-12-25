@@ -1,59 +1,179 @@
 [
  {
+  "id": 51049398,
+  "title": "The Grug Brained Developer",
+  "url": "https://grugbrain.dev/",
+  "score": 231,
+  "by": "tosh",
+  "time": "2026-12-25T13:35:44.000Z"
+ },
+ {
+  "id": 51050196,
+  "title": "Found a backdoor on my NixOS laptop",
+  "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "score": 54,
+  "by": "aendruk",
+  "time": "2026-12-25T14:59:10.000Z"
+ },
+ {
+  "id": 51049178,
+  "title": "Ruby 4.1.0 Released",
+  "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+  "score": 117,
+  "by": "pmdr",
+  "time": "2026-12-25T13:10:21.000Z"
+ },
+ {
+  "id": 51048325,
+  "title": "KFC Japan breach exposes up to 17.45M app accounts",
+  "url": "https://japan.kfc.co.jp/news_release/8208",
+  "score": 111,
+  "by": "frostbyte64",
+  "time": "2026-12-25T11:12:12.000Z"
+ },
+ {
+  "id": 51048937,
+  "title": "Opus disagreed with my decisions changed my project and lied about it",
+  "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+  "score": 359,
+  "by": "kyzo",
+  "time": "2026-12-25T12:45:18.000Z"
+ },
+ {
   "id": 51027595,
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-  "score": 1448,
+  "score": 1788,
   "by": "jorispeeters",
   "time": "2026-12-23T19:17:45.000Z"
  },
  {
-  "id": 51046440,
-  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-  "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-  "score": 311,
-  "by": "pr337h4m",
-  "time": "2026-12-25T05:34:38.000Z"
- },
- {
-  "id": 51045612,
-  "title": "What's New in Ruby 4.1",
-  "url": "https://nithinbekal.com/posts/ruby-4-1/",
-  "score": 121,
-  "by": "nithinbekal",
-  "time": "2026-12-25T02:58:54.000Z"
+  "id": 51049653,
+  "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+  "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+  "score": 11,
+  "by": "drchiu",
+  "time": "2026-12-25T14:00:12.000Z"
  },
  {
   "id": 50991550,
   "title": "Getting Started with Open Models",
   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-  "score": 966,
+  "score": 1290,
   "by": "abalashov",
   "time": "2026-12-21T14:59:51.000Z"
+ },
+ {
+  "id": 51046440,
+  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+  "score": 1123,
+  "by": "pr337h4m",
+  "time": "2026-12-25T05:34:38.000Z"
+ },
+ {
+  "id": 51049880,
+  "title": "Coinbase Hack – $80M+ Stolen",
+  "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+  "score": 42,
+  "by": "frostbyte64",
+  "time": "2026-12-25T14:24:43.000Z"
+ },
+ {
+  "id": 51048999,
+  "title": "France suspends online fine payments after ANSSI confirms compromise",
+  "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+  "score": 19,
+  "by": "Michael_Kantor",
+  "time": "2026-12-25T12:52:34.000Z"
  },
  {
   "id": 51041924,
   "title": "Backdoor in upstream anacron since Dec 2025",
   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-  "score": 495,
+  "score": 644,
   "by": "amlweems",
   "time": "2026-12-24T19:48:05.000Z"
  },
  {
-  "id": 51045551,
-  "title": "Zerotier Data Security Incident",
-  "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-  "score": 90,
-  "by": "deepspace",
-  "time": "2026-12-25T02:49:27.000Z"
+  "id": 51049676,
+  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+  "url": "https://github.com/cl3m/swift-native",
+  "score": 18,
+  "by": "cl3m",
+  "time": "2026-12-25T14:02:29.000Z"
+ },
+ {
+  "id": 51045612,
+  "title": "What's New in Ruby 4.1",
+  "url": "https://nithinbekal.com/posts/ruby-4-1/",
+  "score": 234,
+  "by": "nithinbekal",
+  "time": "2026-12-25T02:58:54.000Z"
+ },
+ {
+  "id": 51048870,
+  "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+  "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+  "score": 36,
+  "by": "YeGoblynQueenne",
+  "time": "2026-12-25T12:36:02.000Z"
+ },
+ {
+  "id": 51048822,
+  "title": "How Perplexity made sessions faster",
+  "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+  "score": 20,
+  "by": "frostbyte7",
+  "time": "2026-12-25T12:30:48.000Z"
+ },
+ {
+  "id": 51039205,
+  "title": "Tell HN: Merry Christmas",
+  "url": null,
+  "score": 1543,
+  "by": "Bluestein",
+  "time": "2026-12-24T15:58:26.000Z"
  },
  {
   "id": 51043148,
   "title": "A full 0-click AirDrop chain from a TLS bug",
   "url": "https://calif.io/research/airdrop",
-  "score": 268,
+  "score": 390,
   "by": "tech234a",
   "time": "2026-12-24T21:42:31.000Z"
+ },
+ {
+  "id": 51036098,
+  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+  "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+  "score": 933,
+  "by": "jacquesm",
+  "time": "2026-12-24T11:23:22.000Z"
+ },
+ {
+  "id": 51045657,
+  "title": "Anacron was backdoored, what now",
+  "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+  "score": 159,
+  "by": "todsacerdoti",
+  "time": "2026-12-25T03:05:17.000Z"
+ },
+ {
+  "id": 51039008,
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "score": 528,
+  "by": "trollied",
+  "time": "2026-12-24T15:42:51.000Z"
+ },
+ {
+  "id": 51048950,
+  "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+  "url": null,
+  "score": 26,
+  "by": "wg0",
+  "time": "2026-12-25T12:47:03.000Z"
  },
  {
   "id": 51046929,
@@ -64,50 +184,26 @@
   "time": "2026-12-25T07:01:20.000Z"
  },
  {
-  "id": 51039205,
-  "title": "Tell HN: Merry Christmas",
-  "url": null,
-  "score": 1229,
-  "by": "Bluestein",
-  "time": "2026-12-24T15:58:26.000Z"
+  "id": 51045551,
+  "title": "Zerotier Data Security Incident",
+  "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "score": 158,
+  "by": "deepspace",
+  "time": "2026-12-25T02:49:27.000Z"
  },
  {
-  "id": 51039008,
-  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-  "score": 487,
-  "by": "trollied",
-  "time": "2026-12-24T15:42:51.000Z"
- },
- {
-  "id": 51036098,
-  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-  "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-  "score": 791,
-  "by": "jacquesm",
-  "time": "2026-12-24T11:23:22.000Z"
- },
- {
-  "id": 51045657,
-  "title": "Anacron was backdoored, what now",
-  "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-  "score": 31,
-  "by": "todsacerdoti",
-  "time": "2026-12-25T03:05:17.000Z"
- },
- {
-  "id": 51046821,
-  "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-  "url": "https://regolith-desktop.com/",
-  "score": 8,
-  "by": "kermatt",
-  "time": "2026-12-25T06:44:12.000Z"
+  "id": 51025885,
+  "title": "Shellvetica",
+  "url": "https://eieio.games/shellvetica/",
+  "score": 1420,
+  "by": "samwho",
+  "time": "2026-12-23T17:13:48.000Z"
  },
  {
   "id": 51046539,
   "title": "Evenlab, a new color space",
   "url": "https://meetevenlab.vercel.app/",
-  "score": 14,
+  "score": 89,
   "by": "hn-aarvin",
   "time": "2026-12-25T05:54:30.000Z"
  },
@@ -115,128 +211,32 @@
   "id": 51030842,
   "title": "The hard problem of consciousness doesn't correlate with anything",
   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-  "score": 250,
+  "score": 303,
   "by": "paulpauper",
   "time": "2026-12-23T23:50:16.000Z"
  },
  {
-  "id": 51025885,
-  "title": "Shellvetica",
-  "url": "https://eieio.games/shellvetica/",
-  "score": 1376,
-  "by": "samwho",
-  "time": "2026-12-23T17:13:48.000Z"
+  "id": 51048483,
+  "title": "Trying Nuance Audio's Glasses",
+  "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+  "score": 12,
+  "by": "edent",
+  "time": "2026-12-25T11:39:20.000Z"
  },
  {
   "id": 51040075,
   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-  "score": 247,
+  "score": 280,
   "by": "Jimmc414",
   "time": "2026-12-24T17:05:01.000Z"
- },
- {
-  "id": 51028723,
-  "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-  "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-  "score": 172,
-  "by": "toomuchtodo",
-  "time": "2026-12-23T20:50:59.000Z"
- },
- {
-  "id": 51042528,
-  "title": "Roc is sans-io",
-  "url": "https://arjunbajaj.com/roc-is-sans-io/",
-  "score": 127,
-  "by": "arjunbajaj",
-  "time": "2026-12-24T20:40:16.000Z"
- },
- {
-  "id": 51028540,
-  "title": "Show HN: Say Sans – see how English sounds",
-  "url": "https://adam.am/saysans/",
-  "score": 216,
-  "by": "adammiribyan",
-  "time": "2026-12-23T20:34:29.000Z"
  },
  {
   "id": 51032936,
   "title": "The IBM mainframe: How it runs and why it survives (2023)",
   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-  "score": 165,
+  "score": 215,
   "by": "abixb",
   "time": "2026-12-24T03:58:11.000Z"
- },
- {
-  "id": 51035762,
-  "title": "I built a live commentator for my kids' table hockey game",
-  "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-  "score": 151,
-  "by": "Brajeshwar",
-  "time": "2026-12-24T10:33:33.000Z"
- },
- {
-  "id": 51023662,
-  "title": "I spent three months investigating Pangram's false positives",
-  "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-  "score": 147,
-  "by": "ravenical",
-  "time": "2026-12-23T14:39:11.000Z"
- },
- {
-  "id": 51046210,
-  "title": "Windows 3.1 source code from OS/2 leaked",
-  "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-  "score": 48,
-  "by": "khangaroo",
-  "time": "2026-12-25T04:43:34.000Z"
- },
- {
-  "id": 51041097,
-  "title": "An Ode to Header Files (2025)",
-  "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-  "score": 123,
-  "by": "faresahmed",
-  "time": "2026-12-24T18:33:57.000Z"
- },
- {
-  "id": 51021064,
-  "title": "Cutting files is a broken abstraction",
-  "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-  "score": 79,
-  "by": "ankitg12",
-  "time": "2026-12-23T10:29:11.000Z"
- },
- {
-  "id": 51045685,
-  "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-  "url": "https://github.com/Ionavel/WPSplinter-askey",
-  "score": 23,
-  "by": "Ionavel",
-  "time": "2026-12-25T03:09:24.000Z"
- },
- {
-  "id": 51036170,
-  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-  "score": 1180,
-  "by": "theanonymousone",
-  "time": "2026-12-24T11:33:09.000Z"
- },
- {
-  "id": 51035998,
-  "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-  "url": "https://mackgrenfell.com/berlin-wall",
-  "score": 257,
-  "by": "mektrik",
-  "time": "2026-12-24T11:07:04.000Z"
- },
- {
-  "id": 51044928,
-  "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-  "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-  "score": 64,
-  "by": "hn_acker",
-  "time": "2026-12-25T01:04:56.000Z"
  }
 ]
