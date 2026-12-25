@@ -3,15 +3,31 @@
   "id": 51027595,
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-  "score": 968,
+  "score": 1448,
   "by": "jorispeeters",
   "time": "2026-12-23T19:17:45.000Z"
+ },
+ {
+  "id": 51046440,
+  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+  "score": 311,
+  "by": "pr337h4m",
+  "time": "2026-12-25T05:34:38.000Z"
+ },
+ {
+  "id": 51045612,
+  "title": "What's New in Ruby 4.1",
+  "url": "https://nithinbekal.com/posts/ruby-4-1/",
+  "score": 121,
+  "by": "nithinbekal",
+  "time": "2026-12-25T02:58:54.000Z"
  },
  {
   "id": 50991550,
   "title": "Getting Started with Open Models",
   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-  "score": 669,
+  "score": 966,
   "by": "abalashov",
   "time": "2026-12-21T14:59:51.000Z"
  },
@@ -19,23 +35,47 @@
   "id": 51041924,
   "title": "Backdoor in upstream anacron since Dec 2025",
   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-  "score": 293,
+  "score": 495,
   "by": "amlweems",
   "time": "2026-12-24T19:48:05.000Z"
+ },
+ {
+  "id": 51045551,
+  "title": "Zerotier Data Security Incident",
+  "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "score": 90,
+  "by": "deepspace",
+  "time": "2026-12-25T02:49:27.000Z"
  },
  {
   "id": 51043148,
   "title": "A full 0-click AirDrop chain from a TLS bug",
   "url": "https://calif.io/research/airdrop",
-  "score": 123,
+  "score": 268,
   "by": "tech234a",
   "time": "2026-12-24T21:42:31.000Z"
+ },
+ {
+  "id": 51046929,
+  "title": "CollectWise (YC F24) Is Hiring",
+  "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+  "score": 1,
+  "by": "OBrien_1107",
+  "time": "2026-12-25T07:01:20.000Z"
+ },
+ {
+  "id": 51039205,
+  "title": "Tell HN: Merry Christmas",
+  "url": null,
+  "score": 1229,
+  "by": "Bluestein",
+  "time": "2026-12-24T15:58:26.000Z"
  },
  {
   "id": 51039008,
   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-  "score": 406,
+  "score": 487,
   "by": "trollied",
   "time": "2026-12-24T15:42:51.000Z"
  },
@@ -43,200 +83,160 @@
   "id": 51036098,
   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-  "score": 668,
+  "score": 791,
   "by": "jacquesm",
   "time": "2026-12-24T11:23:22.000Z"
+ },
+ {
+  "id": 51045657,
+  "title": "Anacron was backdoored, what now",
+  "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+  "score": 31,
+  "by": "todsacerdoti",
+  "time": "2026-12-25T03:05:17.000Z"
+ },
+ {
+  "id": 51046821,
+  "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+  "url": "https://regolith-desktop.com/",
+  "score": 8,
+  "by": "kermatt",
+  "time": "2026-12-25T06:44:12.000Z"
+ },
+ {
+  "id": 51046539,
+  "title": "Evenlab, a new color space",
+  "url": "https://meetevenlab.vercel.app/",
+  "score": 14,
+  "by": "hn-aarvin",
+  "time": "2026-12-25T05:54:30.000Z"
  },
  {
   "id": 51030842,
   "title": "The hard problem of consciousness doesn't correlate with anything",
   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-  "score": 171,
+  "score": 250,
   "by": "paulpauper",
   "time": "2026-12-23T23:50:16.000Z"
- },
- {
-  "id": 51040075,
-  "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-  "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-  "score": 189,
-  "by": "Jimmc414",
-  "time": "2026-12-24T17:05:01.000Z"
- },
- {
-  "id": 51042528,
-  "title": "Roc is sans-io",
-  "url": "https://arjunbajaj.com/roc-is-sans-io/",
-  "score": 82,
-  "by": "arjunbajaj",
-  "time": "2026-12-24T20:40:16.000Z"
- },
- {
-  "id": 51043687,
-  "title": "Ombrine – a web browser written from scratch in Go",
-  "url": "https://github.com/ombrine/ombrine",
-  "score": 48,
-  "by": "cde",
-  "time": "2026-12-24T22:37:23.000Z"
- },
- {
-  "id": 51028540,
-  "title": "Show HN: Say Sans – see how English sounds",
-  "url": "https://adam.am/saysans/",
-  "score": 157,
-  "by": "adammiribyan",
-  "time": "2026-12-23T20:34:29.000Z"
- },
- {
-  "id": 51041097,
-  "title": "An Ode to Header Files",
-  "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-  "score": 107,
-  "by": "faresahmed",
-  "time": "2026-12-24T18:33:57.000Z"
- },
- {
-  "id": 51028723,
-  "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-  "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-  "score": 118,
-  "by": "toomuchtodo",
-  "time": "2026-12-23T20:50:59.000Z"
  },
  {
   "id": 51025885,
   "title": "Shellvetica",
   "url": "https://eieio.games/shellvetica/",
-  "score": 1340,
+  "score": 1376,
   "by": "samwho",
   "time": "2026-12-23T17:13:48.000Z"
+ },
+ {
+  "id": 51040075,
+  "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+  "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+  "score": 247,
+  "by": "Jimmc414",
+  "time": "2026-12-24T17:05:01.000Z"
+ },
+ {
+  "id": 51028723,
+  "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+  "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+  "score": 172,
+  "by": "toomuchtodo",
+  "time": "2026-12-23T20:50:59.000Z"
+ },
+ {
+  "id": 51042528,
+  "title": "Roc is sans-io",
+  "url": "https://arjunbajaj.com/roc-is-sans-io/",
+  "score": 127,
+  "by": "arjunbajaj",
+  "time": "2026-12-24T20:40:16.000Z"
+ },
+ {
+  "id": 51028540,
+  "title": "Show HN: Say Sans – see how English sounds",
+  "url": "https://adam.am/saysans/",
+  "score": 216,
+  "by": "adammiribyan",
+  "time": "2026-12-23T20:34:29.000Z"
  },
  {
   "id": 51032936,
   "title": "The IBM mainframe: How it runs and why it survives (2023)",
   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-  "score": 119,
+  "score": 165,
   "by": "abixb",
   "time": "2026-12-24T03:58:11.000Z"
- },
- {
-  "id": 51023662,
-  "title": "I spent three months investigating Pangram's false positives",
-  "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-  "score": 78,
-  "by": "ravenical",
-  "time": "2026-12-23T14:39:11.000Z"
- },
- {
-  "id": 51021064,
-  "title": "Cutting files is a broken abstraction",
-  "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-  "score": 44,
-  "by": "ankitg12",
-  "time": "2026-12-23T10:29:11.000Z"
- },
- {
-  "id": 51034656,
-  "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-  "url": "https://wikimile.com/",
-  "score": 48,
-  "by": "eric_khun",
-  "time": "2026-12-24T07:51:17.000Z"
  },
  {
   "id": 51035762,
   "title": "I built a live commentator for my kids' table hockey game",
   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-  "score": 94,
+  "score": 151,
   "by": "Brajeshwar",
   "time": "2026-12-24T10:33:33.000Z"
  },
  {
-  "id": 51043296,
-  "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-  "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-  "score": 137,
-  "by": "DeepLogin",
-  "time": "2026-12-24T21:58:46.000Z"
+  "id": 51023662,
+  "title": "I spent three months investigating Pangram's false positives",
+  "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "score": 147,
+  "by": "ravenical",
+  "time": "2026-12-23T14:39:11.000Z"
  },
  {
-  "id": 51044577,
-  "title": "Tell HN: Merry Christmas",
-  "url": null,
-  "score": 13,
-  "by": "sarreph",
-  "time": "2026-12-25T00:18:36.000Z"
+  "id": 51046210,
+  "title": "Windows 3.1 source code from OS/2 leaked",
+  "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+  "score": 48,
+  "by": "khangaroo",
+  "time": "2026-12-25T04:43:34.000Z"
  },
  {
-  "id": 51040683,
-  "title": "The App Store and the end of software scarcity",
-  "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-  "score": 80,
-  "by": "ingve",
-  "time": "2026-12-24T17:56:56.000Z"
+  "id": 51041097,
+  "title": "An Ode to Header Files (2025)",
+  "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+  "score": 123,
+  "by": "faresahmed",
+  "time": "2026-12-24T18:33:57.000Z"
  },
  {
-  "id": 51024401,
-  "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-  "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
-  "score": 28,
-  "by": "usdogu",
-  "time": "2026-12-23T15:29:43.000Z"
+  "id": 51021064,
+  "title": "Cutting files is a broken abstraction",
+  "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+  "score": 79,
+  "by": "ankitg12",
+  "time": "2026-12-23T10:29:11.000Z"
+ },
+ {
+  "id": 51045685,
+  "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+  "url": "https://github.com/Ionavel/WPSplinter-askey",
+  "score": 23,
+  "by": "Ionavel",
+  "time": "2026-12-25T03:09:24.000Z"
  },
  {
   "id": 51036170,
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-  "score": 1078,
+  "score": 1180,
   "by": "theanonymousone",
   "time": "2026-12-24T11:33:09.000Z"
- },
- {
-  "id": 51035653,
-  "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-  "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-  "score": 223,
-  "by": "giuliomagnifico",
-  "time": "2026-12-24T10:20:46.000Z"
- },
- {
-  "id": 51039205,
-  "title": "Tell HN: Merry Christmas",
-  "url": null,
-  "score": 817,
-  "by": "Bluestein",
-  "time": "2026-12-24T15:58:26.000Z"
- },
- {
-  "id": 51018893,
-  "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-  "url": null,
-  "score": 46,
-  "by": "veer5",
-  "time": "2026-12-23T05:48:59.000Z"
- },
- {
-  "id": 51041036,
-  "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-  "url": "https://github.com/margelo/nitro-ui",
-  "score": 49,
-  "by": "ksec",
-  "time": "2026-12-24T18:29:22.000Z"
  },
  {
   "id": 51035998,
   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
   "url": "https://mackgrenfell.com/berlin-wall",
-  "score": 205,
+  "score": 257,
   "by": "mektrik",
   "time": "2026-12-24T11:07:04.000Z"
  },
  {
-  "id": 51019439,
-  "title": "How Paul Dirac Discovered His Famous Equation",
-  "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
-  "score": 58,
-  "by": "thunderbong",
-  "time": "2026-12-23T07:04:44.000Z"
+  "id": 51044928,
+  "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+  "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+  "score": 64,
+  "by": "hn_acker",
+  "time": "2026-12-25T01:04:56.000Z"
  }
 ]
