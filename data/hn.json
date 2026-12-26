@@ -1,9 +1,25 @@
 [
  {
+  "id": 51059526,
+  "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+  "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "score": 103,
+  "by": "tuct",
+  "time": "2026-12-26T10:26:18.000Z"
+ },
+ {
+  "id": 51060641,
+  "title": "Simpler, Faster, Alternative to Nix",
+  "url": "https://namios.dev/#",
+  "score": 21,
+  "by": "kunnbb",
+  "time": "2026-12-26T13:08:10.000Z"
+ },
+ {
   "id": 51052051,
   "title": "Freenet 1.0",
   "url": "https://freenet.org/about/news/freenet-1-0/",
-  "score": 942,
+  "score": 1256,
   "by": "theanonymousone",
   "time": "2026-12-25T18:01:56.000Z"
  },
@@ -11,7 +27,7 @@
   "id": 51053147,
   "title": "Ask HN: What fiction books have you been reading in 2026?",
   "url": null,
-  "score": 304,
+  "score": 492,
   "by": "floweronthehill",
   "time": "2026-12-25T19:53:20.000Z"
  },
@@ -19,15 +35,39 @@
   "id": 51054158,
   "title": "End of an Era",
   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-  "score": 230,
+  "score": 608,
   "by": "czottmann",
   "time": "2026-12-25T21:29:57.000Z"
+ },
+ {
+  "id": 51058181,
+  "title": "Happy Eyeballs v3 in Firefox",
+  "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+  "score": 101,
+  "by": "doodlesdev",
+  "time": "2026-12-26T06:49:32.000Z"
+ },
+ {
+  "id": 51058956,
+  "title": "Glibc cbrt is not monotonic",
+  "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+  "score": 27,
+  "by": "dankamongmen",
+  "time": "2026-12-26T08:55:13.000Z"
+ },
+ {
+  "id": 51060154,
+  "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+  "url": "https://9mothers.com/careers",
+  "score": 1,
+  "by": "ukd1",
+  "time": "2026-12-26T12:00:09.000Z"
  },
  {
   "id": 51055742,
   "title": "Thin NbP wires outperform copper in computer chips",
   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-  "score": 55,
+  "score": 107,
   "by": "rbanffy",
   "time": "2026-12-26T00:39:14.000Z"
  },
@@ -35,47 +75,31 @@
   "id": 51050669,
   "title": "Inference Cooperative",
   "url": "https://docs.inference.coop/",
-  "score": 338,
+  "score": 396,
   "by": "ntnsndr",
   "time": "2026-12-25T15:49:54.000Z"
+ },
+ {
+  "id": 51059804,
+  "title": "London's facial recognition cameras blur the lines between security and privacy",
+  "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+  "score": 67,
+  "by": "cisc",
+  "time": "2026-12-26T11:10:31.000Z"
  },
  {
   "id": 51052363,
   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-  "score": 156,
+  "score": 194,
   "by": "tosh",
   "time": "2026-12-25T18:32:19.000Z"
- },
- {
-  "id": 51056627,
-  "title": "FTLC is a _fast_ C and C++ compiler",
-  "url": "https://github.com/rysana-os/ftlc",
-  "score": 21,
-  "by": "sean_pedersen",
-  "time": "2026-12-26T02:35:56.000Z"
- },
- {
-  "id": 51054657,
-  "title": "150 Years of the Telephone",
-  "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-  "score": 82,
-  "by": "sohkamyung",
-  "time": "2026-12-25T22:34:07.000Z"
- },
- {
-  "id": 51056331,
-  "title": "In-browser STM32 bare metal Arduino-like IDE",
-  "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-  "score": 31,
-  "by": "drozd",
-  "time": "2026-12-26T01:53:14.000Z"
  },
  {
   "id": 51046184,
   "title": "A proposal for a new KDE design system",
   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-  "score": 157,
+  "score": 287,
   "by": "luyu_wu",
   "time": "2026-12-25T04:38:21.000Z"
  },
@@ -83,23 +107,31 @@
   "id": 51049398,
   "title": "The Grug Brained Developer (2022)",
   "url": "https://grugbrain.dev/",
-  "score": 622,
+  "score": 692,
   "by": "tosh",
   "time": "2026-12-25T13:35:44.000Z"
  },
  {
-  "id": 51051998,
-  "title": "World's largest telescope dome perform its first half-turn",
-  "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-  "score": 111,
-  "by": "Tomte",
-  "time": "2026-12-25T17:57:49.000Z"
+  "id": 51058031,
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+  "score": 103,
+  "by": "surprisetalk",
+  "time": "2026-12-26T06:21:09.000Z"
+ },
+ {
+  "id": 51054657,
+  "title": "150 Years of the Telephone",
+  "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+  "score": 113,
+  "by": "sohkamyung",
+  "time": "2026-12-25T22:34:07.000Z"
  },
  {
   "id": 51053272,
   "title": "I Built a Ruby Compiler",
   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-  "score": 128,
+  "score": 168,
   "by": "azhenley",
   "time": "2026-12-25T20:05:39.000Z"
  },
@@ -107,136 +139,104 @@
   "id": 51047663,
   "title": "C-Portify: USB-B to USB-C conversion kit",
   "url": "https://github.com/1c3d1v3r/C-Portify",
-  "score": 186,
+  "score": 241,
   "by": "CTOSian",
   "time": "2026-12-25T09:12:35.000Z"
  },
  {
-  "id": 51053511,
-  "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-  "url": "https://github.com/daedlock/hyperbox",
-  "score": 153,
-  "by": "aiNohY6g",
-  "time": "2026-12-25T20:26:59.000Z"
+  "id": 51051998,
+  "title": "World's largest telescope dome perform its first half-turn",
+  "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+  "score": 140,
+  "by": "Tomte",
+  "time": "2026-12-25T17:57:49.000Z"
+ },
+ {
+  "id": 51058093,
+  "title": "Bookworm is a 3D PDF reader",
+  "url": "https://github.com/resarytrew/bookworm",
+  "score": 52,
+  "by": "resarytrew",
+  "time": "2026-12-26T06:32:15.000Z"
  },
  {
   "id": 51051835,
   "title": "Leonard Bernstein – What is a Melody? [video]",
   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-  "score": 98,
+  "score": 147,
   "by": "thunderbong",
   "time": "2026-12-25T17:44:51.000Z"
  },
  {
-  "id": 51049767,
-  "title": "Post-Millennium Problem 1",
-  "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-  "score": 130,
-  "by": "lokicik",
-  "time": "2026-12-25T14:11:51.000Z"
+  "id": 51056331,
+  "title": "In-browser STM32 bare metal Arduino-like IDE",
+  "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+  "score": 60,
+  "by": "drozd",
+  "time": "2026-12-26T01:53:14.000Z"
  },
  {
   "id": 51052301,
   "title": "Challenging projects every programmer should try (2019)",
   "url": "https://austinhenley.com/blog/challengingprojects.html",
-  "score": 165,
+  "score": 224,
   "by": "azhenley",
   "time": "2026-12-25T18:26:27.000Z"
  },
  {
-  "id": 51050528,
-  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-  "url": null,
-  "score": 288,
-  "by": "dmitriisn",
-  "time": "2026-12-25T15:34:21.000Z"
- },
- {
-  "id": 51054983,
-  "title": "Evil Attractor States in LLMs",
-  "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-  "score": 163,
-  "by": "crab2",
-  "time": "2026-12-25T23:17:07.000Z"
- },
- {
-  "id": 51048642,
-  "title": "The Teletext Museum",
-  "url": "https://teletext.mb21.co.uk/",
-  "score": 60,
-  "by": "reqo",
-  "time": "2026-12-25T12:03:11.000Z"
- },
- {
-  "id": 51057482,
-  "title": "Goodbye, Indie Hacking",
-  "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
-  "score": 69,
-  "by": "bjhess",
-  "time": "2026-12-26T04:40:48.000Z"
- },
- {
-  "id": 51050196,
-  "title": "Found a backdoor on my NixOS laptop",
-  "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-  "score": 555,
-  "by": "aendruk",
-  "time": "2026-12-25T14:59:10.000Z"
- },
- {
-  "id": 51053188,
-  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-  "score": 311,
-  "by": "enraged_camel",
-  "time": "2026-12-25T19:58:31.000Z"
- },
- {
-  "id": 51055724,
-  "title": "Dolphin Progress Release 2612",
-  "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-  "score": 92,
-  "by": "exploraz",
-  "time": "2026-12-26T00:37:41.000Z"
- },
- {
-  "id": 51051727,
-  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-  "score": 63,
-  "by": "saikatsg",
-  "time": "2026-12-25T17:35:19.000Z"
+  "id": 51058253,
+  "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+  "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+  "score": 36,
+  "by": "nalaginrut",
+  "time": "2026-12-26T07:02:46.000Z"
  },
  {
   "id": 51027595,
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-  "score": 1912,
+  "score": 1970,
   "by": "jorispeeters",
   "time": "2026-12-23T19:17:45.000Z"
+ },
+ {
+  "id": 51025885,
+  "title": "Shellvetica",
+  "url": "https://eieio.games/shellvetica/",
+  "score": 1465,
+  "by": "samwho",
+  "time": "2026-12-23T17:13:48.000Z"
+ },
+ {
+  "id": 51060211,
+  "title": "A Year of GrapheneOS",
+  "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+  "score": 12,
+  "by": "classified",
+  "time": "2026-12-26T12:09:13.000Z"
+ },
+ {
+  "id": 51050528,
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": null,
+  "score": 331,
+  "by": "dmitriisn",
+  "time": "2026-12-25T15:34:21.000Z"
+ },
+ {
+  "id": 51049767,
+  "title": "Post-Millennium Problem 1",
+  "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+  "score": 158,
+  "by": "lokicik",
+  "time": "2026-12-25T14:11:51.000Z"
  },
  {
   "id": 51048204,
   "title": "A V.92 software modem that connects to real modems, plus the BBS",
   "url": "https://github.com/D-Modem",
-  "score": 68,
+  "score": 95,
   "by": "rmoriz",
   "time": "2026-12-25T10:52:14.000Z"
- },
- {
-  "id": 51049698,
-  "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-  "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-  "score": 156,
-  "by": "vegetable",
-  "time": "2026-12-25T14:05:26.000Z"
- },
- {
-  "id": 51053113,
-  "title": "Hy4.1 Flash",
-  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-  "score": 146,
-  "by": "tosh",
-  "time": "2026-12-25T19:50:33.000Z"
  }
 ]
