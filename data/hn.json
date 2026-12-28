@@ -1,242 +1,242 @@
 [
  {
-  "id": 51083345,
-  "title": "I'm Exhausted",
-  "url": null,
-  "score": 376,
-  "by": "eayurt",
-  "time": "2026-12-28T07:38:47.000Z"
+  "id": 51093501,
+  "title": "Linux man-pages are no longer maintained due to lack of funding",
+  "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "score": 83,
+  "by": "LawnGnome",
+  "time": "2026-12-28T20:16:25.000Z"
  },
  {
-  "id": 51081074,
-  "title": "Writing Leads to Thinking",
-  "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-  "score": 404,
-  "by": "pavel_lishin",
-  "time": "2026-12-28T02:59:06.000Z"
+  "id": 51092981,
+  "title": "What will enter the public domain in 2027?",
+  "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+  "score": 93,
+  "by": "ChrisArchitect",
+  "time": "2026-12-28T19:39:32.000Z"
  },
  {
-  "id": 51080048,
-  "title": "M4 Max on Linux: up to 2.8× the battery life",
-  "url": "https://axxzywastaken.github.io/aurora-feed/",
-  "score": 509,
-  "by": "cwaffles",
-  "time": "2026-12-28T00:56:44.000Z"
+  "id": 51090336,
+  "title": "Claymation with Three.js",
+  "url": "https://github.com/fournarin/claymation",
+  "score": 425,
+  "by": "_doctor_love",
+  "time": "2026-12-28T16:52:49.000Z"
  },
  {
-  "id": 51084032,
-  "title": "Joining Thinking Machines",
-  "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-  "score": 30,
-  "by": "gwgundersen",
-  "time": "2026-12-28T08:42:48.000Z"
+  "id": 51090466,
+  "title": "Major breach of Ansible's official registry",
+  "url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "score": 288,
+  "by": "geerlingguy",
+  "time": "2026-12-28T17:00:54.000Z"
  },
  {
-  "id": 51074546,
-  "title": "Pulling up the ladder, locking down the future",
-  "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-  "score": 1473,
-  "by": "joshstrange",
-  "time": "2026-12-27T15:02:38.000Z"
+  "id": 51092939,
+  "title": "Mosquito biting preferences at a large music festival",
+  "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+  "score": 26,
+  "by": "bookofjoe",
+  "time": "2026-12-28T19:36:56.000Z"
  },
  {
-  "id": 51083908,
-  "title": "Playing Chess with Astra and Fable",
-  "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+  "id": 51087429,
+  "title": "OpenSSH 10.7",
+  "url": "https://www.openssh.org/releasenotes.html",
+  "score": 440,
+  "by": "hellcow",
+  "time": "2026-12-28T13:41:43.000Z"
+ },
+ {
+  "id": 51093092,
+  "title": "Old cRPGs on a Cheap Plastic Handheld",
+  "url": "https://max.engineer/miyoo-flip-crpgs",
+  "score": 17,
+  "by": "hakunin",
+  "time": "2026-12-28T19:48:43.000Z"
+ },
+ {
+  "id": 51089265,
+  "title": "QBasically",
+  "url": "https://www.qbasically.com/",
+  "score": 157,
+  "by": "mysterydip",
+  "time": "2026-12-28T15:40:59.000Z"
+ },
+ {
+  "id": 51036649,
+  "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+  "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+  "score": 179,
+  "by": "droidjj",
+  "time": "2026-12-24T12:23:51.000Z"
+ },
+ {
+  "id": 51086990,
+  "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+  "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+  "score": 232,
+  "by": "ersinesen",
+  "time": "2026-12-28T13:07:00.000Z"
+ },
+ {
+  "id": 51086611,
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "score": 1491,
+  "by": "helsinkiandrew",
+  "time": "2026-12-28T12:36:17.000Z"
+ },
+ {
+  "id": 51090522,
+  "title": "File descriptors with strings attached",
+  "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
   "score": 39,
-  "by": "NigelTufnel",
-  "time": "2026-12-28T08:31:20.000Z"
- },
- {
-  "id": 51081476,
-  "title": "University of Arizona Systems Down After Cybersecurity Incident",
-  "url": "https://it.arizona.edu/incident",
-  "score": 99,
-  "by": "ircompute",
-  "time": "2026-12-28T03:45:35.000Z"
+  "by": "chmaynard",
+  "time": "2026-12-28T17:03:47.000Z"
  },
  {
   "id": 51080837,
   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-  "score": 1448,
+  "score": 2579,
   "by": "stefan_",
   "time": "2026-12-28T02:32:15.000Z"
  },
  {
-  "id": 51038736,
-  "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-  "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-  "score": 21,
-  "by": "FabianCarbonara",
-  "time": "2026-12-24T15:21:47.000Z"
+  "id": 51093891,
+  "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+  "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+  "score": 3,
+  "by": "Jimmc414",
+  "time": "2026-12-28T20:39:24.000Z"
  },
  {
-  "id": 51079983,
-  "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-  "url": "https://status.ansible.community",
-  "score": 154,
-  "by": "geerlingguy",
-  "time": "2026-12-28T00:46:43.000Z"
+  "id": 51093851,
+  "title": "Check if Claude's trojan ran on your device",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "score": 3,
+  "by": "prototo3",
+  "time": "2026-12-28T20:36:56.000Z"
  },
  {
-  "id": 51080177,
-  "title": "Ask HN: What are you building in your Christmas holidays?",
+  "id": 51093184,
+  "title": "Tell HN: Read more \"noob\" stories and comments",
   "url": null,
-  "score": 125,
-  "by": "cookiengineer",
-  "time": "2026-12-28T01:14:56.000Z"
+  "score": 16,
+  "by": "Purplestein",
+  "time": "2026-12-28T19:55:10.000Z"
  },
  {
-  "id": 51084326,
-  "title": "US Has Attacked Cuba",
-  "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-  "score": 39,
-  "by": "illidan1000",
-  "time": "2026-12-28T09:09:05.000Z"
+  "id": 51086720,
+  "title": "FastAPI now supports MCP (powered by FastMCP)",
+  "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+  "score": 159,
+  "by": "tiangolo",
+  "time": "2026-12-28T12:43:26.000Z"
  },
  {
-  "id": 51027024,
-  "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-  "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-  "score": 37,
-  "by": "jethronethro",
-  "time": "2026-12-23T18:38:31.000Z"
+  "id": 51065739,
+  "title": "Biology won't fall to AI the way math did",
+  "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+  "score": 30,
+  "by": "riskcomplex",
+  "time": "2026-12-26T19:49:28.000Z"
  },
  {
-  "id": 51075712,
-  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-  "url": "http://chunkofcoal.com/posts/gpu-json/",
-  "score": 573,
-  "by": "matthewmatthew",
-  "time": "2026-12-27T16:51:00.000Z"
+  "id": 51090253,
+  "title": "Geoffrey Hinton wants open weights banned",
+  "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+  "score": 185,
+  "by": "baddash",
+  "time": "2026-12-28T16:47:41.000Z"
  },
  {
-  "id": 51079804,
-  "title": "AI in 2050: Three obsessions and a utopia",
-  "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-  "score": 135,
-  "by": "andsoitis",
-  "time": "2026-12-28T00:19:36.000Z"
+  "id": 51083354,
+  "title": "US launches airstrikes on Cuba",
+  "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+  "score": 657,
+  "by": "flexie",
+  "time": "2026-12-28T07:39:31.000Z"
  },
  {
-  "id": 51081936,
-  "title": "FM Radio Cartridge for Game Boy",
-  "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-  "score": 91,
-  "by": "mindracer",
-  "time": "2026-12-28T04:39:26.000Z"
+  "id": 51091536,
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "score": 90,
+  "by": "pluc",
+  "time": "2026-12-28T18:06:20.000Z"
  },
  {
-  "id": 51072633,
-  "title": "New Collision Attacks on SHA-512",
-  "url": "https://eprint.iacr.org/2026/3595",
-  "score": 618,
-  "by": "quantumauditlab",
-  "time": "2026-12-27T11:10:56.000Z"
+  "id": 51084462,
+  "title": "NetHack 5.0.1",
+  "url": "https://www.nethack.org/common/index.html",
+  "score": 203,
+  "by": "paraiuspau",
+  "time": "2026-12-28T09:21:31.000Z"
  },
  {
-  "id": 51024641,
-  "title": "Show HN: Bureau – Write your C++ game UI with React",
-  "url": "https://bureau.tubatuba.net/",
-  "score": 5,
-  "by": "phaser",
-  "time": "2026-12-23T15:47:01.000Z"
+  "id": 51055323,
+  "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+  "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+  "score": 40,
+  "by": "Kerrick",
+  "time": "2026-12-25T23:54:59.000Z"
  },
  {
-  "id": 51080911,
-  "title": "My Little Software Factory",
-  "url": "https://obryant.dev/p/little-software-factory/",
-  "score": 84,
-  "by": "jacobobryant",
-  "time": "2026-12-28T02:42:00.000Z"
+  "id": 51083908,
+  "title": "Playing chess with Astra and Fable",
+  "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+  "score": 156,
+  "by": "NigelTufnel",
+  "time": "2026-12-28T08:31:20.000Z"
  },
  {
-  "id": 51080492,
-  "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-  "url": "https://arxiv.org/abs/2612.32252",
-  "score": 116,
-  "by": "kakedadaba",
-  "time": "2026-12-28T01:49:16.000Z"
+  "id": 51066865,
+  "title": "R12288 Coordinates to Die (From the Antikythera Journal)",
+  "url": "https://coordinates.antikythera.org/",
+  "score": 13,
+  "by": "coolerballs",
+  "time": "2026-12-26T21:24:07.000Z"
  },
  {
-  "id": 51079811,
-  "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-  "url": "https://echo.ls/smb1-ace/",
-  "score": 86,
-  "by": "maplet",
-  "time": "2026-12-28T00:21:13.000Z"
+  "id": 51093131,
+  "title": "The Mind of a DeepSeek Engineer",
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "score": 7,
+  "by": "airhangerf15",
+  "time": "2026-12-28T19:51:59.000Z"
  },
  {
-  "id": 51073734,
-  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-  "url": "https://tinyapps.org/",
-  "score": 388,
-  "by": "_mpn_",
-  "time": "2026-12-27T13:45:12.000Z"
+  "id": 51092820,
+  "title": "Tell HN: I am still not convinced",
+  "url": null,
+  "score": 169,
+  "by": "Whazzzup",
+  "time": "2026-12-28T19:28:44.000Z"
  },
  {
-  "id": 51045308,
-  "title": "Everything I know about arithmetic tensor geometry",
-  "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-  "score": 173,
-  "by": "u1hcw9nx",
-  "time": "2026-12-25T02:05:02.000Z"
+  "id": 51091554,
+  "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+  "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+  "score": 53,
+  "by": "lonelyasacloud",
+  "time": "2026-12-28T18:07:30.000Z"
  },
  {
-  "id": 51073598,
-  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-  "score": 406,
-  "by": "acossta",
-  "time": "2026-12-27T13:29:24.000Z"
+  "id": 51084032,
+  "title": "Joining Thinking Machines",
+  "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+  "score": 184,
+  "by": "gwgundersen",
+  "time": "2026-12-28T08:42:48.000Z"
  },
  {
-  "id": 51074580,
-  "title": "Model_Citizens: 40th Chaos Communication Congress",
-  "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-  "score": 275,
-  "by": "sebastian_z",
-  "time": "2026-12-27T15:05:27.000Z"
- },
- {
-  "id": 51080118,
-  "title": "Why people don't use RSS readers",
-  "url": "https://dynomight.net/feed-readers/",
-  "score": 165,
-  "by": "Curiositry",
-  "time": "2026-12-28T01:08:01.000Z"
- },
- {
-  "id": 51058395,
-  "title": "The Fate of Classics",
-  "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
-  "score": 37,
-  "by": "jdjxicndkso",
-  "time": "2026-12-26T07:25:32.000Z"
- },
- {
-  "id": 51072336,
-  "title": "Asahi Linux Progress Linux 7.4",
-  "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-  "score": 516,
-  "by": "hjun1052",
-  "time": "2026-12-27T10:13:54.000Z"
- },
- {
-  "id": 51079241,
-  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-  "score": 398,
-  "by": "rot33",
-  "time": "2026-12-27T23:05:55.000Z"
- },
- {
-  "id": 51023882,
-  "title": "I built a camera lens that works like the human eye [video]",
-  "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-  "score": 181,
-  "by": "NordStreamYacht",
-  "time": "2026-12-23T14:53:05.000Z"
+  "id": 51054311,
+  "title": "Fsend – Computer-to-computer file transfer",
+  "url": "https://github.com/polius/fsend",
+  "score": 82,
+  "by": "rickcarlino",
+  "time": "2026-12-25T21:47:00.000Z"
  }
 ]
