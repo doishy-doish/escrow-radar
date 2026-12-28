@@ -1,89 +1,193 @@
 [
  {
+  "id": 51083345,
+  "title": "I'm Exhausted",
+  "url": null,
+  "score": 376,
+  "by": "eayurt",
+  "time": "2026-12-28T07:38:47.000Z"
+ },
+ {
+  "id": 51081074,
+  "title": "Writing Leads to Thinking",
+  "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "score": 404,
+  "by": "pavel_lishin",
+  "time": "2026-12-28T02:59:06.000Z"
+ },
+ {
   "id": 51080048,
   "title": "M4 Max on Linux: up to 2.8× the battery life",
   "url": "https://axxzywastaken.github.io/aurora-feed/",
-  "score": 110,
+  "score": 509,
   "by": "cwaffles",
   "time": "2026-12-28T00:56:44.000Z"
+ },
+ {
+  "id": 51084032,
+  "title": "Joining Thinking Machines",
+  "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+  "score": 30,
+  "by": "gwgundersen",
+  "time": "2026-12-28T08:42:48.000Z"
  },
  {
   "id": 51074546,
   "title": "Pulling up the ladder, locking down the future",
   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-  "score": 1085,
+  "score": 1473,
   "by": "joshstrange",
   "time": "2026-12-27T15:02:38.000Z"
+ },
+ {
+  "id": 51083908,
+  "title": "Playing Chess with Astra and Fable",
+  "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+  "score": 39,
+  "by": "NigelTufnel",
+  "time": "2026-12-28T08:31:20.000Z"
+ },
+ {
+  "id": 51081476,
+  "title": "University of Arizona Systems Down After Cybersecurity Incident",
+  "url": "https://it.arizona.edu/incident",
+  "score": 99,
+  "by": "ircompute",
+  "time": "2026-12-28T03:45:35.000Z"
+ },
+ {
+  "id": 51080837,
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "score": 1448,
+  "by": "stefan_",
+  "time": "2026-12-28T02:32:15.000Z"
+ },
+ {
+  "id": 51038736,
+  "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+  "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+  "score": 21,
+  "by": "FabianCarbonara",
+  "time": "2026-12-24T15:21:47.000Z"
  },
  {
   "id": 51079983,
   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
   "url": "https://status.ansible.community",
-  "score": 51,
+  "score": 154,
   "by": "geerlingguy",
   "time": "2026-12-28T00:46:43.000Z"
+ },
+ {
+  "id": 51080177,
+  "title": "Ask HN: What are you building in your Christmas holidays?",
+  "url": null,
+  "score": 125,
+  "by": "cookiengineer",
+  "time": "2026-12-28T01:14:56.000Z"
+ },
+ {
+  "id": 51084326,
+  "title": "US Has Attacked Cuba",
+  "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+  "score": 39,
+  "by": "illidan1000",
+  "time": "2026-12-28T09:09:05.000Z"
+ },
+ {
+  "id": 51027024,
+  "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+  "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+  "score": 37,
+  "by": "jethronethro",
+  "time": "2026-12-23T18:38:31.000Z"
  },
  {
   "id": 51075712,
   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
   "url": "http://chunkofcoal.com/posts/gpu-json/",
-  "score": 470,
+  "score": 573,
   "by": "matthewmatthew",
   "time": "2026-12-27T16:51:00.000Z"
- },
- {
-  "id": 51079811,
-  "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-  "url": "https://echo.ls/smb1-ace/",
-  "score": 20,
-  "by": "maplet",
-  "time": "2026-12-28T00:21:13.000Z"
  },
  {
   "id": 51079804,
   "title": "AI in 2050: Three obsessions and a utopia",
   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-  "score": 22,
+  "score": 135,
   "by": "andsoitis",
   "time": "2026-12-28T00:19:36.000Z"
+ },
+ {
+  "id": 51081936,
+  "title": "FM Radio Cartridge for Game Boy",
+  "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+  "score": 91,
+  "by": "mindracer",
+  "time": "2026-12-28T04:39:26.000Z"
  },
  {
   "id": 51072633,
   "title": "New Collision Attacks on SHA-512",
   "url": "https://eprint.iacr.org/2026/3595",
-  "score": 556,
+  "score": 618,
   "by": "quantumauditlab",
   "time": "2026-12-27T11:10:56.000Z"
  },
  {
-  "id": 51045308,
-  "title": "Everything I know about arithmetic tensor geometry",
-  "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-  "score": 132,
-  "by": "u1hcw9nx",
-  "time": "2026-12-25T02:05:02.000Z"
+  "id": 51024641,
+  "title": "Show HN: Bureau – Write your C++ game UI with React",
+  "url": "https://bureau.tubatuba.net/",
+  "score": 5,
+  "by": "phaser",
+  "time": "2026-12-23T15:47:01.000Z"
  },
  {
-  "id": 51080029,
-  "title": "I want my MTV Rewind",
-  "url": "https://wantmymtv.org/",
-  "score": 8,
-  "by": "makaimc",
-  "time": "2026-12-28T00:54:50.000Z"
+  "id": 51080911,
+  "title": "My Little Software Factory",
+  "url": "https://obryant.dev/p/little-software-factory/",
+  "score": 84,
+  "by": "jacobobryant",
+  "time": "2026-12-28T02:42:00.000Z"
+ },
+ {
+  "id": 51080492,
+  "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+  "url": "https://arxiv.org/abs/2612.32252",
+  "score": 116,
+  "by": "kakedadaba",
+  "time": "2026-12-28T01:49:16.000Z"
+ },
+ {
+  "id": 51079811,
+  "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+  "url": "https://echo.ls/smb1-ace/",
+  "score": 86,
+  "by": "maplet",
+  "time": "2026-12-28T00:21:13.000Z"
  },
  {
   "id": 51073734,
   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
   "url": "https://tinyapps.org/",
-  "score": 338,
+  "score": 388,
   "by": "_mpn_",
   "time": "2026-12-27T13:45:12.000Z"
+ },
+ {
+  "id": 51045308,
+  "title": "Everything I know about arithmetic tensor geometry",
+  "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+  "score": 173,
+  "by": "u1hcw9nx",
+  "time": "2026-12-25T02:05:02.000Z"
  },
  {
   "id": 51073598,
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-  "score": 356,
+  "score": 406,
   "by": "acossta",
   "time": "2026-12-27T13:29:24.000Z"
  },
@@ -91,152 +195,48 @@
   "id": 51074580,
   "title": "Model_Citizens: 40th Chaos Communication Congress",
   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-  "score": 224,
+  "score": 275,
   "by": "sebastian_z",
   "time": "2026-12-27T15:05:27.000Z"
+ },
+ {
+  "id": 51080118,
+  "title": "Why people don't use RSS readers",
+  "url": "https://dynomight.net/feed-readers/",
+  "score": 165,
+  "by": "Curiositry",
+  "time": "2026-12-28T01:08:01.000Z"
+ },
+ {
+  "id": 51058395,
+  "title": "The Fate of Classics",
+  "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+  "score": 37,
+  "by": "jdjxicndkso",
+  "time": "2026-12-26T07:25:32.000Z"
  },
  {
   "id": 51072336,
   "title": "Asahi Linux Progress Linux 7.4",
   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-  "score": 465,
+  "score": 516,
   "by": "hjun1052",
   "time": "2026-12-27T10:13:54.000Z"
  },
  {
-  "id": 51079836,
-  "title": "Open Source Is Broken",
-  "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
-  "score": 26,
-  "by": "Kerrick",
-  "time": "2026-12-28T00:25:12.000Z"
- },
- {
-  "id": 51076855,
-  "title": "New stool test detects 90% of colorectal cancer cases",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-  "score": 293,
-  "by": "brandonb",
-  "time": "2026-12-27T18:46:34.000Z"
- },
- {
-  "id": 51042938,
-  "title": "Frequency Modulation Synthesis",
-  "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-  "score": 41,
-  "by": "DesaiAshu",
-  "time": "2026-12-24T21:23:17.000Z"
- },
- {
-  "id": 51053626,
-  "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
-  "url": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
-  "score": 35,
-  "by": "gslin",
-  "time": "2026-12-25T20:38:25.000Z"
+  "id": 51079241,
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "score": 398,
+  "by": "rot33",
+  "time": "2026-12-27T23:05:55.000Z"
  },
  {
   "id": 51023882,
   "title": "I built a camera lens that works like the human eye [video]",
   "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-  "score": 147,
+  "score": 181,
   "by": "NordStreamYacht",
   "time": "2026-12-23T14:53:05.000Z"
- },
- {
-  "id": 51076992,
-  "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-  "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-  "score": 53,
-  "by": "todsacerdoti",
-  "time": "2026-12-27T19:02:55.000Z"
- },
- {
-  "id": 51079145,
-  "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-  "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-  "score": 12,
-  "by": "runtimenotes",
-  "time": "2026-12-27T22:55:25.000Z"
- },
- {
-  "id": 51072509,
-  "title": "He was one of the world’s most wanted men, so he bought a west African country",
-  "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-  "score": 310,
-  "by": "bryanrasmussen",
-  "time": "2026-12-27T10:48:46.000Z"
- },
- {
-  "id": 51065904,
-  "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-  "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-  "score": 598,
-  "by": "ndr",
-  "time": "2026-12-26T20:01:22.000Z"
- },
- {
-  "id": 51077249,
-  "title": "AI debt insurance cost surges to record level",
-  "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-  "score": 186,
-  "by": "cs702",
-  "time": "2026-12-27T19:28:49.000Z"
- },
- {
-  "id": 51075346,
-  "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-  "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-  "score": 81,
-  "by": "freelaptops",
-  "time": "2026-12-27T16:16:26.000Z"
- },
- {
-  "id": 51035710,
-  "title": "I spent 4 days trying to fake a human mouse",
-  "url": "https://sylvestre.dev/blog/human-mouse-movement",
-  "score": 352,
-  "by": "kugurerdem",
-  "time": "2026-12-24T10:27:21.000Z"
- },
- {
-  "id": 51024725,
-  "title": "Predictive store forwarding on Zen 3",
-  "url": "https://hexrat.cc/pages/blog/2026_12_23",
-  "score": 53,
-  "by": "renehsz",
-  "time": "2026-12-23T15:53:17.000Z"
- },
- {
-  "id": 51036693,
-  "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-  "url": "https://github.com/LewisOrton/tailremote",
-  "score": 130,
-  "by": "gigatexal",
-  "time": "2026-12-24T12:27:54.000Z"
- },
- {
-  "id": 51079731,
-  "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-  "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-  "score": 54,
-  "by": "sadworld33",
-  "time": "2026-12-28T00:07:54.000Z"
- },
- {
-  "id": 51071146,
-  "title": "Dav1d 1.6.0 Concorde",
-  "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-  "score": 260,
-  "by": "ksec",
-  "time": "2026-12-27T06:48:48.000Z"
- },
- {
-  "id": 51038586,
-  "title": "Untitled Parquet Joke",
-  "url": "https://blog.leiysky.dev/untitled-parquet-joke/",
-  "score": 6,
-  "by": "leiysky",
-  "time": "2026-12-24T15:10:29.000Z"
  }
 ]
