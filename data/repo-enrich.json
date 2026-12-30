@@ -3,7 +3,7 @@
   "ci": "failing",
   "repro": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
   "reproSrc": ".github/workflows/bridge-e2e.yml",
-  "ts": "2026-12-29T18:54:26.128Z"
+  "ts": "2026-12-30T05:56:11.568Z"
  },
  "paraloom-labs/paraloom-wallet": {
   "ci": "passing",
@@ -15,7 +15,7 @@
   "ci": "unknown",
   "repro": null,
   "reproSrc": null,
-  "ts": "2026-12-29T18:55:08.115Z"
+  "ts": "2026-12-30T05:56:51.965Z"
  },
  "paraloom-labs/paraloom-prover-wasm": {
   "ci": "unknown",

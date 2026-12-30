@@ -3,7 +3,7 @@
   "id": 51109070,
   "title": "A 26-year-old glibc bug that gives you root without a password",
   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-  "score": 577,
+  "score": 945,
   "by": "MrFinch",
   "time": "2026-12-29T20:01:30.000Z"
  },
@@ -11,23 +11,15 @@
   "id": 51109767,
   "title": "Ask HN: Best short but information dense books?",
   "url": null,
-  "score": 211,
+  "score": 447,
   "by": "ex-aws-dude",
   "time": "2026-12-29T20:50:58.000Z"
- },
- {
-  "id": 51110905,
-  "title": "Why is everyone making the same game?",
-  "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-  "score": 164,
-  "by": "chungusman",
-  "time": "2026-12-29T22:09:08.000Z"
  },
  {
   "id": 51104011,
   "title": "Unauthorized exfiltration from a testing environment",
   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-  "score": 1472,
+  "score": 1617,
   "by": "acossta",
   "time": "2026-12-29T14:16:35.000Z"
  },
@@ -35,15 +27,23 @@
   "id": 51111927,
   "title": "Happy 17th Birthday to Krebsonsecurity.com",
   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-  "score": 25,
+  "score": 218,
   "by": "notfried",
   "time": "2026-12-29T23:33:38.000Z"
+ },
+ {
+  "id": 51114179,
+  "title": "France's National Assembly website defaced",
+  "url": "https://www.assemblee-nationale.fr/",
+  "score": 47,
+  "by": "LelouBil",
+  "time": "2026-12-30T04:01:11.000Z"
  },
  {
   "id": 51106419,
   "title": "Europe's Electricity, Live",
   "url": "https://380kv.eu/",
-  "score": 538,
+  "score": 646,
   "by": "plurby",
   "time": "2026-12-29T16:56:17.000Z"
  },
@@ -51,15 +51,39 @@
   "id": 51106581,
   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-  "score": 114,
+  "score": 252,
   "by": "giuliomagnifico",
   "time": "2026-12-29T17:06:32.000Z"
+ },
+ {
+  "id": 51105149,
+  "title": "The next wave of software innovation will come from removing layers",
+  "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "score": 195,
+  "by": "theanonymousone",
+  "time": "2026-12-29T15:33:56.000Z"
+ },
+ {
+  "id": 51110905,
+  "title": "Why is everyone making the same game?",
+  "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "score": 437,
+  "by": "chungusman",
+  "time": "2026-12-29T22:09:08.000Z"
+ },
+ {
+  "id": 51104263,
+  "title": "1700 rave tapes uploaded to the Internet Archive",
+  "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+  "score": 442,
+  "by": "cainxinth",
+  "time": "2026-12-29T14:34:50.000Z"
  },
  {
   "id": 51109304,
   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-  "score": 127,
+  "score": 202,
   "by": "agusnicco",
   "time": "2026-12-29T20:17:47.000Z"
  },
@@ -67,176 +91,152 @@
   "id": 51098506,
   "title": "A £6 radar motion sensor that detects people through a closed door",
   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-  "score": 46,
+  "score": 121,
   "by": "titusblair",
   "time": "2026-12-29T03:36:59.000Z"
- },
- {
-  "id": 51110347,
-  "title": "String operations are evil, pick a better data structure instead",
-  "url": "https://boppreh.com/strings",
-  "score": 47,
-  "by": "BoppreH",
-  "time": "2026-12-29T21:29:12.000Z"
  },
  {
   "id": 51108394,
   "title": "We have forgotten that privacy is a means, not a goal [video]",
   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-  "score": 122,
+  "score": 189,
   "by": "layer8",
   "time": "2026-12-29T19:14:09.000Z"
  },
  {
-  "id": 51105149,
-  "title": "The next wave of software innovation will come from removing layers",
-  "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-  "score": 55,
-  "by": "theanonymousone",
-  "time": "2026-12-29T15:33:56.000Z"
- },
- {
-  "id": 51098273,
-  "title": "Using Merkle trees as a final line of defense and a challenge",
-  "url": "https://blog.magnolia-ca.eu/signer/",
-  "score": 54,
-  "by": "todsacerdoti",
-  "time": "2026-12-29T03:01:36.000Z"
+  "id": 51110347,
+  "title": "String operations are evil",
+  "url": "https://boppreh.com/strings",
+  "score": 135,
+  "by": "BoppreH",
+  "time": "2026-12-29T21:29:12.000Z"
  },
  {
   "id": 51105330,
   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
   "url": "https://github.com/simeronAI/marlin",
-  "score": 422,
+  "score": 490,
   "by": "CostasSarantino",
   "time": "2026-12-29T15:45:09.000Z"
- },
- {
-  "id": 51104263,
-  "title": "1700 rave tapes uploaded to the Internet Archive",
-  "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-  "score": 318,
-  "by": "cainxinth",
-  "time": "2026-12-29T14:34:50.000Z"
- },
- {
-  "id": 51099258,
-  "title": "EWM – Emacs Wayland Manager",
-  "url": "https://codeberg.org/ezemtsov/ewm",
-  "score": 91,
-  "by": "long____cat",
-  "time": "2026-12-29T05:16:12.000Z"
  },
  {
   "id": 51102377,
   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
   "url": "https://github.com/constantterm/gln",
-  "score": 282,
+  "score": 314,
   "by": "eab-",
   "time": "2026-12-29T11:58:22.000Z"
- },
- {
-  "id": 51108351,
-  "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-  "url": "https://pentester.ca/blog/troomi",
-  "score": 70,
-  "by": "usdogu",
-  "time": "2026-12-29T19:11:52.000Z"
- },
- {
-  "id": 51102137,
-  "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-  "url": "https://github.com/colombo-77/trapman",
-  "score": 32,
-  "by": "champike",
-  "time": "2026-12-29T11:30:35.000Z"
- },
- {
-  "id": 51106701,
-  "title": "TexFont: A font that typesets LaTeX",
-  "url": "https://theblazehen.github.io/texfont/",
-  "score": 39,
-  "by": "behnamoh",
-  "time": "2026-12-29T17:13:12.000Z"
- },
- {
-  "id": 51106023,
-  "title": "Small, quirky, needy: building language models from scratch [video]",
-  "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-  "score": 229,
-  "by": "freelaptops",
-  "time": "2026-12-29T16:30:26.000Z"
- },
- {
-  "id": 51109261,
-  "title": "5.4M Solar Panels",
-  "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-  "score": 64,
-  "by": "marklit",
-  "time": "2026-12-29T20:13:52.000Z"
- },
- {
-  "id": 51099219,
-  "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-  "url": "https://melb.now/",
-  "score": 57,
-  "by": "imshuhao",
-  "time": "2026-12-29T05:12:17.000Z"
  },
  {
   "id": 51104864,
   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
   "url": "https://john-leitch.github.io/win31.html",
-  "score": 36,
+  "score": 132,
   "by": "JohnLeitch",
   "time": "2026-12-29T15:16:26.000Z"
  },
  {
-  "id": 51095675,
-  "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
-  "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/",
-  "score": 22,
-  "by": "appropriateask",
-  "time": "2026-12-28T22:40:34.000Z"
+  "id": 51114459,
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "score": 49,
+  "by": "fireflysentinel",
+  "time": "2026-12-30T04:39:27.000Z"
+ },
+ {
+  "id": 51113632,
+  "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+  "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+  "score": 66,
+  "by": "graylien",
+  "time": "2026-12-30T02:47:06.000Z"
+ },
+ {
+  "id": 51099688,
+  "title": "An image diffusion model inside a font",
+  "url": "https://glyphs.maxbridgland.com/",
+  "score": 16,
+  "by": "mortenjorck",
+  "time": "2026-12-29T06:07:01.000Z"
+ },
+ {
+  "id": 51108351,
+  "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+  "url": "https://pentester.ca/blog/troomi",
+  "score": 153,
+  "by": "usdogu",
+  "time": "2026-12-29T19:11:52.000Z"
+ },
+ {
+  "id": 51106023,
+  "title": "Small, quirky, needy: building language models from scratch [video]",
+  "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "score": 254,
+  "by": "freelaptops",
+  "time": "2026-12-29T16:30:26.000Z"
+ },
+ {
+  "id": 51100388,
+  "title": "Building a joyful and extensive font-testing machine",
+  "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+  "score": 41,
+  "by": "chantepierre",
+  "time": "2026-12-29T07:39:35.000Z"
  },
  {
   "id": 51103200,
   "title": "Building a Statically Typed Shell",
   "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
-  "score": 22,
+  "score": 50,
   "by": "crowdhailer",
   "time": "2026-12-29T13:15:33.000Z"
  },
  {
-  "id": 51098743,
-  "title": "Scientists turned fish cells into lasers",
-  "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-  "score": 10,
-  "by": "santiagovela",
-  "time": "2026-12-29T04:10:38.000Z"
+  "id": 51106701,
+  "title": "TexFont: A font that typesets LaTeX",
+  "url": "https://theblazehen.github.io/texfont/",
+  "score": 87,
+  "by": "behnamoh",
+  "time": "2026-12-29T17:13:12.000Z"
  },
  {
-  "id": 51094921,
-  "title": "NTP Pool: Overserved and underserved countries",
-  "url": "https://news.ntppool.org/2026/12/country-capacity/",
-  "score": 32,
-  "by": "geerlingguy",
-  "time": "2026-12-28T21:47:36.000Z"
+  "id": 51109261,
+  "title": "5.4M Solar Panels",
+  "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+  "score": 99,
+  "by": "marklit",
+  "time": "2026-12-29T20:13:52.000Z"
  },
  {
-  "id": 51109285,
-  "title": "How Postgres Gets Developed",
-  "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-  "score": 21,
-  "by": "craigkerstiens",
-  "time": "2026-12-29T20:16:18.000Z"
+  "id": 51102137,
+  "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+  "url": "https://github.com/colombo-77/trapman",
+  "score": 88,
+  "by": "champike",
+  "time": "2026-12-29T11:30:35.000Z"
  },
  {
-  "id": 51107070,
-  "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-  "url": "https://github.com/kpdyer/dualcoll",
-  "score": 130,
-  "by": "kpdyer",
-  "time": "2026-12-29T17:38:47.000Z"
+  "id": 51074882,
+  "title": "Hash Algorithm Collision Vulnerabilities on Real-World Files",
+  "url": "https://altchan.org/hh/71",
+  "score": 5,
+  "by": "Bender",
+  "time": "2026-12-27T15:34:57.000Z"
+ },
+ {
+  "id": 51099258,
+  "title": "EWM – Emacs Wayland Manager",
+  "url": "https://codeberg.org/ezemtsov/ewm",
+  "score": 155,
+  "by": "long____cat",
+  "time": "2026-12-29T05:16:12.000Z"
+ },
+ {
+  "id": 51112813,
+  "title": "ChatGPT is not your friend",
+  "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+  "score": 154,
+  "by": "ykgoon",
+  "time": "2026-12-30T01:09:28.000Z"
  }
 ]
