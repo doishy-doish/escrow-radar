@@ -1,9 +1,9 @@
 [
  {
   "id": 51125724,
-  "title": "NIST – Cryptographic Algorithm Transitions",
+  "title": "Cryptographic Algorithm Transitions",
   "url": "https://csrc.nist.gov/projects/crypto-transitions",
-  "score": 239,
+  "score": 530,
   "by": "jacobedawson",
   "time": "2026-12-30T22:47:32.000Z"
  },
@@ -11,7 +11,7 @@
   "id": 51120999,
   "title": "Ladybird is now available for Windows",
   "url": "https://ladybird.org/posts/windows-alpha/",
-  "score": 889,
+  "score": 1098,
   "by": "frabjoused",
   "time": "2026-12-30T16:50:14.000Z"
  },
@@ -19,224 +19,224 @@
   "id": 51120884,
   "title": "How LLMs work, an intuitive and visual guide",
   "url": "https://www.jonathanlhuang.com/llms/",
-  "score": 715,
+  "score": 958,
   "by": "jonathanhuang",
   "time": "2026-12-30T16:38:29.000Z"
  },
  {
-  "id": 51125003,
-  "title": "Cryptography's Main-Character-Syndrome Problem",
-  "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-  "score": 127,
-  "by": "upofadown",
-  "time": "2026-12-30T21:55:29.000Z"
- },
- {
-  "id": 51125212,
-  "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-  "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-  "score": 90,
-  "by": "nickdrozd",
-  "time": "2026-12-30T22:09:49.000Z"
- },
- {
-  "id": 51125868,
-  "title": "How to install Anubis on SteamOS",
-  "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-  "score": 49,
-  "by": "xena",
-  "time": "2026-12-30T23:00:52.000Z"
- },
- {
-  "id": 51121362,
-  "title": "Down the USB-C rabbit hole",
-  "url": "https://chuck.is/usb-c/",
-  "score": 303,
-  "by": "speckx",
-  "time": "2026-12-30T17:21:28.000Z"
- },
- {
-  "id": 51123718,
-  "title": "RSS is the best social media network/platform/protocol, here's why",
-  "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-  "score": 307,
-  "by": "speckx",
-  "time": "2026-12-30T20:12:23.000Z"
+  "id": 51127216,
+  "title": "Computer, Please",
+  "url": "https://computerplease.dev/",
+  "score": 164,
+  "by": "handfuloflight",
+  "time": "2026-12-31T01:19:32.000Z"
  },
  {
   "id": 51120843,
   "title": "Shrooms.md – recreational drugs for your agent",
   "url": "https://github.com/xraymemory/shrooms.md",
-  "score": 388,
+  "score": 519,
   "by": "idempotent_",
   "time": "2026-12-30T16:34:35.000Z"
  },
  {
-  "id": 51120890,
-  "title": "Vegetables are now half as nutritious than 60 years ago",
-  "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-  "score": 94,
-  "by": "Tomte",
-  "time": "2026-12-30T16:38:42.000Z"
+  "id": 51121362,
+  "title": "Down the USB-C rabbit hole",
+  "url": "https://chuck.is/usb-c/",
+  "score": 404,
+  "by": "speckx",
+  "time": "2026-12-30T17:21:28.000Z"
  },
  {
   "id": 51116563,
   "title": "Why I love Julia",
   "url": "https://blog.ofdisorder.de/blogs/006.html",
-  "score": 31,
+  "score": 142,
   "by": "ndr",
   "time": "2026-12-30T09:22:20.000Z"
- },
- {
-  "id": 51126021,
-  "title": "The Most Important Question of the Post-AI Era",
-  "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-  "score": 28,
-  "by": "waingake",
-  "time": "2026-12-30T23:16:43.000Z"
- },
- {
-  "id": 51125610,
-  "title": "Running Windows NT on a PlayStation 2",
-  "url": "https://rgsilva.com/blog/ps2-nt/",
-  "score": 31,
-  "by": "zdw",
-  "time": "2026-12-30T22:37:27.000Z"
- },
- {
-  "id": 51123381,
-  "title": "Terminal Graphics Kit",
-  "url": "https://www.tgk.dev/",
-  "score": 101,
-  "by": "Rezo",
-  "time": "2026-12-30T19:51:05.000Z"
- },
- {
-  "id": 51095175,
-  "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-  "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-  "score": 44,
-  "by": "dverlaeckt80",
-  "time": "2026-12-28T22:04:32.000Z"
- },
- {
-  "id": 51125566,
-  "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-  "url": "https://arxiv.org/abs/2612.40127",
-  "score": 91,
-  "by": "stinger",
-  "time": "2026-12-30T22:34:47.000Z"
  },
  {
   "id": 51122603,
   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-  "score": 28,
+  "score": 107,
   "by": "coloneltcb",
   "time": "2026-12-30T18:58:40.000Z"
  },
  {
-  "id": 51115721,
-  "title": "Show HN: Immortal Rex Chess",
-  "url": "https://trexgamestudio.com/games/immortal-rex-chess",
-  "score": 17,
-  "by": "hadiaminiv",
-  "time": "2026-12-30T07:42:03.000Z"
+  "id": 51125212,
+  "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+  "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+  "score": 159,
+  "by": "nickdrozd",
+  "time": "2026-12-30T22:09:49.000Z"
  },
  {
-  "id": 51112272,
-  "title": "Oooops they did it again [video]",
-  "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-  "score": 56,
-  "by": "ndmrs",
-  "time": "2026-12-30T00:04:58.000Z"
+  "id": 51120890,
+  "title": "Vegetables are now half as nutritious than 60 years ago?",
+  "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+  "score": 344,
+  "by": "Tomte",
+  "time": "2026-12-30T16:38:42.000Z"
  },
  {
-  "id": 51091612,
-  "title": "The stubborn genius of Theodore Major",
-  "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-  "score": 74,
-  "by": "worik",
-  "time": "2026-12-28T18:11:00.000Z"
+  "id": 51123718,
+  "title": "RSS is the modern web at a more sensible pace",
+  "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+  "score": 391,
+  "by": "speckx",
+  "time": "2026-12-30T20:12:23.000Z"
  },
  {
-  "id": 51119817,
-  "title": "Concord: End-to-end encrypted communities on Nostr",
-  "url": "https://concordprotocol.org/",
-  "score": 39,
-  "by": "long____cat",
-  "time": "2026-12-30T15:14:09.000Z"
+  "id": 51125610,
+  "title": "Running Windows NT on a PlayStation 2",
+  "url": "https://rgsilva.com/blog/ps2-nt/",
+  "score": 83,
+  "by": "zdw",
+  "time": "2026-12-30T22:37:27.000Z"
+ },
+ {
+  "id": 51095175,
+  "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+  "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+  "score": 95,
+  "by": "dverlaeckt80",
+  "time": "2026-12-28T22:04:32.000Z"
+ },
+ {
+  "id": 51076195,
+  "title": "ARMing Java: digging into an obscure hardware JVM",
+  "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+  "score": 187,
+  "by": "mands",
+  "time": "2026-12-27T17:39:29.000Z"
+ },
+ {
+  "id": 51128534,
+  "title": "We live in a poorly written sci-fi movie",
+  "url": "https://galshaya.com/sci-fi",
+  "score": 120,
+  "by": "galshaya",
+  "time": "2026-12-31T04:10:11.000Z"
  },
  {
   "id": 51103003,
   "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
   "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-  "score": 7,
+  "score": 63,
   "by": "surprisetalk",
   "time": "2026-12-29T13:00:09.000Z"
  },
  {
-  "id": 51121923,
-  "title": "Safety recall: Oru woodstove temperature monitors",
-  "url": "https://www.getoru.com/recall#refund",
-  "score": 39,
-  "by": "0xWTF",
-  "time": "2026-12-30T18:06:46.000Z"
+  "id": 51123381,
+  "title": "Terminal Graphics Kit",
+  "url": "https://www.tgk.dev/",
+  "score": 165,
+  "by": "Rezo",
+  "time": "2026-12-30T19:51:05.000Z"
  },
  {
-  "id": 51125217,
-  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-  "score": 134,
-  "by": "ledoge",
-  "time": "2026-12-30T22:10:02.000Z"
+  "id": 51104151,
+  "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+  "url": "https://github.com/dndx/phantun",
+  "score": 26,
+  "by": "znano",
+  "time": "2026-12-29T14:27:01.000Z"
  },
  {
-  "id": 51097614,
-  "title": "Marjorie Rice’s Secret Pentagons (2017)",
-  "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
-  "score": 29,
-  "by": "nailer",
-  "time": "2026-12-29T01:40:34.000Z"
+  "id": 51112272,
+  "title": "Oooops they did it again [video]",
+  "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+  "score": 88,
+  "by": "ndmrs",
+  "time": "2026-12-30T00:04:58.000Z"
  },
  {
-  "id": 51081645,
-  "title": "What's Under VLC's Santa Hat?",
-  "url": "https://priyavr.at/blog/vlc-santa-hat/",
-  "score": 9,
-  "by": "prvt",
-  "time": "2026-12-28T04:06:03.000Z"
+  "id": 51090202,
+  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "url": null,
+  "score": 1123,
+  "by": "amarlearning",
+  "time": "2026-12-28T16:44:20.000Z"
+ },
+ {
+  "id": 51091612,
+  "title": "The stubborn genius of Theodore Major",
+  "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+  "score": 84,
+  "by": "worik",
+  "time": "2026-12-28T18:11:00.000Z"
  },
  {
   "id": 51119713,
   "title": "Who gets the moon's radio spectrum?",
   "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-  "score": 74,
+  "score": 91,
   "by": "pseudolus",
   "time": "2026-12-30T15:06:49.000Z"
  },
  {
-  "id": 51118740,
-  "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-  "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-  "score": 176,
-  "by": "ryan-c",
-  "time": "2026-12-30T13:37:33.000Z"
+  "id": 51128612,
+  "title": "Request Your Claude Data",
+  "url": "https://declauding.org/",
+  "score": 242,
+  "by": "leventhorizon",
+  "time": "2026-12-31T04:22:03.000Z"
  },
  {
-  "id": 51099302,
-  "title": "An Iron Will: The Hidden Risks of Cast Iron Beams (2005)",
-  "url": "https://buildingconservation.com/articles/anironwill/anironwill.htm",
-  "score": 31,
-  "by": "Alex5758",
-  "time": "2026-12-29T05:21:22.000Z"
+  "id": 51081645,
+  "title": "What's Under VLC's Santa Hat?",
+  "url": "https://priyavr.at/blog/vlc-santa-hat/",
+  "score": 54,
+  "by": "prvt",
+  "time": "2026-12-28T04:06:03.000Z"
+ },
+ {
+  "id": 51077779,
+  "title": "A rare portrait of the newsroom on the night the Titanic sank",
+  "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+  "score": 182,
+  "by": "bookofjoe",
+  "time": "2026-12-27T20:21:44.000Z"
+ },
+ {
+  "id": 51125217,
+  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+  "score": 201,
+  "by": "ledoge",
+  "time": "2026-12-30T22:10:02.000Z"
  },
  {
   "id": 51121758,
   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-  "score": 254,
+  "score": 327,
   "by": "duhast",
   "time": "2026-12-30T17:52:33.000Z"
+ },
+ {
+  "id": 51127182,
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+  "score": 470,
+  "by": "devy",
+  "time": "2026-12-31T01:14:32.000Z"
+ },
+ {
+  "id": 51129195,
+  "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+  "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "score": 4,
+  "by": "rzk",
+  "time": "2026-12-31T06:05:35.000Z"
+ },
+ {
+  "id": 51119282,
+  "title": "Debunking the cats vs. snakes response time myth",
+  "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+  "score": 117,
+  "by": "pombo",
+  "time": "2026-12-30T14:28:52.000Z"
  }
 ]
