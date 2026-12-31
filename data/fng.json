@@ -1,44 +1,44 @@
 [
  {
+  "value": "19",
+  "classification": "Extreme Fear",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T01:12:09.336Z"
+ },
+ {
   "value": "10",
   "classification": "Extreme Fear",
   "date": "2026-12-30",
-  "ts": "2026-12-30T20:25:23.481Z"
+  "ts": "2026-12-31T01:12:09.336Z"
  },
  {
   "value": "12",
   "classification": "Extreme Fear",
   "date": "2026-12-29",
-  "ts": "2026-12-30T20:25:23.481Z"
+  "ts": "2026-12-31T01:12:09.336Z"
  },
  {
   "value": "13",
   "classification": "Extreme Fear",
   "date": "2026-12-28",
-  "ts": "2026-12-30T20:25:23.481Z"
+  "ts": "2026-12-31T01:12:09.336Z"
  },
  {
   "value": "16",
   "classification": "Extreme Fear",
   "date": "2026-12-27",
-  "ts": "2026-12-30T20:25:23.481Z"
+  "ts": "2026-12-31T01:12:09.336Z"
  },
  {
   "value": "15",
   "classification": "Extreme Fear",
   "date": "2026-12-26",
-  "ts": "2026-12-30T20:25:23.481Z"
+  "ts": "2026-12-31T01:12:09.336Z"
  },
  {
   "value": "15",
   "classification": "Extreme Fear",
   "date": "2026-12-25",
-  "ts": "2026-12-30T20:25:23.481Z"
- },
- {
-  "value": "13",
-  "classification": "Extreme Fear",
-  "date": "2026-12-24",
-  "ts": "2026-12-30T20:25:23.481Z"
+  "ts": "2026-12-31T01:12:09.336Z"
  }
 ]
