@@ -1,242 +1,242 @@
 [
  {
+  "id": 51136885,
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "score": 281,
+  "by": "jasondavies",
+  "time": "2026-12-31T18:35:42.000Z"
+ },
+ {
+  "id": 51134890,
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "score": 452,
+  "by": "saaaaaam",
+  "time": "2026-12-31T16:22:24.000Z"
+ },
+ {
+  "id": 51138528,
+  "title": "Grok 5",
+  "url": "https://spacexsi.com/news/grok-5",
+  "score": 252,
+  "by": "jdoliner",
+  "time": "2026-12-31T20:43:39.000Z"
+ },
+ {
+  "id": 51137603,
+  "title": "Humans will walk on the Moon again before HS2 is finished",
+  "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+  "score": 50,
+  "by": "speckx",
+  "time": "2026-12-31T19:26:24.000Z"
+ },
+ {
   "id": 51133672,
   "title": "ChatGPT Desktop uploads local code with training and analytics off",
   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-  "score": 243,
+  "score": 1179,
   "by": "ff00rr",
   "time": "2026-12-31T15:01:25.000Z"
  },
  {
-  "id": 51130170,
-  "title": "Claude Sift Beacon Evidence",
-  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-  "score": 965,
-  "by": "jacquesm",
-  "time": "2026-12-31T08:50:46.000Z"
+  "id": 51138194,
+  "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+  "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+  "score": 21,
+  "by": "Jimmc414",
+  "time": "2026-12-31T20:11:10.000Z"
  },
  {
-  "id": 51132881,
-  "title": "\"Good Enough\" Local Inference on Mac",
-  "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-  "score": 67,
-  "by": "nwcs",
-  "time": "2026-12-31T14:04:36.000Z"
+  "id": 51135159,
+  "title": "Nimony 6.0.0 – The final evolution of Nim",
+  "url": "https://nimony.org/version_6_0_0.html",
+  "score": 119,
+  "by": "SJMG",
+  "time": "2026-12-31T16:39:45.000Z"
+ },
+ {
+  "id": 51137522,
+  "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+  "url": "https://orlp.net/blog/anchorsort/",
+  "score": 55,
+  "by": "frabjoused",
+  "time": "2026-12-31T19:20:25.000Z"
  },
  {
   "id": 51133629,
   "title": "Niri 26.12 Released",
   "url": "https://lwn.net/Articles/1117144/",
-  "score": 26,
+  "score": 153,
   "by": "ndr",
   "time": "2026-12-31T14:58:42.000Z"
+ },
+ {
+  "id": 51132881,
+  "title": "\"Good Enough\" Local Inference on Mac",
+  "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "score": 217,
+  "by": "nwcs",
+  "time": "2026-12-31T14:04:36.000Z"
  },
  {
   "id": 51131787,
   "title": "Performance Prompts",
   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-  "score": 120,
+  "score": 266,
   "by": "mfrw",
   "time": "2026-12-31T12:15:39.000Z"
- },
- {
-  "id": 51133521,
-  "title": "Home Assistant, beyond the light switch",
-  "url": "https://dr-knz.net/ha/",
-  "score": 32,
-  "by": "knz42",
-  "time": "2026-12-31T14:51:14.000Z"
- },
- {
-  "id": 51119503,
-  "title": "JD.com to train 100k engineers to run robots remotely",
-  "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-  "score": 45,
-  "by": "ilamont",
-  "time": "2026-12-30T14:51:36.000Z"
  },
  {
   "id": 51130763,
   "title": "Tell HN: Happy New Year",
   "url": null,
-  "score": 385,
+  "score": 626,
   "by": "pranshuchittora",
   "time": "2026-12-31T10:11:24.000Z"
  },
  {
-  "id": 51103500,
-  "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-  "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-  "score": 17,
-  "by": "bookofjoe",
-  "time": "2026-12-29T13:33:18.000Z"
- },
- {
-  "id": 51132243,
-  "title": "Maybe We're All a Bit Liable?",
-  "url": "https://leejo.github.io/2026/12/31/liability/",
-  "score": 45,
-  "by": "leejo",
-  "time": "2026-12-31T13:07:42.000Z"
- },
- {
-  "id": 51132740,
-  "title": "9,502 programming languages in one self-reproducing loop",
-  "url": "https://ghuntley.com/quine/",
-  "score": 73,
-  "by": "ghuntley",
-  "time": "2026-12-31T13:55:13.000Z"
- },
- {
-  "id": 51129807,
-  "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-  "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-  "score": 172,
-  "by": "_ZeD_",
-  "time": "2026-12-31T07:49:12.000Z"
- },
- {
-  "id": 51133761,
-  "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
-  "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
-  "score": 14,
-  "by": "cf100clunk",
-  "time": "2026-12-31T15:07:29.000Z"
+  "id": 51138850,
+  "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+  "url": "https://twitter.com/thdxr/status/2138493207973376212",
+  "score": 24,
+  "by": "babelfish",
+  "time": "2026-12-31T21:12:35.000Z"
  },
  {
   "id": 51133483,
   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-  "score": 53,
+  "score": 354,
   "by": "cainxinth",
   "time": "2026-12-31T14:48:13.000Z"
+ },
+ {
+  "id": 51088569,
+  "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+  "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+  "score": 84,
+  "by": "dverlaeckt80",
+  "time": "2026-12-28T14:56:43.000Z"
+ },
+ {
+  "id": 51129807,
+  "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+  "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "score": 247,
+  "by": "_ZeD_",
+  "time": "2026-12-31T07:49:12.000Z"
+ },
+ {
+  "id": 51103500,
+  "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+  "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+  "score": 107,
+  "by": "bookofjoe",
+  "time": "2026-12-29T13:33:18.000Z"
+ },
+ {
+  "id": 51137617,
+  "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+  "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+  "score": 67,
+  "by": "billybuckwheat",
+  "time": "2026-12-31T19:27:22.000Z"
+ },
+ {
+  "id": 51119028,
+  "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+  "url": "https://github.com/pgmesa/raxis",
+  "score": 43,
+  "by": "pgmesa",
+  "time": "2026-12-30T14:05:21.000Z"
  },
  {
   "id": 51132170,
   "title": "Goodbye EC-256",
   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-  "score": 23,
+  "score": 99,
   "by": "speckx",
   "time": "2026-12-31T12:59:39.000Z"
  },
  {
-  "id": 51104900,
-  "title": "Nice Plaintext Formats",
-  "url": "https://aartaka.me/plaintext-formats.html",
-  "score": 27,
-  "by": "zdw",
-  "time": "2026-12-29T15:18:35.000Z"
+  "id": 51136376,
+  "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+  "url": "https://packages.ubuntu.com/",
+  "score": 103,
+  "by": "crtasm",
+  "time": "2026-12-31T18:04:40.000Z"
  },
  {
-  "id": 51125724,
-  "title": "Cryptographic Algorithm Transitions",
-  "url": "https://csrc.nist.gov/projects/crypto-transitions",
-  "score": 653,
-  "by": "jacobedawson",
-  "time": "2026-12-30T22:47:32.000Z"
+  "id": 51099077,
+  "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+  "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+  "score": 5,
+  "by": "subaelyo",
+  "time": "2026-12-29T04:54:48.000Z"
  },
  {
-  "id": 51131916,
-  "title": "4chan has now banned real pornography site-wide",
-  "url": null,
-  "score": 236,
-  "by": "daniel_j",
-  "time": "2026-12-31T12:31:39.000Z"
+  "id": 51132740,
+  "title": "9,502 programming languages in one self-reproducing loop",
+  "url": "https://ghuntley.com/quine/",
+  "score": 140,
+  "by": "ghuntley",
+  "time": "2026-12-31T13:55:13.000Z"
  },
  {
-  "id": 51133791,
-  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-  "score": 28,
-  "by": "saltysalt",
-  "time": "2026-12-31T15:09:24.000Z"
- },
- {
-  "id": 51130541,
-  "title": "ARTEX attacks and how to stop them",
-  "url": "https://stopartex.com/ttps",
-  "score": 113,
-  "by": "charlieekelly",
-  "time": "2026-12-31T09:42:04.000Z"
+  "id": 51135759,
+  "title": "Most frontier labs are tracking you, and you cannot stop them",
+  "url": "https://awfulaitools.com/blog",
+  "score": 392,
+  "by": "ajbt200128",
+  "time": "2026-12-31T17:22:05.000Z"
  },
  {
   "id": 51129845,
   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
   "url": "https://github.com/sunmodza/picgrep",
-  "score": 127,
+  "score": 194,
   "by": "sunmodza",
   "time": "2026-12-31T07:55:34.000Z"
  },
  {
-  "id": 51132311,
-  "title": "Kimi 3.2 Flash (332B)",
-  "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-  "score": 65,
-  "by": "jamesblonde",
-  "time": "2026-12-31T13:13:51.000Z"
+  "id": 51104900,
+  "title": "Nice Plaintext Formats",
+  "url": "https://aartaka.me/plaintext-formats.html",
+  "score": 85,
+  "by": "zdw",
+  "time": "2026-12-29T15:18:35.000Z"
  },
  {
-  "id": 51109579,
-  "title": "Dark Magic with Matrix",
-  "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-  "score": 48,
-  "by": "Munksgaard",
-  "time": "2026-12-29T20:35:44.000Z"
+  "id": 51130541,
+  "title": "ARTEX attacks and how to stop them",
+  "url": "https://stopartex.com/ttps",
+  "score": 170,
+  "by": "charlieekelly",
+  "time": "2026-12-31T09:42:04.000Z"
  },
  {
-  "id": 51130327,
-  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-  "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-  "score": 376,
-  "by": "vrganj",
-  "time": "2026-12-31T09:16:33.000Z"
+  "id": 51109911,
+  "title": "Simulation of Gravitation",
+  "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+  "score": 32,
+  "by": "ibobev",
+  "time": "2026-12-29T21:01:40.000Z"
  },
  {
-  "id": 51127216,
-  "title": "Computer, Please",
-  "url": "https://computerplease.dev/",
-  "score": 295,
-  "by": "handfuloflight",
-  "time": "2026-12-31T01:19:32.000Z"
+  "id": 51102564,
+  "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
+  "score": 13,
+  "by": "surprisetalk",
+  "time": "2026-12-29T12:20:07.000Z"
  },
  {
-  "id": 51131263,
-  "title": "I just stole $960 from the lemmy.1095.me spambots",
-  "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-  "score": 166,
-  "by": "jeena",
-  "time": "2026-12-31T11:11:00.000Z"
- },
- {
-  "id": 51129195,
-  "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-  "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-  "score": 383,
-  "by": "rzk",
-  "time": "2026-12-31T06:05:35.000Z"
- },
- {
-  "id": 51120843,
-  "title": "Shrooms.md – recreational drugs for your agent",
-  "url": "https://github.com/xraymemory/shrooms.md",
-  "score": 659,
-  "by": "idempotent_",
-  "time": "2026-12-30T16:34:35.000Z"
- },
- {
-  "id": 51121362,
-  "title": "Down the USB-C rabbit hole",
-  "url": "https://chuck.is/usb-c/",
-  "score": 488,
-  "by": "speckx",
-  "time": "2026-12-30T17:21:28.000Z"
- },
- {
-  "id": 51116563,
-  "title": "Why I love Julia",
-  "url": "https://blog.ofdisorder.de/blogs/006.html",
-  "score": 239,
-  "by": "ndr",
-  "time": "2026-12-30T09:22:20.000Z"
+  "id": 51133521,
+  "title": "Home Assistant, beyond the light switch",
+  "url": "https://dr-knz.net/ha/",
+  "score": 122,
+  "by": "knz42",
+  "time": "2026-12-31T14:51:14.000Z"
  }
 ]
