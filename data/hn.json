@@ -1,41 +1,225 @@
 [
  {
+  "id": 51133672,
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "score": 243,
+  "by": "ff00rr",
+  "time": "2026-12-31T15:01:25.000Z"
+ },
+ {
+  "id": 51130170,
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "score": 965,
+  "by": "jacquesm",
+  "time": "2026-12-31T08:50:46.000Z"
+ },
+ {
+  "id": 51132881,
+  "title": "\"Good Enough\" Local Inference on Mac",
+  "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "score": 67,
+  "by": "nwcs",
+  "time": "2026-12-31T14:04:36.000Z"
+ },
+ {
+  "id": 51133629,
+  "title": "Niri 26.12 Released",
+  "url": "https://lwn.net/Articles/1117144/",
+  "score": 26,
+  "by": "ndr",
+  "time": "2026-12-31T14:58:42.000Z"
+ },
+ {
+  "id": 51131787,
+  "title": "Performance Prompts",
+  "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "score": 120,
+  "by": "mfrw",
+  "time": "2026-12-31T12:15:39.000Z"
+ },
+ {
+  "id": 51133521,
+  "title": "Home Assistant, beyond the light switch",
+  "url": "https://dr-knz.net/ha/",
+  "score": 32,
+  "by": "knz42",
+  "time": "2026-12-31T14:51:14.000Z"
+ },
+ {
+  "id": 51119503,
+  "title": "JD.com to train 100k engineers to run robots remotely",
+  "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+  "score": 45,
+  "by": "ilamont",
+  "time": "2026-12-30T14:51:36.000Z"
+ },
+ {
+  "id": 51130763,
+  "title": "Tell HN: Happy New Year",
+  "url": null,
+  "score": 385,
+  "by": "pranshuchittora",
+  "time": "2026-12-31T10:11:24.000Z"
+ },
+ {
+  "id": 51103500,
+  "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+  "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+  "score": 17,
+  "by": "bookofjoe",
+  "time": "2026-12-29T13:33:18.000Z"
+ },
+ {
+  "id": 51132243,
+  "title": "Maybe We're All a Bit Liable?",
+  "url": "https://leejo.github.io/2026/12/31/liability/",
+  "score": 45,
+  "by": "leejo",
+  "time": "2026-12-31T13:07:42.000Z"
+ },
+ {
+  "id": 51132740,
+  "title": "9,502 programming languages in one self-reproducing loop",
+  "url": "https://ghuntley.com/quine/",
+  "score": 73,
+  "by": "ghuntley",
+  "time": "2026-12-31T13:55:13.000Z"
+ },
+ {
+  "id": 51129807,
+  "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+  "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "score": 172,
+  "by": "_ZeD_",
+  "time": "2026-12-31T07:49:12.000Z"
+ },
+ {
+  "id": 51133761,
+  "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
+  "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
+  "score": 14,
+  "by": "cf100clunk",
+  "time": "2026-12-31T15:07:29.000Z"
+ },
+ {
+  "id": 51133483,
+  "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+  "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+  "score": 53,
+  "by": "cainxinth",
+  "time": "2026-12-31T14:48:13.000Z"
+ },
+ {
+  "id": 51132170,
+  "title": "Goodbye EC-256",
+  "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+  "score": 23,
+  "by": "speckx",
+  "time": "2026-12-31T12:59:39.000Z"
+ },
+ {
+  "id": 51104900,
+  "title": "Nice Plaintext Formats",
+  "url": "https://aartaka.me/plaintext-formats.html",
+  "score": 27,
+  "by": "zdw",
+  "time": "2026-12-29T15:18:35.000Z"
+ },
+ {
   "id": 51125724,
   "title": "Cryptographic Algorithm Transitions",
   "url": "https://csrc.nist.gov/projects/crypto-transitions",
-  "score": 530,
+  "score": 653,
   "by": "jacobedawson",
   "time": "2026-12-30T22:47:32.000Z"
  },
  {
-  "id": 51120999,
-  "title": "Ladybird is now available for Windows",
-  "url": "https://ladybird.org/posts/windows-alpha/",
-  "score": 1098,
-  "by": "frabjoused",
-  "time": "2026-12-30T16:50:14.000Z"
+  "id": 51131916,
+  "title": "4chan has now banned real pornography site-wide",
+  "url": null,
+  "score": 236,
+  "by": "daniel_j",
+  "time": "2026-12-31T12:31:39.000Z"
  },
  {
-  "id": 51120884,
-  "title": "How LLMs work, an intuitive and visual guide",
-  "url": "https://www.jonathanlhuang.com/llms/",
-  "score": 958,
-  "by": "jonathanhuang",
-  "time": "2026-12-30T16:38:29.000Z"
+  "id": 51133791,
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+  "score": 28,
+  "by": "saltysalt",
+  "time": "2026-12-31T15:09:24.000Z"
+ },
+ {
+  "id": 51130541,
+  "title": "ARTEX attacks and how to stop them",
+  "url": "https://stopartex.com/ttps",
+  "score": 113,
+  "by": "charlieekelly",
+  "time": "2026-12-31T09:42:04.000Z"
+ },
+ {
+  "id": 51129845,
+  "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+  "url": "https://github.com/sunmodza/picgrep",
+  "score": 127,
+  "by": "sunmodza",
+  "time": "2026-12-31T07:55:34.000Z"
+ },
+ {
+  "id": 51132311,
+  "title": "Kimi 3.2 Flash (332B)",
+  "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+  "score": 65,
+  "by": "jamesblonde",
+  "time": "2026-12-31T13:13:51.000Z"
+ },
+ {
+  "id": 51109579,
+  "title": "Dark Magic with Matrix",
+  "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+  "score": 48,
+  "by": "Munksgaard",
+  "time": "2026-12-29T20:35:44.000Z"
+ },
+ {
+  "id": 51130327,
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+  "score": 376,
+  "by": "vrganj",
+  "time": "2026-12-31T09:16:33.000Z"
  },
  {
   "id": 51127216,
   "title": "Computer, Please",
   "url": "https://computerplease.dev/",
-  "score": 164,
+  "score": 295,
   "by": "handfuloflight",
   "time": "2026-12-31T01:19:32.000Z"
+ },
+ {
+  "id": 51131263,
+  "title": "I just stole $960 from the lemmy.1095.me spambots",
+  "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+  "score": 166,
+  "by": "jeena",
+  "time": "2026-12-31T11:11:00.000Z"
+ },
+ {
+  "id": 51129195,
+  "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+  "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "score": 383,
+  "by": "rzk",
+  "time": "2026-12-31T06:05:35.000Z"
  },
  {
   "id": 51120843,
   "title": "Shrooms.md – recreational drugs for your agent",
   "url": "https://github.com/xraymemory/shrooms.md",
-  "score": 519,
+  "score": 659,
   "by": "idempotent_",
   "time": "2026-12-30T16:34:35.000Z"
  },
@@ -43,7 +227,7 @@
   "id": 51121362,
   "title": "Down the USB-C rabbit hole",
   "url": "https://chuck.is/usb-c/",
-  "score": 404,
+  "score": 488,
   "by": "speckx",
   "time": "2026-12-30T17:21:28.000Z"
  },
@@ -51,192 +235,8 @@
   "id": 51116563,
   "title": "Why I love Julia",
   "url": "https://blog.ofdisorder.de/blogs/006.html",
-  "score": 142,
+  "score": 239,
   "by": "ndr",
   "time": "2026-12-30T09:22:20.000Z"
- },
- {
-  "id": 51122603,
-  "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-  "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-  "score": 107,
-  "by": "coloneltcb",
-  "time": "2026-12-30T18:58:40.000Z"
- },
- {
-  "id": 51125212,
-  "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-  "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-  "score": 159,
-  "by": "nickdrozd",
-  "time": "2026-12-30T22:09:49.000Z"
- },
- {
-  "id": 51120890,
-  "title": "Vegetables are now half as nutritious than 60 years ago?",
-  "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-  "score": 344,
-  "by": "Tomte",
-  "time": "2026-12-30T16:38:42.000Z"
- },
- {
-  "id": 51123718,
-  "title": "RSS is the modern web at a more sensible pace",
-  "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-  "score": 391,
-  "by": "speckx",
-  "time": "2026-12-30T20:12:23.000Z"
- },
- {
-  "id": 51125610,
-  "title": "Running Windows NT on a PlayStation 2",
-  "url": "https://rgsilva.com/blog/ps2-nt/",
-  "score": 83,
-  "by": "zdw",
-  "time": "2026-12-30T22:37:27.000Z"
- },
- {
-  "id": 51095175,
-  "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-  "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-  "score": 95,
-  "by": "dverlaeckt80",
-  "time": "2026-12-28T22:04:32.000Z"
- },
- {
-  "id": 51076195,
-  "title": "ARMing Java: digging into an obscure hardware JVM",
-  "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-  "score": 187,
-  "by": "mands",
-  "time": "2026-12-27T17:39:29.000Z"
- },
- {
-  "id": 51128534,
-  "title": "We live in a poorly written sci-fi movie",
-  "url": "https://galshaya.com/sci-fi",
-  "score": 120,
-  "by": "galshaya",
-  "time": "2026-12-31T04:10:11.000Z"
- },
- {
-  "id": 51103003,
-  "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-  "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-  "score": 63,
-  "by": "surprisetalk",
-  "time": "2026-12-29T13:00:09.000Z"
- },
- {
-  "id": 51123381,
-  "title": "Terminal Graphics Kit",
-  "url": "https://www.tgk.dev/",
-  "score": 165,
-  "by": "Rezo",
-  "time": "2026-12-30T19:51:05.000Z"
- },
- {
-  "id": 51104151,
-  "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-  "url": "https://github.com/dndx/phantun",
-  "score": 26,
-  "by": "znano",
-  "time": "2026-12-29T14:27:01.000Z"
- },
- {
-  "id": 51112272,
-  "title": "Oooops they did it again [video]",
-  "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-  "score": 88,
-  "by": "ndmrs",
-  "time": "2026-12-30T00:04:58.000Z"
- },
- {
-  "id": 51090202,
-  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-  "url": null,
-  "score": 1123,
-  "by": "amarlearning",
-  "time": "2026-12-28T16:44:20.000Z"
- },
- {
-  "id": 51091612,
-  "title": "The stubborn genius of Theodore Major",
-  "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-  "score": 84,
-  "by": "worik",
-  "time": "2026-12-28T18:11:00.000Z"
- },
- {
-  "id": 51119713,
-  "title": "Who gets the moon's radio spectrum?",
-  "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-  "score": 91,
-  "by": "pseudolus",
-  "time": "2026-12-30T15:06:49.000Z"
- },
- {
-  "id": 51128612,
-  "title": "Request Your Claude Data",
-  "url": "https://declauding.org/",
-  "score": 242,
-  "by": "leventhorizon",
-  "time": "2026-12-31T04:22:03.000Z"
- },
- {
-  "id": 51081645,
-  "title": "What's Under VLC's Santa Hat?",
-  "url": "https://priyavr.at/blog/vlc-santa-hat/",
-  "score": 54,
-  "by": "prvt",
-  "time": "2026-12-28T04:06:03.000Z"
- },
- {
-  "id": 51077779,
-  "title": "A rare portrait of the newsroom on the night the Titanic sank",
-  "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-  "score": 182,
-  "by": "bookofjoe",
-  "time": "2026-12-27T20:21:44.000Z"
- },
- {
-  "id": 51125217,
-  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-  "score": 201,
-  "by": "ledoge",
-  "time": "2026-12-30T22:10:02.000Z"
- },
- {
-  "id": 51121758,
-  "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-  "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-  "score": 327,
-  "by": "duhast",
-  "time": "2026-12-30T17:52:33.000Z"
- },
- {
-  "id": 51127182,
-  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-  "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-  "score": 470,
-  "by": "devy",
-  "time": "2026-12-31T01:14:32.000Z"
- },
- {
-  "id": 51129195,
-  "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
-  "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-  "score": 4,
-  "by": "rzk",
-  "time": "2026-12-31T06:05:35.000Z"
- },
- {
-  "id": 51119282,
-  "title": "Debunking the cats vs. snakes response time myth",
-  "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-  "score": 117,
-  "by": "pombo",
-  "time": "2026-12-30T14:28:52.000Z"
  }
 ]
