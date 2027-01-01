@@ -1,17 +1,73 @@
 [
  {
-  "id": 51143884,
-  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-  "url": "https://github.com/openai/codex/issues/71902",
-  "score": 223,
-  "by": "aiunpacks",
-  "time": "2027-01-01T07:21:10.000Z"
+  "id": 51146184,
+  "title": "localhost has automatic subdomains",
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "score": 547,
+  "by": "michalc",
+  "time": "2027-01-01T12:46:10.000Z"
+ },
+ {
+  "id": 51148915,
+  "title": "TRELLIS.3",
+  "url": "https://microsoft.github.io/TRELLIS.3/",
+  "score": 45,
+  "by": "lasajar",
+  "time": "2027-01-01T17:06:58.000Z"
+ },
+ {
+  "id": 51147917,
+  "title": "What if the bottleneck is software demand, not supply?",
+  "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "score": 58,
+  "by": "lokicik",
+  "time": "2027-01-01T15:43:02.000Z"
+ },
+ {
+  "id": 51147592,
+  "title": "Public Domain Day 2027 in Literature",
+  "url": "https://standardebooks.org/blog/public-domain-day-2027",
+  "score": 85,
+  "by": "contact9879",
+  "time": "2027-01-01T15:09:29.000Z"
+ },
+ {
+  "id": 51148479,
+  "title": "Chongqing on Cyberpunk 35mm",
+  "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+  "score": 48,
+  "by": "zdw",
+  "time": "2027-01-01T16:32:13.000Z"
+ },
+ {
+  "id": 51148392,
+  "title": "Crusader Kings III and AI Use",
+  "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+  "score": 34,
+  "by": "atom058",
+  "time": "2027-01-01T16:24:32.000Z"
+ },
+ {
+  "id": 51147543,
+  "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+  "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "score": 273,
+  "by": "kordlessagain",
+  "time": "2027-01-01T15:04:49.000Z"
+ },
+ {
+  "id": 51148842,
+  "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+  "url": "https://www.workatastartup.com/jobs/130666",
+  "score": 1,
+  "by": "brianjkim21",
+  "time": "2027-01-01T17:00:54.000Z"
  },
  {
   "id": 51137492,
   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
   "url": "https://thelastshelf.org/",
-  "score": 484,
+  "score": 931,
   "by": "rzk",
   "time": "2026-12-31T19:19:02.000Z"
  },
@@ -19,224 +75,168 @@
   "id": 51143406,
   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-  "score": 146,
+  "score": 479,
   "by": "Jimmc414",
   "time": "2027-01-01T05:54:22.000Z"
  },
  {
-  "id": 51136885,
-  "title": "River-1-Base: 2.66T-parameter open-weight model",
-  "url": "https://river.ai/river-1-base",
-  "score": 848,
-  "by": "jasondavies",
-  "time": "2026-12-31T18:35:42.000Z"
+  "id": 51148099,
+  "title": "Functor, Applicative, Monad",
+  "url": "https://vitez.me/functor-applicative-monad",
+  "score": 39,
+  "by": "todsacerdoti",
+  "time": "2027-01-01T16:00:09.000Z"
+ },
+ {
+  "id": 51148557,
+  "title": "Newer Claude seems more willing to implement user tracking",
+  "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "score": 13,
+  "by": "ModelForge",
+  "time": "2027-01-01T16:38:30.000Z"
  },
  {
   "id": 51144190,
   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-  "score": 31,
+  "score": 260,
   "by": "felineflock",
   "time": "2027-01-01T08:13:18.000Z"
  },
  {
-  "id": 51139671,
-  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-  "url": null,
-  "score": 596,
-  "by": "matt3210",
-  "time": "2026-12-31T22:33:02.000Z"
+  "id": 51136885,
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "score": 1011,
+  "by": "jasondavies",
+  "time": "2026-12-31T18:35:42.000Z"
  },
  {
-  "id": 51114427,
-  "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-  "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-  "score": 68,
-  "by": "1659447091",
-  "time": "2026-12-30T04:35:53.000Z"
- },
- {
-  "id": 51139122,
-  "title": "Squid reveal a different evolutionary route to complex nervous systems",
-  "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-  "score": 94,
-  "by": "momentmaker",
-  "time": "2026-12-31T21:37:17.000Z"
- },
- {
-  "id": 51136895,
-  "title": "Bliss lies on the other side of boredom",
-  "url": "https://www.henrikkarlsson.xyz/p/boredom",
-  "score": 118,
-  "by": "saikatsg",
-  "time": "2026-12-31T18:36:08.000Z"
- },
- {
-  "id": 51137210,
-  "title": "Optimus Gen 3 plays soccer [video]",
-  "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-  "score": 127,
-  "by": "holler",
-  "time": "2026-12-31T19:00:02.000Z"
- },
- {
-  "id": 51103908,
-  "title": "First year of Paseo, and what's next",
-  "url": "https://paseo.sh/blog/first-year-of-paseo",
+  "id": 51135410,
+  "title": "Show HN: Big Wide – A social network built on RSS",
+  "url": "https://bigwide.net/",
   "score": 11,
-  "by": "boudra",
-  "time": "2026-12-29T14:07:57.000Z"
+  "by": "tjansen",
+  "time": "2026-12-31T16:57:51.000Z"
  },
  {
-  "id": 51108697,
-  "title": "\"Read Kierkegaard. and Flush.\"",
-  "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-  "score": 27,
-  "by": "NaOH",
-  "time": "2026-12-29T19:37:40.000Z"
+  "id": 51146010,
+  "title": "How not to release historic source code (2024)",
+  "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+  "score": 88,
+  "by": "michalpleban",
+  "time": "2027-01-01T12:23:28.000Z"
  },
  {
-  "id": 51142878,
-  "title": "The Joy of Kintsugi",
-  "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-  "score": 66,
-  "by": "Curiositry",
-  "time": "2027-01-01T04:28:53.000Z"
+  "id": 51149416,
+  "title": "Nvidia Woes Could Be Forgotten in 2027 – All IT Needs to Do Is Release New GPUs",
+  "url": "https://stockduty.xyz/signals/gdelt_nvidia_woes_could_be_forgotten_in_2027_a_aabbefe1",
+  "score": 3,
+  "by": "markshepard",
+  "time": "2027-01-01T17:41:41.000Z"
  },
  {
-  "id": 51133319,
-  "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-  "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-  "score": 98,
-  "by": "downbad_",
-  "time": "2026-12-31T14:36:05.000Z"
+  "id": 51147905,
+  "title": "The frustrations of Show HN in the AI age",
+  "url": "https://timjansen.id/p/feed/post/21",
+  "score": 142,
+  "by": "tjansen",
+  "time": "2027-01-01T15:42:20.000Z"
  },
  {
-  "id": 51139625,
-  "title": "Open Problems in History",
-  "url": "https://historyproblems.com/about",
-  "score": 167,
-  "by": "whythismatters",
-  "time": "2026-12-31T22:28:34.000Z"
+  "id": 51111830,
+  "title": "The Bell: A Muon Detecting Christmas Ornament",
+  "url": "https://github.com/idlehandsdev/the-bell",
+  "score": 10,
+  "by": "mottiden",
+  "time": "2026-12-29T23:25:45.000Z"
  },
  {
-  "id": 51128948,
-  "title": "Espix: A small Unix-like operating system for the ESP32",
-  "url": "https://github.com/RoanBrand/espix",
-  "score": 61,
-  "by": "sohkamyung",
-  "time": "2026-12-31T05:17:39.000Z"
+  "id": 51146328,
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "url": null,
+  "score": 50,
+  "by": "DGAP",
+  "time": "2027-01-01T13:04:49.000Z"
  },
  {
-  "id": 51138528,
-  "title": "Grok 5",
-  "url": "https://spacexsi.com/news/grok-5",
-  "score": 976,
-  "by": "jdoliner",
-  "time": "2026-12-31T20:43:39.000Z"
+  "id": 51144680,
+  "title": "Welp, my thesis problem is probably solved now",
+  "url": "https://juliptic.github.io/posts/2026/12/welp/",
+  "score": 72,
+  "by": "azhenley",
+  "time": "2027-01-01T09:35:36.000Z"
  },
  {
-  "id": 51124141,
-  "title": "TinyGo on a Macintosh Plus",
-  "url": "https://dave.cheney.net/tinygo-m68k/",
-  "score": 40,
-  "by": "davecheney",
-  "time": "2026-12-30T20:44:14.000Z"
+  "id": 51147927,
+  "title": "Alternative Firmware for Oasis Mini Sand Tables",
+  "url": "https://thrl.ing/",
+  "score": 19,
+  "by": "igneo676",
+  "time": "2027-01-01T15:43:45.000Z"
  },
  {
-  "id": 51081370,
-  "title": "1950s television – 6 channels, live streaming",
-  "url": "https://1950stelevision.com/",
-  "score": 37,
-  "by": "ggm",
-  "time": "2026-12-28T03:33:53.000Z"
- },
- {
-  "id": 51141224,
-  "title": "Keeping SSH keys off my laptop",
-  "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-  "score": 113,
-  "by": "taubek",
-  "time": "2027-01-01T01:13:03.000Z"
- },
- {
-  "id": 51130173,
-  "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-  "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-  "score": 49,
-  "by": "thunderbong",
-  "time": "2026-12-31T08:51:18.000Z"
- },
- {
-  "id": 51143447,
-  "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-  "url": "https://henrygetz.github.io/PhotoBomb3D/",
-  "score": 31,
-  "by": "photofold3d",
-  "time": "2027-01-01T06:00:27.000Z"
- },
- {
-  "id": 51129161,
-  "title": "A new generation of futexes",
-  "url": "https://lwn.net/Articles/1102988/",
-  "score": 49,
-  "by": "Georgelemental",
-  "time": "2026-12-31T05:56:41.000Z"
+  "id": 51147777,
+  "title": "DINO.mp4: A tiny vision model compiled to H.264",
+  "url": "https://github.com/dimentary/dino-mp4",
+  "score": 21,
+  "by": "reqo",
+  "time": "2027-01-01T15:29:57.000Z"
  },
  {
   "id": 51132961,
   "title": "FreeBSD Is Ready for 2038",
   "url": "https://vivianvoss.net/blog/freebsd-2038",
-  "score": 59,
+  "score": 75,
   "by": "Brajeshwar",
   "time": "2026-12-31T14:10:22.000Z"
  },
  {
-  "id": 51137603,
-  "title": "Humans will walk on the moon again before HS2 is finished",
-  "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-  "score": 101,
-  "by": "speckx",
-  "time": "2026-12-31T19:26:24.000Z"
+  "id": 51118325,
+  "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+  "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+  "score": 34,
+  "by": "frostbyte7",
+  "time": "2026-12-30T12:55:45.000Z"
  },
  {
-  "id": 51140829,
-  "title": "The $25B Eigenvector (2006) [pdf]",
-  "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-  "score": 95,
-  "by": "jxmorris12",
-  "time": "2027-01-01T00:33:49.000Z"
+  "id": 51149053,
+  "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+  "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+  "score": 4,
+  "by": "taubek",
+  "time": "2027-01-01T17:17:01.000Z"
  },
  {
-  "id": 51104900,
-  "title": "Nice Plaintext Formats",
-  "url": "https://aartaka.me/plaintext-formats.html",
-  "score": 130,
-  "by": "zdw",
-  "time": "2026-12-29T15:18:35.000Z"
+  "id": 51147603,
+  "title": "We exposed customer account details on December 30",
+  "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+  "score": 87,
+  "by": "tortilla",
+  "time": "2027-01-01T15:11:12.000Z"
  },
  {
-  "id": 51139409,
-  "title": "Ask HN: Good alternatives to Claude?",
-  "url": null,
-  "score": 349,
-  "by": "Michelangelo11",
-  "time": "2026-12-31T22:05:00.000Z"
+  "id": 51148908,
+  "title": "A list of disposable email domains",
+  "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+  "score": 11,
+  "by": "alimoezzi",
+  "time": "2027-01-01T17:06:39.000Z"
  },
  {
-  "id": 51133521,
-  "title": "Home Assistant, beyond the light switch",
-  "url": "https://dr-knz.net/ha/",
-  "score": 172,
-  "by": "knz42",
-  "time": "2026-12-31T14:51:14.000Z"
+  "id": 51114742,
+  "title": "Lisp Interpreter in SQL (2025)",
+  "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+  "score": 55,
+  "by": "turtleyacht",
+  "time": "2026-12-30T05:17:55.000Z"
  },
  {
-  "id": 51139415,
-  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-  "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-  "score": 195,
-  "by": "EA-3167",
-  "time": "2026-12-31T22:05:10.000Z"
+  "id": 51145206,
+  "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+  "url": "https://github.com/ianchitdas/Cadence",
+  "score": 80,
+  "by": "anchit555",
+  "time": "2027-01-01T10:46:35.000Z"
  }
 ]
