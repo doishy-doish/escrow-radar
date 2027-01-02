@@ -1,57 +1,81 @@
 [
  {
+  "id": 51147014,
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "url": null,
+  "score": 319,
+  "by": "newswangerd",
+  "time": "2027-01-01T14:12:19.000Z"
+ },
+ {
   "id": 51148915,
   "title": "TRELLIS.3",
   "url": "https://microsoft.github.io/TRELLIS.3/",
-  "score": 568,
+  "score": 708,
   "by": "lasajar",
   "time": "2027-01-01T17:06:58.000Z"
+ },
+ {
+  "id": 51154827,
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "score": 34,
+  "by": "simonw",
+  "time": "2027-01-02T01:14:47.000Z"
+ },
+ {
+  "id": 51154626,
+  "title": "OpenAudible has been discontinued",
+  "url": "https://openaudible.org/",
+  "score": 39,
+  "by": "lousando",
+  "time": "2027-01-02T00:52:42.000Z"
  },
  {
   "id": 51146566,
   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
   "url": "https://ooopsie.dev/",
-  "score": 99,
+  "score": 176,
   "by": "mattgodbolt",
   "time": "2027-01-01T13:29:19.000Z"
+ },
+ {
+  "id": 51092557,
+  "title": "Vim flaw allows Linux, macOS command execution when opening files",
+  "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+  "score": 135,
+  "by": "wondersky",
+  "time": "2026-12-28T19:09:21.000Z"
  },
  {
   "id": 51151577,
   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-  "score": 86,
+  "score": 168,
   "by": "ChrisArchitect",
   "time": "2027-01-01T20:14:16.000Z"
  },
  {
-  "id": 51147014,
-  "title": "Ask HN: What tools are you using to avoid AI lock in?",
-  "url": null,
-  "score": 43,
-  "by": "newswangerd",
-  "time": "2027-01-01T14:12:19.000Z"
+  "id": 51155182,
+  "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+  "url": "https://www.petervijeh.com/projects/iran-strike",
+  "score": 93,
+  "by": "p-s-v",
+  "time": "2027-01-02T01:59:26.000Z"
  },
  {
   "id": 51152038,
   "title": "Detecting speech without AI in just 18 KiB of C",
   "url": "https://arxiv.org/abs/2612.49265",
-  "score": 65,
+  "score": 159,
   "by": "freelaptops",
   "time": "2027-01-01T20:54:03.000Z"
- },
- {
-  "id": 51153027,
-  "title": "Is there anything left in the dream of cold fusion?",
-  "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-  "score": 11,
-  "by": "bcaulfield",
-  "time": "2027-01-01T22:25:11.000Z"
  },
  {
   "id": 51147917,
   "title": "What if the bottleneck is software demand, not supply?",
   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-  "score": 382,
+  "score": 499,
   "by": "lokicik",
   "time": "2027-01-01T15:43:02.000Z"
  },
@@ -59,17 +83,57 @@
   "id": 51146184,
   "title": "localhost has automatic subdomains",
   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-  "score": 817,
+  "score": 901,
   "by": "michalc",
   "time": "2027-01-01T12:46:10.000Z"
+ },
+ {
+  "id": 51153027,
+  "title": "Is there anything left in the dream of cold fusion?",
+  "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+  "score": 71,
+  "by": "bcaulfield",
+  "time": "2027-01-01T22:25:11.000Z"
+ },
+ {
+  "id": 51130128,
+  "title": "Turn your Mermaid architecture into claymotion",
+  "url": "https://suvirbhargav.github.io/claymaid/",
+  "score": 26,
+  "by": "suvirb",
+  "time": "2026-12-31T08:43:21.000Z"
+ },
+ {
+  "id": 51144935,
+  "title": "Ask HN: What hidden gems did you ship in 2026?",
+  "url": null,
+  "score": 104,
+  "by": "philbo",
+  "time": "2027-01-01T10:08:26.000Z"
  },
  {
   "id": 51150413,
   "title": "Tell HN: Travis CI shutting down by July 2027",
   "url": null,
-  "score": 258,
+  "score": 341,
   "by": "smsm42",
   "time": "2027-01-01T18:48:35.000Z"
+ },
+ {
+  "id": 51147905,
+  "title": "The frustrations of Show HN in the AI age",
+  "url": "https://timjansen.id/p/feed/post/21",
+  "score": 306,
+  "by": "tjansen",
+  "time": "2027-01-01T15:42:20.000Z"
+ },
+ {
+  "id": 51146328,
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "url": null,
+  "score": 434,
+  "by": "DGAP",
+  "time": "2027-01-01T13:04:49.000Z"
  },
  {
   "id": 51152127,
@@ -80,162 +144,98 @@
   "time": "2027-01-01T21:00:50.000Z"
  },
  {
-  "id": 51092557,
-  "title": "Vim flaw allows Linux, macOS command execution when opening files",
-  "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-  "score": 21,
-  "by": "wondersky",
-  "time": "2026-12-28T19:09:21.000Z"
- },
- {
-  "id": 51147904,
-  "title": "Italian Radio 1983: A technical discussion",
-  "url": "https://nihilarity.com/reconstructing-rock-time/",
-  "score": 23,
-  "by": "nihilarity",
-  "time": "2027-01-01T15:42:15.000Z"
- },
- {
-  "id": 51152947,
-  "title": "Weirdstuff Warehouse Reopens",
-  "url": "https://weirdstuff.com/",
-  "score": 15,
-  "by": "bananaboy",
-  "time": "2027-01-01T22:17:40.000Z"
- },
- {
-  "id": 51147715,
-  "title": "BigTime – Characterizing Large Time Service Providers",
-  "url": "https://dl.acm.org/doi/abs/10.1145/3856960",
-  "score": 13,
-  "by": "Bender",
-  "time": "2027-01-01T15:22:35.000Z"
- },
- {
-  "id": 51147905,
-  "title": "The frustrations of Show HN in the AI age",
-  "url": "https://timjansen.id/p/feed/post/21",
-  "score": 241,
-  "by": "tjansen",
-  "time": "2027-01-01T15:42:20.000Z"
- },
- {
-  "id": 51142435,
-  "title": "We got a copy of a scammer's computer drive",
-  "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
-  "score": 17,
-  "by": "the-mitr",
-  "time": "2027-01-01T03:22:05.000Z"
+  "id": 51148809,
+  "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+  "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+  "score": 61,
+  "by": "titusblair",
+  "time": "2027-01-01T16:58:18.000Z"
  },
  {
   "id": 51148557,
   "title": "Newer Claude seems more willing to implement user tracking",
   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-  "score": 222,
+  "score": 268,
   "by": "ModelForge",
   "time": "2027-01-01T16:38:30.000Z"
- },
- {
-  "id": 51125096,
-  "title": "How to squeeze a ballet into 64KiB",
-  "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
-  "score": 19,
-  "by": "zoenolan",
-  "time": "2026-12-30T22:02:08.000Z"
  },
  {
   "id": 51149801,
   "title": "Ask HN: Print magazines worth supporting?",
   "url": null,
-  "score": 47,
+  "score": 84,
   "by": "hentrep",
   "time": "2027-01-01T18:06:48.000Z"
+ },
+ {
+  "id": 51152947,
+  "title": "Weirdstuff Warehouse Reopens",
+  "url": "https://weirdstuff.com/",
+  "score": 53,
+  "by": "bananaboy",
+  "time": "2027-01-01T22:17:40.000Z"
+ },
+ {
+  "id": 51127953,
+  "title": "The Nth Country Experiment",
+  "url": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+  "score": 5,
+  "by": "Overfed1502",
+  "time": "2026-12-31T02:48:44.000Z"
  },
  {
   "id": 51148415,
   "title": "6K Monitors",
   "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-  "score": 24,
+  "score": 62,
   "by": "edward",
   "time": "2027-01-01T16:26:24.000Z"
  },
  {
-  "id": 51151467,
-  "title": "Fil-C's Legacy Capability Models",
-  "url": "https://fil-c.org/legacy_capability_models",
-  "score": 47,
-  "by": "pizlonator",
-  "time": "2027-01-01T20:03:12.000Z"
+  "id": 51136885,
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "score": 1087,
+  "by": "jasondavies",
+  "time": "2026-12-31T18:35:42.000Z"
  },
  {
-  "id": 51148809,
-  "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-  "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-  "score": 9,
-  "by": "titusblair",
-  "time": "2027-01-01T16:58:18.000Z"
- },
- {
-  "id": 51148101,
-  "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
-  "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-  "score": 16,
-  "by": "vunderba",
-  "time": "2027-01-01T16:00:15.000Z"
- },
- {
-  "id": 51144935,
-  "title": "Ask HN: What hidden gems did you ship in 2026?",
-  "url": null,
-  "score": 20,
-  "by": "philbo",
-  "time": "2027-01-01T10:08:26.000Z"
- },
- {
-  "id": 51146328,
-  "title": "Ask HN: What career will you switch to when AI replaces developers?",
-  "url": null,
-  "score": 343,
-  "by": "DGAP",
-  "time": "2027-01-01T13:04:49.000Z"
- },
- {
-  "id": 51148106,
-  "title": "Show HN: Big Dill – Pickleball in the browser",
-  "url": "https://playbigdill.com/",
-  "score": 14,
-  "by": "zhengmingw",
-  "time": "2027-01-01T16:00:33.000Z"
- },
- {
-  "id": 51150548,
-  "title": "2026 Letter",
-  "url": "https://danwang.co/2026-letter/",
-  "score": 25,
-  "by": "tangled",
-  "time": "2027-01-01T18:57:19.000Z"
- },
- {
-  "id": 51142955,
-  "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-  "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-  "score": 8,
-  "by": "themgt",
-  "time": "2027-01-01T04:39:29.000Z"
+  "id": 51138188,
+  "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+  "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+  "score": 68,
+  "by": "Jimmc414",
+  "time": "2026-12-31T20:10:46.000Z"
  },
  {
   "id": 51148479,
   "title": "Chongqing on Cyberpunk 35mm",
   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-  "score": 183,
+  "score": 211,
   "by": "zdw",
   "time": "2027-01-01T16:32:13.000Z"
+ },
+ {
+  "id": 51148101,
+  "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+  "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+  "score": 45,
+  "by": "vunderba",
+  "time": "2027-01-01T16:00:15.000Z"
+ },
+ {
+  "id": 51153896,
+  "title": "Outperforming Rust's HashMap with 300 Lines of C",
+  "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+  "score": 38,
+  "by": "fredric-cover",
+  "time": "2027-01-01T23:40:58.000Z"
  },
  {
   "id": 51111830,
   "title": "The Bell: A Muon Detecting Christmas Ornament",
   "url": "https://github.com/idlehandsdev/the-bell",
-  "score": 116,
+  "score": 139,
   "by": "mottiden",
   "time": "2026-12-29T23:25:45.000Z"
  }
