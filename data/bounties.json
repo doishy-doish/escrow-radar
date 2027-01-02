@@ -1,5 +1,149 @@
 [
  {
+  "id": "paraloom-core#1849",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1849,
+  "title": "[Low] Note plaintext schema mismatch core vs wallet: same 72 bytes, last field is recipient in core but assetId in wallet — cross-path notes misparse/undiscoverable",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1849",
+  "severity": null,
+  "reward_usdc": null,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 402,
+  "opened_at": "2027-01-02T10:03:19Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": false,
+  "has_stack_trace": false,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "lib/paraloom/noteCrypto.ts",
+   "src/privacy/note_crypto.rs",
+   "src/privacy/types.rs"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "**Repos:** `paraloom-labs/paraloom-core` @ `9e8c8e6` + `paraloom-labs/paraloom-wallet`. Stage 1 devnet bounty. **Severity claimed: Low.** Payout (USDC): please confirm payout details on triage. ## Summary The encrypted note plaintext schema disagrees between core and wallet, at the same 72-byte length, so decryption \"succeeds\" while silently misinterpreting the last field: - Wallet (`lib/paraloom/noteCrypto.ts:13,47-53`): `amount(8) || blinding(32) || assetId(32)` - Core (`src/privacy/note_crypto.rs:24-55`): `amount(8) || randomness(32) || recipient(32)` — with the comment that it \"must match ",
+  "ts": "2027-01-02T10:10:12.448Z"
+ },
+ {
+  "id": "paraloom-core#1848",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1848,
+  "title": "[Low] Wallet RESUME_SWAPS lets any approved origin execute stranded swap/reshield on mainnet with no per-request approval and no owner binding",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1848",
+  "severity": null,
+  "reward_usdc": null,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 2682,
+  "opened_at": "2027-01-02T09:25:19Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": false,
+  "has_stack_trace": true,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "src/background/index.ts",
+   "lib/paraloom/swapOutputs.ts"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "**Repo:** `paraloom-labs/paraloom-wallet` (HEAD read 2027-01-02), in Stage 1 scope per `docs/bug-bounty.md` in paraloom-core. **Severity claimed: Low.** Payout (USDC): please confirm payout details on triage. ## Summary The `RESUME_SWAPS` background handler (`src/background/index.ts:412-430`) is gated only by `isAuthorizedSender(sender)` plus an unlocked session. `isAuthorizedSender` (`index.ts:622`) is just `isOriginApproved(origin)` — any approved origin passes, with no binding to the origin that owns the stranded swap (the `SwapOutput` row in `lib/paraloom/swapOutputs.ts:6-25` does not even",
+  "ts": "2027-01-02T10:10:14.223Z"
+ },
+ {
+  "id": "paraloom-core#1847",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1847,
+  "title": "[Low] Bridge pause traps validators with pending rewards: claim_rewards is pause-gated but withdraw_unbonded_stake refuses to close while pending_rewards > 0",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1847",
+  "severity": null,
+  "reward_usdc": null,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 3344,
+  "opened_at": "2027-01-02T09:14:17Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": true,
+  "has_stack_trace": true,
+  "has_fix_hint": true,
+  "failing_assertion": "assert_eq!(custom_code(err), u32::from(BridgeError::BridgePaused))",
+  "target_files": [
+   "programs/paraloom/src/lib.rs",
+   "lib.rs",
+   "programs/paraloom/tests/pause_exit_trap_test.rs"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "**Repo:** `paraloom-labs/paraloom-core` @ `9e8c8e6` (main). Stage 1 devnet bounty. **Severity claimed: Low.** Payout (USDC): please confirm payout details on triage. ## Summary Two individually-correct fixes compose into an exit trap. `claim_rewards` (`programs/paraloom/src/lib.rs:1007-1009`) reverts while the bridge is paused (the #539 fix for #501). `withdraw_unbonded_stake` (`lib.rs:1695`) refuses to close the validator PDA while `pending_rewards > 0` (#434), with the documented exit order unregister → claim_rewards → withdraw_unbonded_stake. But `unregister_validator` and `withdraw_unbonde",
+  "ts": "2027-01-02T10:10:16.196Z"
+ },
+ {
+  "id": "paraloom-core#1846",
+  "venue": "paraloom",
+  "repo": "paraloom-core",
+  "org": "paraloom-labs",
+  "number": 1846,
+  "title": "[Medium] Wallet PRIVATE_SWAP always executes on mainnet ignoring the selected devnet network, and the approval screen never names the network",
+  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1846",
+  "severity": null,
+  "reward_usdc": null,
+  "reward_source": "severity_table",
+  "age_seconds_since_open": 4061,
+  "opened_at": "2027-01-02T09:02:20Z",
+  "competing_prs": 0,
+  "competing_pr_urls": [],
+  "ci_status": "failing",
+  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
+  "repro_source": ".github/workflows/bridge-e2e.yml",
+  "rail": "MANUAL_MAINTAINER_REVIEW",
+  "escrow_verified": false,
+  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
+  "has_repro": false,
+  "has_stack_trace": false,
+  "has_fix_hint": true,
+  "failing_assertion": null,
+  "target_files": [
+   "lib/storage/secure.ts",
+   "src/popup/Home.tsx",
+   "src/background/index.ts",
+   "src/popup/SwapApprove.tsx"
+  ],
+  "stack_excerpt": null,
+  "claimed_in_comments": false,
+  "claim_evidence": null,
+  "excerpt": "**Repo:** `paraloom-labs/paraloom-wallet` (HEAD read 2027-01-02), in Stage 1 scope per `docs/bug-bounty.md` in paraloom-core. **Severity claimed: Medium** (consent / wrong-network fund spend). Payout (USDC): please confirm payout details on triage. ## Summary The wallet has a network selector (`lib/storage/secure.ts:27,151` — `\"mainnet-beta\" | \"devnet\"`, `getNetwork()`; selector UI in `src/popup/Home.tsx:1230-1235` pointing devnet at `api.devnet.solana.com`), but the background swap path never reads it. `src/background/index.ts:25-28` pins the private-swap RPC to `https://node.paraloom.io/rpc`",
+  "ts": "2027-01-02T10:10:18.137Z"
+ },
+ {
   "id": "paraloom-core#1844",
   "venue": "paraloom",
   "repo": "paraloom-core",
@@ -10,7 +154,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 338313,
+  "age_seconds_since_open": 363941,
   "opened_at": "2026-12-29T05:04:20Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -37,7 +181,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Submission metadata - **Target:** `paraloom-labs/paraloom-core` (shielded pool / settlement / bridge stack) - **pinned commit:** `468ffaa` (`468ffaa0a6fa6bf6bf67a40f252a10dc5614c5e9`); every `file:line` citation below is exact at this pin - **Program:** `8gPsRSm1CAw38mfzc1bcLMUXyFN7LnS8k6CV5hPUTWrP` (devnet) - **Testing scope:** devnet / local only - no mainnet systems, no third parties affected; standard defensive-audit diligence under the authorized Stage 1 bug bounty - **Reporter:** Walterbyte <abdulrahman.q.dev@gmail.com> - **Channel note:** a separate High-severity finding from the sam",
-  "ts": "2027-01-02T03:03:04.276Z"
+  "ts": "2027-01-02T10:10:20.122Z"
  },
  {
   "id": "paraloom-core#1840",
@@ -50,7 +194,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 741657,
+  "age_seconds_since_open": 767285,
   "opened_at": "2026-12-24T13:01:56Z",
   "competing_prs": 2,
   "competing_pr_urls": [
@@ -76,7 +220,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary create_initialize_validator_registry_instruction in src/bridge/solana/instructions.rs (lines 223-245) was not updated for the dual-stake registry layout. It accepts only (program_id, authority) and builds an instruction with 4 accounts (validator_registry, authority, program_data, system_program). The on-chain InitializeValidatorRegistry context (programs/paraloom/src/lib.rs, lines 2119-2177) requires 9 accounts: validator_registry, authority, stake_mint, stake_token_vault, stake_vault_authority, program_data, token_program, system_program, rent. The shipped operator binary src/bin/",
-  "ts": "2027-01-02T03:03:06.279Z"
+  "ts": "2027-01-02T10:10:22.068Z"
  },
  {
   "id": "paraloom-core#1833",
@@ -89,7 +233,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1449544,
+  "age_seconds_since_open": 1475172,
   "opened_at": "2026-12-16T08:23:49Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -117,7 +261,7 @@
    "raw_snippet": "Submitted [PR #1836](https://github.com/paraloom-labs/paraloom-core/pull/1836) to resolve this issue: - Routes `token_st"
   },
   "excerpt": "Hello Paraloom team, In `programs/paraloom/src/lib.rs` (main 9e8c8e6d), `deactivate_validator` (1634-1655) routes only the SOL stake into unbonding and never touches `token_stake_amount` / `token_unbonding_amount`. Both sibling exit paths route the token half: `unregister_validator` (954-958) and the deactivating branch of `slash_validator` (1118-1121). `deactivate_validator` appears to predate dual-stake. Consequences for a dual-staked validator deactivated via the documented reconcile path (e.g. orphaned active PDA after `reset_validator_registry`): - It is inactive, so it cannot `unregister",
-  "ts": "2027-01-02T03:03:08.369Z"
+  "ts": "2027-01-02T10:10:24.086Z"
  },
  {
   "id": "paraloom-core#1832",
@@ -130,7 +274,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1538680,
+  "age_seconds_since_open": 1564308,
   "opened_at": "2026-12-15T07:38:13Z",
   "competing_prs": 2,
   "competing_pr_urls": [
@@ -160,7 +304,7 @@
    "raw_snippet": "Submitted [paraloom-wallet PR #345](https://github.com/paraloom-labs/paraloom-wallet/pull/345) to resolve this bounty: -"
   },
   "excerpt": "## Summary `recoverReshields` Case A (`wallet/lib/paraloom/reshieldRecovery.ts:60-72`) recovers a landed-but-unpersisted re-shield note via `recoverReshieldedNote` (`wallet/lib/paraloom/bridge.ts:456`), which reads only the newest 12 signatures of the fresh address: ```ts const sigs = await connection.getSignaturesForAddress(pk, { limit: 12 }) ``` There is no `before` paging. `getSignaturesForAddress` returns newest-first, so anything older than the 12 newest transactions touching the fresh address is invisible to recovery. ## Impact This is exactly the state recovery exists for: the `deposit_",
-  "ts": "2027-01-02T03:03:10.498Z"
+  "ts": "2027-01-02T10:10:26.134Z"
  },
  {
   "id": "paraloom-core#1831",
@@ -173,7 +317,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1553148,
+  "age_seconds_since_open": 1578776,
   "opened_at": "2026-12-15T03:37:05Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -198,7 +342,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary The wallet stores note amounts exactly as `bigint`, but the v3 spend path converts them to a JS `number` before handing them to the prover: - `wallet/lib/prover/index.ts:241` — `amount: Number(i.amount)` (input notes) - `wallet/lib/prover/index.ts:250` — `amount: Number(o.amount)` (output notes) then `JSON.stringify`s the result, because the prover interface takes the amount as a JSON number (`prover-wasm/src/lib.rs:455` `TransactInputNote.amount: u64`, `:465` `TransactOutputNote.amount: u64`, deserialized by serde from a JSON number). The same conversion exists on the submit side: ",
-  "ts": "2027-01-02T03:03:12.497Z"
+  "ts": "2027-01-02T10:10:28.068Z"
  },
  {
   "id": "paraloom-core#1829",
@@ -211,7 +355,7 @@
   "severity": "Low",
   "reward_usdc": 50,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1639509,
+  "age_seconds_since_open": 1665137,
   "opened_at": "2026-12-14T03:37:44Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -237,7 +381,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary The transact ingress (`POST /transact/submit`) is a consensus-triggering write surface. The documented way to expose it beyond loopback is to configure the shared bearer token (`bridge.ingress_token`): `src/bridge/types.rs:137-146` says the token exists \"so an ingress exposed beyond loopback cannot be driven by an unauthenticated caller\", and `src/node/ingress_auth.rs:5-9` repeats that framing. But the server itself can only speak plaintext HTTP. `serve()` in `src/node/transact_ingress.rs:266-281` is a bare `axum::Server::bind(&addr)` (it even logs `http://{addr}`); there is no TLS ",
-  "ts": "2027-01-02T03:03:14.567Z"
+  "ts": "2027-01-02T10:10:30.086Z"
  },
  {
   "id": "paraloom-core#1827",
@@ -250,7 +394,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1690418,
+  "age_seconds_since_open": 1716046,
   "opened_at": "2026-12-13T13:29:15Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -275,7 +419,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary Off-chain transact verification checks the Groth16 proof against `request.root` supplied by the requester, without checking that the root is a known on-chain root before inserting the request into the verified cache. A registered validator peer can therefore build its own tree/root and a proof that is valid for that fabricated root, get the spend cached as verified, and then request co-signatures for payloads that will necessarily fail on-chain (`is_known_root` / authority checks), while the fee payer still pays the Solana base fee for each landed failed transaction. Suggested sever",
-  "ts": "2027-01-02T03:03:16.599Z"
+  "ts": "2027-01-02T10:10:32.082Z"
  },
  {
   "id": "paraloom-core#1825",
@@ -288,7 +432,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1776892,
+  "age_seconds_since_open": 1802520,
   "opened_at": "2026-12-12T13:28:01Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -312,7 +456,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Repo:** `paraloom-labs/paraloom-core`, HEAD `9e8c8e6`. Stage 1 bounty, devnet. **Summary:** `ReputationTracker::register_validator` persists the entire reputation snapshot on every call, including when the validator already exists and nothing changed. It is called unconditionally from `register_validator_with_wallet`, which the Discovery gossip handler invokes for every `ResourceProvider` announcement with no per-peer rate limit. Reputation and leader-selector entries are also never removed in production (disconnect only deactivates the leader entry and deliberately preserves reputation; `Re",
-  "ts": "2027-01-02T03:03:18.404Z"
+  "ts": "2027-01-02T10:10:33.841Z"
  },
  {
   "id": "paraloom-core#1823",
@@ -325,7 +469,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 1929476,
+  "age_seconds_since_open": 1955104,
   "opened_at": "2026-12-10T19:04:57Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -348,7 +492,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary A peer's claimed validator wallet is self-asserted in Discovery and never proven. The co-sign and verification-request authorization gates trust that mapping, so an attacker with no stake and no validator key passes as an on-chain validator. Combined with the never-reset per-(nullifier, authority) co-sign cap, the attacker can burn a victim spend's co-sign budget with requests that can never land, freezing settlement until node restart. ## Root cause - `NodeInfo.wallet_pubkey` (`src/types/primitives.rs:71`) is self-asserted, no ownership signature. - Discovery handler (`src/node/mod",
-  "ts": "2027-01-02T03:03:20.334Z"
+  "ts": "2027-01-02T10:10:35.783Z"
  },
  {
   "id": "paraloom-core#1818",
@@ -361,7 +505,7 @@
   "severity": null,
   "reward_usdc": null,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 2059860,
+  "age_seconds_since_open": 2085488,
   "opened_at": "2026-12-09T06:51:53Z",
   "competing_prs": 0,
   "competing_pr_urls": [],
@@ -383,7 +527,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Severity:** Low **Scope note (up front, for triage)** This report concerns the devnet deployment the bug bounty program pins as its scope reference (program `8gPsRSm1CAw38mfzc1bcLMUXyFN7LnS8k6CV5hPUTWrP`, source commit `468ffaa`). The defect below is fully reproducible on that pinned build — the PoC in this issue was executed against the pinned source tree — and it is not recorded in `docs/security-log.md` at the pinned commit or at current `main`. In the interest of transparency: we are aware that current upstream `main` contains a change that adds the missing update. That change has not be",
-  "ts": "2027-01-02T03:03:22.180Z"
+  "ts": "2027-01-02T10:10:37.567Z"
  },
  {
   "id": "paraloom-core#1801",
@@ -396,7 +540,7 @@
   "severity": "Medium",
   "reward_usdc": 150,
   "reward_source": "severity_table",
-  "age_seconds_since_open": 2136778,
+  "age_seconds_since_open": 2162406,
   "opened_at": "2026-12-08T09:29:55Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -420,165 +564,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "## Summary `NetworkManager::new` (`src/network/protocol.rs:388-394`) configures `libp2p::connection_limits::Behaviour` with only two caps: ```rust connection_limits: connection_limits::Behaviour::new( ConnectionLimits::default() .with_max_established_per_peer(Some(8)) .with_max_established(Some(1024)), ), ``` `max_pending_incoming` (and `max_pending_outgoing` / `max_established_incoming`) are never set, and the only connection timeout in the builder is the 60 s idle timeout (`protocol.rs:398-402`), which applies to ESTABLISHED connections only. There is no timeout on the transport itself (no `",
-  "ts": "2027-01-02T03:03:24.295Z"
- },
- {
-  "id": "paraloom-core#1796",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1796,
-  "title": "[BOUNTY] Low: ceremony contributor secret δ_i is never zeroized — doc claims it \"does not outlive the stack frame\"",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1796",
-  "severity": "Low",
-  "reward_usdc": 50,
-  "reward_source": "severity_table",
-  "age_seconds_since_open": 2180121,
-  "opened_at": "2026-12-07T21:27:32Z",
-  "competing_prs": 2,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1799",
-   "https://github.com/paraloom-labs/paraloom-core/pull/1822"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": true,
-  "has_stack_trace": false,
-  "has_fix_hint": true,
-  "failing_assertion": null,
-  "target_files": [
-   "src/ceremony/contribute.rs",
-   "src/ceremony/bgm17.rs",
-   "src/ceremony/mod.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": true,
-  "claim_evidence": {
-   "type": "pr_reference",
-   "author": "iamGodofall",
-   "target_ref": "paraloom-labs#1822",
-   "raw_snippet": "/try Taking this on — the reproduction, root cause and the fix (PR link and/or patch) are in this comment. Nothing is de"
-  },
-  "excerpt": "## Summary `contribute()` (`src/ceremony/contribute.rs:72-73`) samples the contributor's secret scalar `delta_i = Fr::rand(rng)`, applies it via `apply_contribution`, then drops it with a plain Rust drop. The doc comment on the same function (`contribute.rs:52-55`) claims `delta_i` \"is dropped at the end of the call so it does not outlive the stack frame\" — that claim is false as a security property: `Fr` is `ark_ff::Fp`, a plain struct over `[u64; 4]` with no `Drop` implementation that zeroes memory. A plain drop leaves the secret bytes sitting in the process stack after `contribute()` return",
-  "ts": "2027-01-02T03:03:26.326Z"
- },
- {
-  "id": "paraloom-core#1795",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1795,
-  "title": "[BOUNTY] Low: PeerRegistry grows without bound via unauthenticated peer-identity churn",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1795",
-  "severity": "Low",
-  "reward_usdc": 50,
-  "reward_source": "severity_table",
-  "age_seconds_since_open": 2194437,
-  "opened_at": "2026-12-07T17:28:56Z",
-  "competing_prs": 1,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1804"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": true,
-  "has_stack_trace": true,
-  "has_fix_hint": true,
-  "failing_assertion": null,
-  "target_files": [
-   "src/network/discovery.rs",
-   "src/network/protocol.rs",
-   "src/node/mod.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": false,
-  "claim_evidence": null,
-  "excerpt": "## Summary `PeerRegistry` (`src/network/discovery.rs`) stores one entry per `NodeId` forever. The production swarm event loop inserts a new entry on **every** libp2p `ConnectionEstablished` / `ConnectionClosed` event, for **any** peer — there is no peer allowlist, and no cap, TTL, or eviction anywhere in the registry. An attacker can churn fresh ed25519 identities (free, no registration or stake) and connect/disconnect repeatedly, leaving one permanent entry per identity. Memory of a long-running validator node grows without bound from unauthenticated input. ## Affected component & versions - ",
-  "ts": "2027-01-02T03:03:28.382Z"
- },
- {
-  "id": "paraloom-core#1793",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1793,
-  "title": "[Bug Bounty - Medium] Persisted bridge_cursor with in-memory ShieldedPool::new() permanently drops pre-restart commitments and supply on node restart",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1793",
-  "severity": null,
-  "reward_usdc": null,
-  "reward_source": "severity_table",
-  "age_seconds_since_open": 2241401,
-  "opened_at": "2026-12-07T04:26:12Z",
-  "competing_prs": 0,
-  "competing_pr_urls": [],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": true,
-  "has_stack_trace": false,
-  "has_fix_hint": true,
-  "failing_assertion": "assert_eq!(pool.commitment_count().await, 1)",
-  "target_files": [
-   "src/node/mod.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": false,
-  "claim_evidence": null,
-  "excerpt": "## Summary In `src/node/mod.rs`, a bridge-enabled `Node` (`NodeType::ResourceProvider | NodeType::Bridge` with `settings.bridge.enabled = true`) persists the Solana deposit listener's scan cursor to disk (`{data_dir}/bridge_cursor`), while initializing `shielded_pool` as an in-memory-only `ShieldedPool::new()` (with `privacy_storage: None`). Across a node restart, `EventListener::start()` loads the persisted `bridge_cursor` and only fetches Solana transactions newer than that signature (`until: effective_cursor`). Because `shielded_pool` was reset to an empty in-memory instance, all pre-restar",
-  "ts": "2027-01-02T03:03:30.237Z"
- },
- {
-  "id": "paraloom-core#1792",
-  "venue": "paraloom",
-  "repo": "paraloom-core",
-  "org": "paraloom-labs",
-  "number": 1792,
-  "title": "[BOUNTY] Medium: LeaderSelector::select_leader is non-deterministic across nodes due to unsorted HashMap iteration",
-  "url": "https://github.com/paraloom-labs/paraloom-core/issues/1792",
-  "severity": "Medium",
-  "reward_usdc": 150,
-  "reward_source": "severity_table",
-  "age_seconds_since_open": 2275807,
-  "opened_at": "2026-12-06T18:52:46Z",
-  "competing_prs": 2,
-  "competing_pr_urls": [
-   "https://github.com/paraloom-labs/paraloom-core/pull/1797",
-   "https://github.com/paraloom-labs/paraloom-core/pull/1802"
-  ],
-  "ci_status": "failing",
-  "repro_command": "cargo test --test bridge_e2e_smoke -- --ignored --nocapture --test-threads=1",
-  "repro_source": ".github/workflows/bridge-e2e.yml",
-  "rail": "MANUAL_MAINTAINER_REVIEW",
-  "escrow_verified": false,
-  "escrow_note": "reporter settlement wallet only; venue pays post-merge from treasury; no per-ticket escrow contract",
-  "has_repro": true,
-  "has_stack_trace": false,
-  "has_fix_hint": true,
-  "failing_assertion": "assert!(disagreements > 0, \"expected HashMap iteration order to cause leader disagreements\")",
-  "target_files": [
-   "src/consensus/leader.rs"
-  ],
-  "stack_excerpt": null,
-  "claimed_in_comments": true,
-  "claim_evidence": {
-   "type": "pr_reference",
-   "author": "ayolyn",
-   "target_ref": "#1802",
-   "raw_snippet": "Submitted [PR #1802](https://github.com/paraloom-labs/paraloom-core/pull/1802) to resolve this bounty: - Canonically sor"
-  },
-  "excerpt": "## Summary `LeaderSelector::select_leader` (`src/consensus/leader.rs:172-203`) is documented to use deterministic randomness *\"so all validators will select the same leader given the same seed\"*. However, `LeaderSelector::validators` is a `std::collections::HashMap<NodeId, ValidatorInfo>` (`src/consensus/leader.rs:76`), and `select_leader` iterates `self.validators.values()` without sorting by `NodeId`. Because Rust `HashMap` uses per-process randomized `RandomState` hashing and insertion-dependent bucket layout, two nodes with the exact same active validator set and the exact same `seed` iter",
-  "ts": "2027-01-02T03:03:32.283Z"
+  "ts": "2027-01-02T10:10:39.634Z"
  },
  {
   "id": "scaffold-studio-frontend#45",
@@ -591,7 +577,7 @@
   "severity": null,
   "reward_usdc": 70,
   "reward_source": "explicit",
-  "age_seconds_since_open": 7449352,
+  "age_seconds_since_open": 7474980,
   "opened_at": "2026-10-07T21:47:01Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -612,7 +598,7 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `next.config.ts` sets `eslint: { ignoreDuringBuilds: true }`. Combined with a workflow that never runs `next build`, this means lint errors introduced in a PR are invisible on both paths, and the only remaining lint signal is the mutating `biome lint --write --unsafe` step covered by issue 31. **Proposed Change** Turn `ignoreDuringBuilds` off so `next build` fails on lint errors, and let CI run the build (issue 46) or a dedicated lint job report them. **Acceptance Criteria** - `eslint.ignoreDuringBuilds` is removed or set to `false`. - A deliberately introduced lint error is assert",
-  "ts": "2027-01-02T03:03:43.963Z"
+  "ts": "2027-01-02T10:10:51.066Z"
  },
  {
   "id": "scaffold-studio-frontend#44",
@@ -625,7 +611,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 7449357,
+  "age_seconds_since_open": 7474985,
   "opened_at": "2026-10-07T21:46:56Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -651,7 +637,7 @@
    "raw_snippet": "Hi @cythecode, I noticed issue #44 is still open, along with PR #104. I'm a TypeScript developer interested in completin"
   },
   "excerpt": "**Context** `playwright.config.ts` sets `retries: 0` unconditionally. Playwright's own convention is to retry on CI and not locally, because web-server startup, animation timing and network flake are the dominant failure modes for an end-to-end suite that talks to a blockchain RPC and an LLM provider. Without retries, every transient failure blocks a PR. **Proposed Change** Set `retries: process.env.CI ? 2 : 0` and keep `workers: 1` on CI. **Acceptance Criteria** - `retries` resolves to 2 when `process.env.CI` is set and 0 otherwise. - A deliberately flaky spec is asserted to pass on retry and",
-  "ts": "2027-01-02T03:03:46.168Z"
+  "ts": "2027-01-02T10:10:53.196Z"
  },
  {
   "id": "scaffold-studio-frontend#43",
@@ -664,7 +650,7 @@
   "severity": null,
   "reward_usdc": 60,
   "reward_source": "explicit",
-  "age_seconds_since_open": 7449363,
+  "age_seconds_since_open": 7474991,
   "opened_at": "2026-10-07T21:46:50Z",
   "competing_prs": 1,
   "competing_pr_urls": [
@@ -688,6 +674,6 @@
   "claimed_in_comments": false,
   "claim_evidence": null,
   "excerpt": "**Context** `playwright.config.ts` starts the app with `webServer.command` running the dev server, but `.github/workflows/playwright.yml` sets no environment. `lib/db/index.ts` reads `DATABASE_URL` and `lib/ai/providers.ts` constructs OpenAI models, so the server either crashes on boot or fails on the first request, which turns every end-to-end run into an environment failure rather than a test result. **Proposed Change** Add the required variables to the job's `env:` (with a disposable Postgres service container for `DATABASE_URL`) and reserve the OpenAI key for the secrets-gated path. **Acce",
-  "ts": "2027-01-02T03:03:48.193Z"
+  "ts": "2027-01-02T10:10:55.139Z"
  }
 ]
